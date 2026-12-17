@@ -48,8 +48,9 @@ gestrichelte Linie**, Text nach innen. Der Falz liegt dann genau auf den kleinen
 bleibt sichtbar, der Inhalt ist verdeckt. Bei dünnem Papier zusätzlich in einen Umschlag (C5) stecken oder ein zweites
 Mal falten.
 
-**Mehrseitige Umschläge:** Auf Folgeseiten steht dasselbe Etikett mit „(Seite 2/2)“ usw. Die Seiten zusammen falten und
-mit einer Büroklammer verbinden.
+**Mehrseitige Umschläge:** Bei Einführung, Beweisen und Lösung steht auf Folgeseiten dasselbe Etikett mit „(Seite 2/2)“
+usw. Ericks persönliche Umschläge (Deutsch + Englisch) tragen auf beiden Seiten einfach dasselbe Etikett. Die Seiten
+eines Umschlags zusammen falten und mit einer Büroklammer verbinden.
 
 **Seitenplan zum Sortieren** (falls jemand ohne Hinschauen sortieren muss):
 

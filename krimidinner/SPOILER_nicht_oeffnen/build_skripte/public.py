@@ -253,7 +253,7 @@ zwei bis drei Minuten von selbst aus.</i></p>
 <div class="zeitung-kopf">DER WALDBOTE <span>· Dienstag, 3. November 2026 · Kultur im Tal</span></div>
 <h3 class="zeitung-titel">Bestsellerautor baut im Tal: „Hier finde ich Ruhe für mein nächstes Buch“</h3>
 <div class="zeitung-cols">
-<p>Leopold Sternhagel (68) zieht aufs Land. Der Autor, der fast zwanzig Jahre in Frankreich lebte und dort
+<p>Leopold Sternhagel (68) zieht aufs Land. Der Autor, der fast zwanzig Jahre im Ausland lebte und dort
 Schreibwerkstätten für junge Autorinnen und Autoren leitete, gelang 2021 mit „Tannennacht“ der späte Durchbruch.
 Der erste Satz – „Der Schnee fiel, als hätte der Himmel etwas zu verbergen“ – ist inzwischen ein geflügeltes Wort.</p>
 <p>Kritiker lobten damals die „erstaunlich junge, frische Stimme“ des Romans, die man von Sternhagels früheren,
@@ -268,7 +268,7 @@ gold star-patterned gift paper; mulled wine half full, cold; notebook missing. C
 minutes; put down, it goes out after 2–3 minutes. Snow tracks: snowfall stopped at 21:50; in the back garden only two lines
 of rubber-boot tracks (zigzag, ~size 45) between the foot of the outside staircase and the workshop side door, one there,
 one back. Front: Matthias's leather boots (shovelling). East side: Matthias &amp; Markus at 23:05. Newspaper (Nov 2026):
-Sternhagel lived almost 20 years in France leading writing workshops for young authors; “Tannennacht” (2021) was his late
+Sternhagel lived almost 20 years abroad leading writing workshops for young authors; “Tannennacht” (2021) was his late
 breakthrough; critics praised its “astonishingly young, fresh voice”, unlike his earlier clumsy books. His comment:
 “One grows with one's students.”</div>
 """,
@@ -282,9 +282,9 @@ BEWEIS[2] = [
 <div class="doc-head">1 · Aus der Ofenasche geborgen (nachdem die Glut aus war)</div>
 <div class="burnt">
 <p>…yon, Herbst 2019 – Atelier …</p>
-<p>…das Manuskript dieses jungen Mannes … „La nuit des s…</p>
+<p>…das Manuskript … „La nuit des s…</p>
 <p>…übersetzt, gekürzt … „Tannennacht“ …</p>
-<p>…er darf es NIE erfahren …</p>
+<p>…sie dürfen es NIE erfahren …</p>
 </div>
 <p class="small">Handschrift: eindeutig Sternhagels. Es ist eine herausgerissene Notizbuchseite.</p>
 </div>
@@ -319,8 +319,8 @@ Daunenjacke (Schippen) und Markus' Turnschuhe (Rundgang um 23:05); alles andere 
 Er stand der Person gegenüber und hat nicht um Hilfe gerufen – er hat sie hereingelassen und mit ihr geredet.“</i></p>
 </div>
 <div class="en-box"><b>For Erick (summary):</b> (1) From the stove ashes, a torn-out notebook page in Sternhagel's
-handwriting: “…yon, autumn 2019 – Atelier… / …this young man's manuscript… ‘La nuit des s…’ / …translated, shortened…
-‘Tannennacht’… / …he must NEVER find out…”. (2) Business card in his wallet: “Léon Sterne – writing workshops, Vieux-Lyon,
+handwriting: “…yon, autumn 2019 – Atelier… / …the manuscript… ‘La nuit des s…’ / …translated, shortened…
+‘Tannennacht’… / …they/she must NEVER find out…”. (2) Business card in his wallet: “Léon Sterne – writing workshops, Vieux-Lyon,
 2008–2020”, on the back: “pen name – L. S.” (3) His fitness watch: last movement 22:13. (4) On the balcony of the garden
 guest room: rubber boots size 45 with zigzag soles (match the tracks) and a red-black checked lumberjack jacket – both wet,
 puddle beneath, jacket smells of wood smoke and cigar; apart from Matthias's leather boots and down jacket (shovelling) and Markus's trainers (23:05 walk), everything else in the house is dry. (5) DCI Holle: a
@@ -373,16 +373,17 @@ Sternhagel um 20:35 „seinen“ berühmten ersten Satz zitierte, erkannte Erick
 Auf dem Balkon zog er Matthias' Gummistiefel und die karierte Jacke an, ging über die Außentreppe durch den Garten zur
 Werkstatt-Seitentür und stellte Sternhagel zur Rede. „Beweise? Hah! Wer würde Ihnen das glauben?“ Um 22:13 schlug er
 mit König Knackfried zu. Er riss die Seite über sich aus dem Notizbuch, verbrannte sie im Ofen (die Klappe quietschte)
-und floh um 22:17 durch die Seitentür. Um 22:21 stieg er die Außentreppe hinauf – dabei rutschte ihm das Notizbuch aus
-der Jackentasche.</p>
+und floh um 22:17 durch die Seitentür. Er wartete hinter dem Holzstapel, bis um 22:20 das Licht flackerte,
+und stieg um 22:21 die Außentreppe hinauf – dabei rutschte ihm das
+Notizbuch aus der Jackentasche.</p>
 <p>Verraten hat ihn ausgerechnet Joys Lichterloh-Test: Um 22:20 fiel das WLAN aus, und die „Gitarre“ verstummte –
 exakt mit dem Router – und machte 42 Sekunden später mitten im Wort weiter. Kein Mensch spielt so. Ein Stream schon.</p>
 <h2>Die Beweiskette</h2>
 <ol class="chain">
 <li><b>Tatzeit 22:13.</b> Dorit hört um 22:12 das Lachen und um 22:13 das Rumms · Fitnessuhr: letzte Bewegung 22:13 · Zigarre um 21:58 angezündet, nur 3&nbsp;cm abgebrannt · um 22:16 quietscht die Ofenklappe (Joy, Dorit): Jemand war nach dem Schlag noch in der Werkstatt und verbrannte Papier.</li>
 <li><b>Der Weg führte über die Außentreppe.</b> Innentür von innen verriegelt (Matthias hörte den Riegel um 22:00) · Dorit im HWR: niemand ging in den Anbau außer Joy · nur zwei Spurenlinien: Außentreppe ↔ Werkstatt · Joy sieht um 22:17 die karierte Jacke Richtung Außentreppe · Markus sieht um 22:21 jemanden hinauf ins Gästezimmer Garten steigen · Grace hört um 22:21:50 Schritte auf dem Balkon · nasse Stiefel und Jacke am Balkon · Notizbuch unter der Treppe.</li>
-<li><b>Ericks Alibi ist ein Stream.</b> Smart-Home-Protokoll: „Ericks Handy“, Demo, Wiederholen EIN, Unterbrechung 22:20:05–22:20:47, Fortsetzung bei 3:10 · Grace: Musik stoppt mit dem Licht, setzt mitten im Satz ein, der Patzer klingt jedes Mal gleich · Ruhama: Der Patzer samt Lachen ist auf der Demo-Aufnahme · Ruhamas Schleife um den Gitarrenkoffer: unberührt.</li>
-<li><b>Das Motiv: das gestohlene Buch.</b> Zeitung: Sternhagels „erstaunlich junge Stimme“, Schreibwerkstätten in Frankreich · Visitenkarte „Léon Sterne, Vieux-Lyon“ · verkohlte Seite: „…yon, Herbst 2019 … Manuskript dieses jungen Mannes … La nuit des s…“ · Grace: Ericks Manuskript hieß „La nuit des sapins“, Lyon 2019 · Dorit: „…mein Buch … seit sieben Jahren …“ · Markus: Erick um 20:45 fassungslos mit dem Buch · Matthias: der verschüttete Rotwein · Notizbuch: Nur Erick hat keinen Eintrag – die Seite „19:1…“ fehlt, und um 19:15 hatte Sternhagel Erick angeblafft.</li>
+<li><b>Ericks Alibi ist ein Stream.</b> Smart-Home-Protokoll: „Pixel-7“ = Ericks altes Pixel (Ruhama), Demo, Wiederholen EIN, Unterbrechung 22:20:05–22:20:47, Fortsetzung bei 3:10 · Graces Video-Ton: Musik stoppt mit dem Licht und setzt mitten im Wort wieder ein · Ruhama: Deckenlautsprecher per Handy-App; Patzer samt Lachen sind auf der Demo-Aufnahme; ihre Schleife um den Gitarrenkoffer: unberührt.</li>
+<li><b>Das Motiv: das gestohlene Buch.</b> Zeitung: Sternhagels „erstaunlich junge Stimme“, Schreibwerkstätten im Ausland · Visitenkarte „Léon Sterne, Vieux-Lyon“ · verkohlte Seite: „…yon, Herbst 2019 … Manuskript … La nuit des s…“ · Grace: Ericks Manuskript hieß „La nuit des sapins“, Lyon 2019 · Dorit: Männerstimme „…mein Buch … seit sieben Jahren …“ (schließt Ruhama aus) · Markus: Erick um 20:45 fassungslos mit dem Buch · Dorit: der verschüttete Rotwein · Notizbuch: Nur Erick hat keinen Eintrag – die Seite „19:1…“ fehlt, und um 19:15 hatte Sternhagel Erick angeblafft.</li>
 </ol>
 """,
 """
@@ -391,7 +392,7 @@ exakt mit dem Router – und machte 42 Sekunden später mitten im Wort weiter. K
 <tr><th>Person</th><th>22:13 (Tat)</th><th>22:21 (Rückweg über die Treppe)</th></tr>
 <tr><td>Matthias</td><td>vorne an der Grundstücksecke (Foto 22:12; Grace, Ruhama sehen ihn)</td><td>kommt durch die Haustür (Dorit, Ruhama)</td></tr>
 <tr><td>Dorit</td><td>im HWR; Innentür verriegelt; Joy sieht sie 22:15</td><td>im Wohnzimmer (Ruhama, Matthias)</td></tr>
-<tr><td>Ruhama</td><td>Küche (Matthias 22:08/22:16, Joy 22:14)</td><td>im Wohnzimmer (Dorit, Matthias)</td></tr>
+<tr><td>Ruhama</td><td>Küche/Speisekammer (Matthias sieht sie 22:08 und 22:16)</td><td>im Wohnzimmer (Dorit, Matthias)</td></tr>
 <tr><td>Joy</td><td>kommt 22:14 die Treppe herunter (Ruhama, Grace), 22:15 im HWR (Dorit)</td><td>im Technikraum (Protokoll)</td></tr>
 <tr><td>Grace</td><td>Zeitraffer-Video 22:06–22:24</td><td>Video läuft</td></tr>
 <tr><td>Markus</td><td>Raid-Chat: „HEAL! Ich sterbe!!“ um 22:13</td><td>am Dachfenster – er ist der Zeuge</td></tr>
@@ -399,19 +400,19 @@ exakt mit dem Router – und machte 42 Sekunden später mitten im Wort weiter. K
 </table>
 <h2>Die falschen Fährten</h2>
 <ul class="herrings">
-<li><b>Matthias:</b> Stiefel, Jacke und Nussknacker gehören ihm, die 38&nbsp;cm sind ein Motiv – aber Sternhagel hatte den Grenzstein selbst versetzt, und Matthias suchte vorne den echten.</li>
+<li><b>Matthias:</b> Stiefel (Gr. 45, seine Größe), Jacke und Nussknacker gehören ihm, die 38&nbsp;cm sind ein Motiv – aber Sternhagel hatte den Grenzstein selbst versetzt, und Matthias suchte vorne den echten.</li>
 <li><b>Dorit:</b> saß direkt neben dem Anbau und hörte alles – weil sie dort ihren Projekt-55-Ordner („55 Dinge mit 55“) versteckte.</li>
 <li><b>Joy:</b> war neben der Werkstatt und verursachte das Flackern – Projekt Lichterloh. Ihr Hackathon in Lyon war Zufall.</li>
 <li><b>Grace:</b> ihr Goldpapier lag am Tatort – vom Notgeschenk. Allein im Zimmer – beim Verpack-Training.</li>
-<li><b>Ruhama:</b> allein in der Küche, und es war ihr Balkon – aber sie füllte Kringel von Bageri Bølle um.</li>
-<li><b>Markus:</b> verschwand für eine halbe Stunde – auf den Dachboden, zum Raid.</li>
+<li><b>Ruhama:</b> allein in der Küche, ihr Balkon, und um 21:45 drohte sie Sternhagel („…sind Sie erledigt!“) – es ging um die Kringel von Bageri Bølle, die sie gerade umfüllte.</li>
+<li><b>Markus:</b> verschwunden, Dachfenster über dem Balkon offen, 2019 in Lyon – aber Raid-Chat um 22:13, vier Meter Blech bis zum Balkon, Lyon nur Interrail. Er schaute nur hinaus und wurde zum Zeugen.</li>
 <li><b>Erick:</b> nahm heimlich auf – für einen Familien-Weihnachtssong. Das war echt. Der Rest leider auch.</li>
 </ul>
 <h2>Punkte für die Haftbefehle</h2>
 <p>Richtiger Name: <b>3 Punkte</b> · Motiv (gestohlenes Buch / Lyon): <b>+1</b> · Weg (Balkon, Außentreppe, Stiefel): <b>+1</b> · Alibi-Trick (Musik-Stream): <b>+1</b>. Wer am meisten Punkte hat, ist <b>Meisterdetektiv*in</b>. Erick bekommt 1 Punkt für jede Person, die jemand anderen angeklagt hat.</p>
 <div class="en-box"><b>For Erick:</b> Yes – it was you. Sternhagel stole your manuscript in Lyon in 2019 and turned it into
 “Tannennacht”. Your alibi was the demo streaming on repeat; Joy's light-show test cut the Wi-Fi at 22:20 and the “guitar”
-stopped with the router and resumed mid-word. Markus saw you climb the outside staircase at 22:21, the notebook fell under
+stopped with the router and resumed mid-word. You waited behind the woodpile until the lights flickered; Markus saw you climb the outside staircase at 22:21, the notebook fell under
 the stairs, and Ruhama's ribbon on your guitar case was never touched. Take a bow.</div>
 """,
 ]

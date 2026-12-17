@@ -137,8 +137,11 @@ def person_de(r, name):
         return h
     pf = d["pflicht"]
     if "log" in d:
-        h += "<h3>Pflicht – das erzählst du in dieser Runde</h3><ul>" + "".join(f"<li>{i}</li>" for i in pf) + "</ul>"
+        k = d.get("log_at", len(pf) - 1) + 1
+        h += "<h3>Pflicht – das erzählst du in dieser Runde</h3><ul>" + "".join(f"<li>{i}</li>" for i in pf[:k]) + "</ul>"
         h += logt(d["log"])
+        if pf[k:]:
+            h += "<ul>" + "".join(f"<li>{i}</li>" for i in pf[k:]) + "</ul>"
     else:
         h += "<h3>Pflicht – das erzählst du in dieser Runde</h3>" + ul(pf)
     h += "<h3>Nur auf direkte Frage</h3>" + ul(d["frage"])
@@ -171,8 +174,8 @@ for r in (1, 2, 3):
         stats.setdefault(r, {})[name] = words(de)
         l1 = f"RUNDE {r} · {name.upper()}"
         if name == "Erick":
-            pages.append(page(l1, SUB_WAIT, de, 1, 2))
-            pages.append(page(l1, SUB_WAIT, '<h2 class="ptitle">Round ' + str(r) + ' · Erick <span>· English version</span></h2>' + P[r][name]["en"], 2, 2, "en"))
+            pages.append(page(l1, SUB_WAIT, de))
+            pages.append(page(l1, SUB_WAIT, '<h2 class="ptitle">Round ' + str(r) + ' · Erick <span>· English version</span></h2>' + P[r][name]["en"], cls="en"))
         else:
             pages.append(page(l1, SUB_WAIT, de))
 
