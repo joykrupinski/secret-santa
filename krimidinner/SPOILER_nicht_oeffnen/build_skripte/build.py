@@ -13,25 +13,25 @@ CSS = r"""
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; background: #fff; color: #1d1d1d; }
 body { font-family: 'Bitstream Charter', 'Caladea', 'DejaVu Serif', serif; }
-.page { width: 210mm; height: 297mm; padding: 8mm 11mm 7mm 11mm; position: relative; overflow: hidden;
+.page { width: 210mm; height: 297mm; padding: 48mm 11mm 5mm 11mm; position: relative; overflow: hidden;
         page-break-after: always; break-after: page; display: flex; flex-direction: column; }
 .page:last-child { page-break-after: auto; break-after: auto; }
-.label { border: 2px solid #7a1f1f; border-radius: 4mm; padding: 3.2mm 12mm 2.8mm; text-align: center;
-         font-family: 'Inter', sans-serif; color: #7a1f1f; position: relative; }
-.label .l1 { font-size: 20pt; font-weight: 800; letter-spacing: .04em; }
+.label { position: absolute; top: 5mm; left: 11mm; right: 11mm; height: 21mm; border: 2px solid #7a1f1f; border-radius: 4mm; padding: 2.4mm 12mm 0; text-align: center;
+         font-family: 'Inter', sans-serif; color: #7a1f1f; }
+.label .l1 { font-size: 22pt; line-height: 1.15; font-weight: 800; letter-spacing: .04em; }
 .label .l2 { font-size: 10.5pt; font-weight: 600; color: #2f5d3a; margin-top: .8mm; letter-spacing: .06em; text-transform: uppercase; }
-.label .stars { position: absolute; top: 2.6mm; font-size: 16pt; color: #2f5d3a; }
+.label .stars { position: absolute; top: 5.5mm; font-size: 16pt; color: #2f5d3a; }
 .label .stars.l { left: 5mm; } .label .stars.r { right: 5mm; }
-.fold { margin-top: 4mm; border-top: 1.6px dashed #666; text-align: center; font-family: 'Inter', sans-serif;
-        font-size: 8.5pt; color: #666; padding-top: 1mm; }
-.foldmark { position: absolute; top: 166mm; width: 7mm; border-top: 1.2px solid #999; }
+.fold { position: absolute; top: 28.5mm; left: 0; right: 0; border-top: 1.6px dashed #555; text-align: center; font-family: 'Inter', sans-serif;
+        font-size: 9pt; color: #555; padding-top: 1mm; }
+.foldmark { position: absolute; top: 162.75mm; width: 7mm; border-top: 1.2px solid #999; }
 .foldmark.l { left: 0; } .foldmark.r { right: 0; }
-.cframe { margin-top: 5.5mm; flex: 1; min-height: 0; border: 2px solid #7a1f1f; border-radius: 4mm; padding: 3.8mm 5.5mm 2.2mm;
+.cframe { margin-top: 0; flex: 1; min-height: 0; border: 2px solid #7a1f1f; border-radius: 4mm; padding: 3.2mm 5.5mm 1.6mm;
           position: relative; display: flex; flex-direction: column; }
 .cframe .st { position: absolute; top: -3.4mm; font-size: 14pt; line-height: 1; color: #2f5d3a; background: #fff; padding: 0 1.5mm; }
 .cframe .st.l { left: 6mm; } .cframe .st.r { right: 6mm; }
 .cframe .st.bl { top: auto; bottom: -3.2mm; left: 6mm; } .cframe .st.br { top: auto; bottom: -3.2mm; right: 6mm; }
-.content { flex: 1; overflow: hidden; font-size: 12pt; line-height: 1.3; }
+.content { flex: 1; overflow: hidden; font-size: 12pt; line-height: 1.28; }
 .content.en { font-size: 11.5pt; line-height: 1.3; }
 h1.title { font-family: 'Inter', sans-serif; font-weight: 800; color: #7a1f1f; text-align: center; font-size: 22pt; margin: 0 0 1mm; }
 h1.small-title { font-size: 18pt; }
@@ -96,7 +96,7 @@ def label(l1, l2, page_no=None, page_tot=None):
     suffix = f" (Seite {page_no}/{page_tot})" if page_tot and page_tot > 1 else ""
     return (f'<div class="label"><span class="stars l">✶</span><span class="stars r">✶</span>'
             f'<div class="l1">{l1}{suffix}</div><div class="l2">{l2}</div></div>'
-            '<div class="fold">— hier falten: Unterkante bis an diese Linie hochklappen, Text nach innen —</div>')
+            '<div class="fold">✂ hier umknicken – Text nach innen · Unterkante bis an diese Linie hochklappen</div>')
 
 def page(l1, l2, inner, n=None, tot=None, cls=""):
     return (f'<section class="page" data-label="{html.escape(l1)}{" "+str(n) if n else ""}">'

@@ -40,11 +40,13 @@ nicht geht:
    `lp SPOILER_nicht_oeffnen/umschlaege.pdf`, unter macOS `lpr …`, unter Windows Rechtsklick auf die Datei → „Drucken“.
 2. **Einseitig**, A4, Farbe oder Schwarz-Weiß (das Design ist druckerfreundlich), Skalierung 100 % / „Tatsächliche Größe“.
 3. Die Seiten kommen meist mit der Schrift nach unten heraus. Nimm jede Seite einzeln, **lies nur den Etikettstreifen
-   ganz oben** und falte sofort (siehe unten).
+   in den obersten 3 cm** (groß: Runde und Name) und falte sofort (siehe unten). Der Text beginnt erst ca. 5 cm unter
+   der Oberkante.
 
 **Falten:** Jede Seite hat oben einen großen Etikettstreifen (z. B. „RUNDE 2 · MARKUS · erst öffnen, wenn die
-Spielleitung es sagt“) und darunter eine gestrichelte Linie. Klappe die **Unterkante der Seite nach oben bis an diese
-gestrichelte Linie**, Text nach innen. Der Falz liegt dann genau auf den kleinen Strichen am Seitenrand. Das Etikett
+Spielleitung es sagt“) und direkt darunter die gestrichelte Linie „✂ hier umknicken – Text nach innen“ (ca. 3 cm unter der Oberkante). Klappe
+die **Unterkante der Seite nach oben bis an diese gestrichelte Linie**, Text nach innen. Der Knick liegt dann genau auf
+den kleinen Strichen am Seitenrand (ca. 16 cm von oben). Das Etikett
 bleibt sichtbar, der Inhalt ist verdeckt. Bei dünnem Papier zusätzlich in einen Umschlag (C4) stecken oder ein zweites
 Mal falten.
 

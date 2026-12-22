@@ -28,11 +28,15 @@ NICHT öffnen und keine Vorschau ansehen!
 - ohne Vorschau drucken: Windows: Rechtsklick auf die Datei -> "Drucken";
   macOS/Linux im Terminal: lpr bzw. lp <Dateiname>.
 - Die Seiten kommen meist mit der Schrift nach unten heraus: jede Seite einzeln
-  nehmen, NUR den Etikettstreifen ganz oben lesen und sofort falten.
+  nehmen und NUR die obersten 3 cm ansehen. Dort steht im Etikettstreifen groß
+  Runde und Name (z. B. "RUNDE 2 · MARKUS"). Darunter ca. 2 cm Leerraum, der
+  Text beginnt erst ca. 5 cm unter der Oberkante.
 
-Falten: Unterkante der Seite nach oben bis an die gestrichelte Linie unter dem
-Etikett klappen, Text nach innen. Der Falz liegt auf den kleinen Strichen am
-Seitenrand. Das Etikett bleibt sichtbar, der Inhalt ist verdeckt.
+Falten ("umknicken"): Unterkante der Seite nach oben bis an die gestrichelte
+Linie "✂ hier umknicken – Text nach innen" klappen (ca. 3 cm unter der
+Oberkante). Der Knick liegt dann auf den kleinen Strichen am Seitenrand
+(ca. 16 cm von oben). Von außen sind nur noch das Etikett und die leere
+Rückseite zu sehen, kein Text.
 Mehrseitige Umschläge: Seiten zusammen falten und mit einer Büroklammer
 verbinden (oder gemeinsam in einen C4-Umschlag stecken und das Etikett obenauf).
 
