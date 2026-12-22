@@ -1,0 +1,68 @@
+DRUCKANLEITUNG – Tannennacht im Haus Lärche
+===========================================
+
+Druckeinstellungen (für beide Dateien)
+--------------------------------------
+- Papier: A4, normales Papier (80 g reicht, 90–100 g ist schöner)
+- Einseitig (NICHT beidseitig)
+- Farbe (Schwarz-Weiß geht notfalls auch)
+- Skalierung: "Tatsächliche Größe" / 100 %  – NICHT "An Seite anpassen"
+- Hintergrund ist weiß, das spart Tinte und nichts scheint durch.
+
+
+DATEI 1: 1_Tischkarten_Haftbefehle_ANSEHEN_ERLAUBT.pdf  (11 Seiten)
+--------------------------------------------------------------------
+Darf ganz normal angesehen werden.
+- Seite 1–4: Tischkarten (je 2 pro Seite). An der gestrichelten Linie schneiden,
+  an der gepunkteten Linie falten -> Aufsteller.
+- Seite 5: Grundriss für die Tischmitte
+- Seite 6: Regelkarte für die Tischmitte
+- Seite 7–10: Haftbefehle (je 2 pro Seite, an der Mitte schneiden)
+- Seite 11: Award-Stimmzettel (8 Stück, ausschneiden)
+
+
+DATEI 2: 2_Umschlaege_NICHT_ANSEHEN_blind_drucken.pdf  (35 Seiten)
+------------------------------------------------------------------
+NICHT öffnen und keine Vorschau ansehen!
+- Am besten druckt jemand anderes diese Datei, ODER
+- ohne Vorschau drucken: Windows: Rechtsklick auf die Datei -> "Drucken";
+  macOS/Linux im Terminal: lpr bzw. lp <Dateiname>.
+- Die Seiten kommen meist mit der Schrift nach unten heraus: jede Seite einzeln
+  nehmen, NUR den Etikettstreifen ganz oben lesen und sofort falten.
+
+Falten: Unterkante der Seite nach oben bis an die gestrichelte Linie unter dem
+Etikett klappen, Text nach innen. Der Falz liegt auf den kleinen Strichen am
+Seitenrand. Das Etikett bleibt sichtbar, der Inhalt ist verdeckt.
+Mehrseitige Umschläge: Seiten zusammen falten und mit einer Büroklammer
+verbinden (oder gemeinsam in einen C4-Umschlag stecken und das Etikett obenauf).
+
+Seitenplan (welche Seiten in welchen Umschlag):
+
+  Seiten   Etikett                                   Stapel
+  1–5      EINFÜHRUNG · FÜR ALLE                     Start
+  6–7      RUNDE 1 · BEWEISE                         Runde 1
+  8        RUNDE 1 · MATTHIAS                        Runde 1
+  9        RUNDE 1 · DORIT                           Runde 1
+  10       RUNDE 1 · RUHAMA                          Runde 1
+  11       RUNDE 1 · JOY                             Runde 1
+  12       RUNDE 1 · GRACE                           Runde 1
+  13       RUNDE 1 · MARKUS                          Runde 1
+  14–15    RUNDE 1 · ERICK (Deutsch + Englisch)      Runde 1
+  16       RUNDE 2 · BEWEISE                         Runde 2
+  17–22    RUNDE 2 · MATTHIAS, DORIT, RUHAMA, JOY,
+           GRACE, MARKUS (je eine Seite)             Runde 2
+  23–24    RUNDE 2 · ERICK                           Runde 2
+  25       RUNDE 3 · BEWEISE                         Runde 3
+  26–31    RUNDE 3 · MATTHIAS, DORIT, RUHAMA, JOY,
+           GRACE, MARKUS (je eine Seite)             Runde 3
+  32–33    RUNDE 3 · ERICK                           Runde 3
+  34–35    LÖSUNG                                    Ende – getrennt aufbewahren!
+
+Anzahl Umschläge: 26
+  (1 Einführung + 3 Beweis-Umschläge + 21 persönliche Umschläge
+   (7 Personen x 3 Runden) + 1 Lösung)
+Wer echte Umschläge nehmen möchte: 26 Stück C4 (die gefaltete Seite ist etwas
+größer als A5 und passt nicht in C5).
+Ohne echte Umschläge reicht das Falten, dann 26 gefaltete Päckchen.
+
+Tipp: Pro Runde einen Stapel bilden, die Lösung ganz separat legen.

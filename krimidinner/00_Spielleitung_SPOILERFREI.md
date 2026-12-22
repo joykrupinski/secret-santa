@@ -45,7 +45,7 @@ nicht geht:
 **Falten:** Jede Seite hat oben einen großen Etikettstreifen (z. B. „RUNDE 2 · MARKUS · erst öffnen, wenn die
 Spielleitung es sagt“) und darunter eine gestrichelte Linie. Klappe die **Unterkante der Seite nach oben bis an diese
 gestrichelte Linie**, Text nach innen. Der Falz liegt dann genau auf den kleinen Strichen am Seitenrand. Das Etikett
-bleibt sichtbar, der Inhalt ist verdeckt. Bei dünnem Papier zusätzlich in einen Umschlag (C5) stecken oder ein zweites
+bleibt sichtbar, der Inhalt ist verdeckt. Bei dünnem Papier zusätzlich in einen Umschlag (C4) stecken oder ein zweites
 Mal falten.
 
 **Mehrseitige Umschläge:** Bei Einführung, Beweisen und Lösung steht auf Folgeseiten dasselbe Etikett mit „(Seite 2/2)“

@@ -13,20 +13,25 @@ CSS = r"""
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; background: #fff; color: #1d1d1d; }
 body { font-family: 'Bitstream Charter', 'Caladea', 'DejaVu Serif', serif; }
-.page { width: 210mm; height: 297mm; padding: 9mm 15mm 9mm 15mm; position: relative; overflow: hidden;
+.page { width: 210mm; height: 297mm; padding: 8mm 11mm 7mm 11mm; position: relative; overflow: hidden;
         page-break-after: always; break-after: page; display: flex; flex-direction: column; }
 .page:last-child { page-break-after: auto; break-after: auto; }
-.label { border: 2.2px solid #7a1f1f; border-radius: 3mm; padding: 3mm 5mm 2.5mm; text-align: center;
+.label { border: 2px solid #7a1f1f; border-radius: 4mm; padding: 3.2mm 12mm 2.8mm; text-align: center;
          font-family: 'Inter', sans-serif; color: #7a1f1f; position: relative; }
 .label .l1 { font-size: 20pt; font-weight: 800; letter-spacing: .04em; }
-.label .l2 { font-size: 11pt; font-weight: 500; color: #333; margin-top: .6mm; }
-.label .stars { position: absolute; top: 2.6mm; font-size: 14pt; color: #2f5d3a; }
+.label .l2 { font-size: 10.5pt; font-weight: 600; color: #2f5d3a; margin-top: .8mm; letter-spacing: .06em; text-transform: uppercase; }
+.label .stars { position: absolute; top: 2.6mm; font-size: 16pt; color: #2f5d3a; }
 .label .stars.l { left: 5mm; } .label .stars.r { right: 5mm; }
 .fold { margin-top: 4mm; border-top: 1.6px dashed #666; text-align: center; font-family: 'Inter', sans-serif;
         font-size: 8.5pt; color: #666; padding-top: 1mm; }
 .foldmark { position: absolute; top: 166mm; width: 7mm; border-top: 1.2px solid #999; }
 .foldmark.l { left: 0; } .foldmark.r { right: 0; }
-.content { margin-top: 9mm; flex: 1; overflow: hidden; font-size: 12pt; line-height: 1.33; }
+.cframe { margin-top: 5.5mm; flex: 1; min-height: 0; border: 2px solid #7a1f1f; border-radius: 4mm; padding: 3.8mm 5.5mm 2.2mm;
+          position: relative; display: flex; flex-direction: column; }
+.cframe .st { position: absolute; top: -3.4mm; font-size: 14pt; line-height: 1; color: #2f5d3a; background: #fff; padding: 0 1.5mm; }
+.cframe .st.l { left: 6mm; } .cframe .st.r { right: 6mm; }
+.cframe .st.bl { top: auto; bottom: -3.2mm; left: 6mm; } .cframe .st.br { top: auto; bottom: -3.2mm; right: 6mm; }
+.content { flex: 1; overflow: hidden; font-size: 12pt; line-height: 1.3; }
 .content.en { font-size: 11.5pt; line-height: 1.3; }
 h1.title { font-family: 'Inter', sans-serif; font-weight: 800; color: #7a1f1f; text-align: center; font-size: 22pt; margin: 0 0 1mm; }
 h1.small-title { font-size: 18pt; }
@@ -39,19 +44,19 @@ p { margin: 0 0 1.6mm; }
 ul, ol { margin: 0 0 1.5mm; padding-left: 6mm; }
 li { margin-bottom: .9mm; }
 table.tl { border-collapse: collapse; width: 100%; margin-bottom: 1mm; }
-table.tl td { vertical-align: top; padding: .5mm 1.5mm .7mm 0; }
+table.tl td { vertical-align: top; padding: .4mm 1.5mm .5mm 0; }
 table.tl td:first-child { font-family: 'Inter', sans-serif; font-weight: 700; white-space: nowrap; color: #2f5d3a; font-size: 10.5pt; padding-top: .9mm; width: 1%; padding-right: 3mm; }
 .role { font-style: italic; }
 .status { border: 2px solid #1d1d1d; padding: 2mm 4mm; margin: 0 0 2mm; border-radius: 2mm; }
 .status b { font-family: 'Inter', sans-serif; font-size: 12.5pt; }
-.rule { font-size: 10.5pt; color: #444; border-top: 1px dotted #999; padding-top: 1mm; margin-top: 2mm; }
-.small { font-size: 10.5pt; color: #444; }
+.rule { font-size: 11pt; color: #444; border-top: 1px dotted #999; padding-top: 1mm; margin-top: 2mm; }
+.small { font-size: 11pt; color: #444; }
 .center { text-align: center; }
 .lead { font-size: 12.5pt; }
 ol.rules li { margin-bottom: 1.4mm; }
 svg.plan { width: 100%; height: 205mm; display: block; margin: 0 auto; }
 svg.tracks { width: 100%; height: 64mm; display: block; }
-.doc { border: 1.2px solid #8a7a5a; border-radius: 1.5mm; padding: 2.5mm 4mm; margin: 0 0 3mm; }
+.doc { border: 1.2px solid #8a7a5a; border-radius: 1.5mm; padding: 2.2mm 4mm; margin: 0 0 2.4mm; background: #fff; }
 .doc-head { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 10.5pt; color: #5a4a2a; letter-spacing: .03em; margin-bottom: 1.5mm; }
 .doc-head span { font-weight: 400; }
 .protokoll { font-family: 'Courier 10 Pitch', 'Liberation Mono', monospace; font-size: 11.5pt; }
@@ -97,7 +102,8 @@ def page(l1, l2, inner, n=None, tot=None, cls=""):
     return (f'<section class="page" data-label="{html.escape(l1)}{" "+str(n) if n else ""}">'
             + label(l1, l2, n, tot)
             + '<div class="foldmark l"></div><div class="foldmark r"></div>'
-            + f'<div class="content {cls}">{inner}</div></section>')
+            + '<div class="cframe"><span class="st l">✶</span><span class="st r">✶</span><span class="st bl">✶</span><span class="st br">✶</span>'
+            + f'<div class="content {cls}">{inner}</div></div></section>')
 
 def ul(items, tag="ul"):
     return f"<{tag}>" + "".join(f"<li>{i}</li>" for i in items) + f"</{tag}>"
