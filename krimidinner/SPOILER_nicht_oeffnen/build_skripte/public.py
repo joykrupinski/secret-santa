@@ -168,7 +168,7 @@ Vielleicht wisst ihr es selbst noch nicht einmal.</p>
 <li>Ansonsten gilt: <b>Niemand lügt</b>. Ausnahme: die Person, die es getan hat. Sie erfährt es in Runde 2 – und darf ab dann lügen.</li>
 <li>Am Ende schreibt jede Person einen <b>Haftbefehl</b>. Erst danach wird die Lösung geöffnet.</li>
 </ol>
-<p class="small">Ericks Umschläge enthalten unter dem deutschen Text eine englische Übersetzung. Deshalb sind sie länger – das hat nichts zu bedeuten.</p>
+<p class="small">Ericks Umschläge enthalten zusätzlich eine Seite mit englischer Übersetzung. Deshalb sind sie dicker – das hat nichts zu bedeuten.</p>
 """,
 """<h2 class="center">Das Haus Lärche – Grundriss</h2>
 <p class="center small">von Matthias persönlich gezeichnet (Maßstab: „ungefähr“)</p>
@@ -335,7 +335,7 @@ BEWEIS[3] = [
 <div class="doc">
 <div class="doc-head">FUNDSACHE · 01:30</div>
 <p>Markus wollte für die Kommissarin den Weg hinter dem Haus freischaufeln. Unter der untersten Stufe der
-<b>Außentreppe</b>, halb im Schnee, Einband nach oben, kaum eingeschneit: <b>Sternhagels schwarzes Notizbuch</b>.
+<b>Außentreppe</b>, halb im Schnee, Einband nach oben, nicht eingeschneit: <b>Sternhagels schwarzes Notizbuch</b>.
 Die Einträge des Abends:</p>
 </div>
 <div class="notizbuch">
@@ -349,7 +349,7 @@ Die Einträge des Abends:</p>
 <p class="nb-last">Letzte Seite, groß unterstrichen: <u>„Stille Nacht, tödliche Nacht“</u> – Roman in sieben Geheimnissen.</p>
 </div>
 <div class="en-box"><b>For Erick (summary):</b> At 01:30 Markus, shovelling the path behind the house, finds
-Sternhagel's black notebook under the bottom step of the outside staircase, half in the snow, barely snowed over. Tonight's
+Sternhagel's black notebook under the bottom step of the outside staircase, half in the snow, not snowed over. Tonight's
 entries: 18:40 G. wraps a present in 38 seconds, 40 rolls of paper in her suitcase, “training for something”. 18:45 D. –
 binder “PROJECT 55 – 55 things I'll finally do at 55” hidden in a box labelled “Taxes 2019”. <b>[One page torn out – only “19:1…” is
 legible at the fold.]</b> 19:30 R. – the “home-baked” cardamom pastries are from Bageri Bølle, Nørrebro. 20:10 M. –

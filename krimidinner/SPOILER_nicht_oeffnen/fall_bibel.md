@@ -41,7 +41,7 @@ fällt aus, die „Gitarre“ verstummt im selben Moment und setzt 42 Sekunden s
 | 19:30 | Sternhagel probiert Ruhamas Kringel: Bageri Bølle. Notizbuch: R. |
 | 20:10 | Notizbuch: M. (38 cm). |
 | 20:35 | Sternhagel zitiert den ersten Satz. Erick erkennt seinen Satz und verschüttet Rotwein (Dorit streut Salz drauf, R3). |
-| 20:40–20:50 | Erick „kurz raus“ (R1), tatsächlich im Flur mit Dorits signiertem „Tannennacht“, „…pas possible…“ (Markus sieht es, 20:45, R3). |
+| 20:40–20:50 | Erick „kurz raus“ (R1), tatsächlich in der Diele mit Dorits signiertem „Tannennacht“, „…pas possible…“ (Markus sieht es, 20:45, R3). |
 | 21:00 | Markus schmuggelt die Konsole auf den Dachboden, Sternhagel sieht es. Notizbuch: Mk. |
 | 21:05 | Sternhagel ertappt Joy am Technikraum. Notizbuch: J. |
 | 21:30 | Ankündigung des Romans mit dem Notizbuch. |

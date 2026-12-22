@@ -1,6 +1,6 @@
 # Tannennacht im Haus Lärche: Spielleitung (spoilerfrei)
 
-Weihnachts-Krimidinner für 7 Personen · Freitag, 25.12.2026 · ca. 17:00–21:30 Uhr · 3 Runden zu 3 Gängen
+Weihnachts-Krimidinner für 7 Personen · Freitag, 25.12.2026 · ca. 17:00–22:00 Uhr · 3 Runden zu 3 Gängen
 
 > Diese Datei enthält **keinen Spoiler**. Joy kann sie ganz lesen und trotzdem mitraten.
 > Alles mit Lösung liegt im Ordner `SPOILER_nicht_oeffnen/`. Den Ordner nicht öffnen, die PDF nicht durchblättern.
@@ -68,7 +68,7 @@ eines Umschlags zusammen falten und mit einer Büroklammer verbinden.
 | 32–33 | RUNDE 3 · ERICK | Runde 3 |
 | 34–35 | LÖSUNG | Ende |
 
-Ericks Umschläge sind immer zwei Seiten lang, weil die englische Übersetzung darunter steht. Das ist Absicht und
+Ericks Umschläge sind immer zwei Seiten lang, weil eine Seite mit englischer Übersetzung dazukommt. Das ist Absicht und
 verrät nichts.
 
 Danach `namenskarten_haftbefehle.pdf` drucken. Die darfst du ganz normal ansehen.
@@ -109,14 +109,14 @@ Danach `namenskarten_haftbefehle.pdf` drucken. Die darfst du ganz normal ansehen
 | 19:00–20:00 | **Hauptgang** und Befragung Runde 2 | alle |
 | 20:00 | Pause, Dessert vorbereiten | |
 | 20:10 | **Runde 3**: Umschläge „Runde 3“ verteilen, 5 Min. lesen, Beweise Runde 3 vorlesen | Ruhama liest die Beweise |
-| 20:15–20:50 | **Dessert**, Geständnisse der Geheimnisse, letzte Befragung | alle |
-| 20:50 | **Haftbefehle** ausfüllen (10 Min., jede Person für sich), einsammeln | alle |
-| 21:00 | Haftbefehle reihum vorlesen, jede Person begründet in einem Satz | alle |
-| 21:10 | Umschlag **LÖSUNG** öffnen und laut vorlesen | Grace |
-| 21:20 | Punkte zählen, **Awards** verleihen | Erick verkündet die Awards |
-| 21:30 | Feuerzangenbowle, die Sternhagel verpasst hat | |
+| 20:15–21:00 | **Dessert**, Geständnisse der Geheimnisse, letzte Befragung | alle |
+| 21:00 | **Haftbefehle** ausfüllen (10 Min., jede Person für sich), einsammeln | alle |
+| 21:10 | Haftbefehle reihum vorlesen, jede Person begründet in einem Satz | alle |
+| 21:25 | Umschlag **LÖSUNG** öffnen und laut vorlesen | Grace |
+| 21:35 | Punkte zählen, **Awards** verleihen | Erick verkündet die Awards |
+| 21:50 | Feuerzangenbowle, die Sternhagel verpasst hat | |
 
-Puffer: Wenn das Essen länger dauert, einfach die Befragungszeit strecken. Runde 3 sollte mindestens 30 Minuten haben.
+Puffer: Wenn das Essen länger dauert, einfach die Befragungszeit strecken. Runde 3 sollte mindestens 40 Minuten haben, hier kippt der Fall. Runde 2 (Hauptgang) darf gern auf 75 Minuten wachsen.
 
 **Rundenablauf (jedes Mal gleich)**
 1. Spielleitung: „Bitte öffnet jetzt eure Umschläge für Runde X.“

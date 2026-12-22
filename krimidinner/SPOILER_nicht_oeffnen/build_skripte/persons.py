@@ -18,7 +18,7 @@ P[1]["Matthias"] = dict(
           "persönlich begrüßt. Sein zweiter Stolz: König Knackfried, ein 1,20&nbsp;m großer Eichen-Nussknacker, "
           "selbst geschnitzt. Matthias kennt jede Schraube im Haus – und jeden Zentimeter des Grundstücks. Leider.",
     abend=[
-        ("21:50", "Du bringst Sternhagel in die Werkstatt, machst ihm den Kaminofen an und holst Brennholz."),
+        ("21:50", "Du bringst Sternhagel in die Werkstatt, machst ihm den Kaminofen an und holst Brennholz aus dem Korb in der Anbau-Diele."),
         ("21:58", "Er zündet sich eine Zigarre an und sagt süffisant: „Ihre Werkstatt steht übrigens 38 Zentimeter "
                   "auf meinem Grund. Frohe Weihnachten, Herr Ingenieur.“"),
         ("22:00", "Du gehst durch die Innentür zurück. Hinter dir klackt der Riegel: Er hat sich eingeschlossen."),
@@ -574,7 +574,7 @@ P[3]["Markus"] = dict(
         ("22:28", "LebkuchenMarkus: „Muss weg, Schwiegermama-Alarm.“"),
     ],
     frage=[
-        "Um ca. 20:45 sahst du Erick im Flur mit Dorits signiertem „Tannennacht“. Er starrte auf die erste Seite "
+        "Um ca. 20:45 sahst du Erick in der Diele mit Dorits signiertem „Tannennacht“. Er starrte auf die erste Seite "
         "und murmelte auf Französisch, du verstandest nur „…pas possible…“. Dann: „Alles gut. Zu viel Wein.“",
         "Das Dachfenster hast du um 22:20 aufgerissen und den Schnee vom Sims gewischt, um rauszuschauen. Raus bist "
         "du nicht.",
