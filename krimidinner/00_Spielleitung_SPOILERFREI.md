@@ -218,7 +218,7 @@ Orden aus Goldpapier.
 > 👗 **Dresscode: „Festlich verdächtig“**: Samt, Glitzer, Strick, und **ein Accessoire, das dich verdächtig macht**
 > (Sonnenbrille, Lupe, Handschuhe, Pfeife, Perlenkette, Trenchcoat …).
 > 🍽️ Drei Gänge, drei Runden, ein Haftbefehl.
-> ⏰ Ca. 17:00–21:30. Bitte pünktlich: Wer zu spät kommt, macht sich verdächtig.
+> ⏰ Ca. 17:00–22:00. Bitte pünktlich: Wer zu spät kommt, macht sich verdächtig.
 >
 > Eure Rollen vorab:
 > 🪵 **Matthias**, der Bauherr: kennt jeden Balken im Haus Lärche und jeden Zentimeter des Grundstücks.
