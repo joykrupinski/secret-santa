@@ -46,7 +46,7 @@ P[1]["Matthias"] = dict(
 
 P[1]["Dorit"] = dict(
     rolle="Die Hausherrin. 54 Jahre – in einer Woche 55, aber das muss ja keiner wissen. Unglaublich neugierig: "
-          "Klappt im Haus irgendwo eine Tür, weiß Dorit, wer es war. Am glücklichsten im Garten. Hat Sternhagel eingeladen, weil man an Heiligabend "
+          "Klappt im Haus irgendwo eine Tür, weiß Dorit, wer es war. Am glücklichsten im Garten. Hat Sternhagel eingeladen, weil man am Weihnachtsabend "
           "niemanden allein lässt. Bereut es seit 21:30 ein ganz kleines bisschen.",
     abend=[
         ("21:50–22:00", "Küche, Glühwein nachfüllen. Ruhama und Grace spülen."),
@@ -176,13 +176,13 @@ P[1]["Grace"] = dict(
 
 P[1]["Markus"] = dict(
     rolle="Der Stratege. 27 Jahre, lebt mit Grace in NRW. Denkt immer drei Züge voraus – im Spiel wie im Leben. "
-          "Hat Dorits Heiligabend-Bildschirmverbot höflich abgenickt. Sehr höflich. Und hat einen Riecher dafür, "
+          "Hat Dorits Weihnachtsabend-Bildschirmverbot höflich abgenickt. Sehr höflich. Und hat einen Riecher dafür, "
           "wenn irgendwo im Haus etwas nicht stimmt.",
     abend=[
         ("21:50–21:58", "Wohnzimmer."),
         ("21:58", "Du steigst heimlich die Klappleiter hoch auf den Dachboden. Warum? Siehe Geheimnis."),
         ("22:00–22:29", "Dachboden. Er ist gut gedämmt – von unten hörst du fast nichts."),
-        ("22:20", "Das WLAN bricht zusammen. Du fluchst (leise)."),
+        ("22:20", "Das WLAN bricht zusammen. Du schimpfst (leise)."),
         ("22:29", "Runter ins Wohnzimmer."),
         ("23:00", "Matthias und du wollt Sternhagel zur Feuerzangenbowle holen. Die Innentür zur Werkstatt ist "
                   "verriegelt. Ihr geht außen herum (Ostseite) zur Seitentür – zu, aber nicht abgeschlossen."),
@@ -498,7 +498,7 @@ P[3]["Ruhama"] = dict(
     frage=[
         "Im Haus gibt es Deckenlautsprecher, die man per App vom Handy bespielt. Erick hat das gestern mit seinem Handy ausprobiert, einem alten Pixel.",
         "Ericks Gitarrenkoffer lag um 23:30 unter dem Bett. Um 17:00 hattest du ihm aus Spaß eine rote "
-        "Geschenkschleife umgebunden („Heiligabend = Gitarrenpause!“), mit Doppelknoten. Um 23:30 saß die Schleife "
+        "Geschenkschleife umgebunden („Weihnachten = Gitarrenpause!“), mit Doppelknoten. Um 23:30 saß die Schleife "
         "noch genau so da.",
         "Ericks Demo „Snow over Nyhavn“ hat er im Sommer in Kopenhagen aufgenommen. In der Bridge greift er einmal "
         "daneben und lacht kurz „ha“. Live spielt er die Stelle längst fehlerfrei.",

@@ -14,7 +14,7 @@ CARDS = [
     ("Grace", "Die Menschenkennerin", "Liest Menschen wie offene Bücher."),
     ("Markus", "Der Stratege", "Denkt immer drei Züge voraus."),
     ("Erick", "Der Künstler · The Artist", "Songs, Geschichten und jede Boulderwand, die nicht bei drei oben ist."),
-    ("Leopold Sternhagel", "In Gedenken", "Bestsellerautor. Nachbar. Besitzer eines schwarzen Notizbuchs. † Heiligabend, 23:05"),
+    ("Leopold Sternhagel", "In Gedenken", "Bestsellerautor. Nachbar. Besitzer eines schwarzen Notizbuchs. Gefunden am 24.12., 23:05"),
 ]
 
 CSS = r"""

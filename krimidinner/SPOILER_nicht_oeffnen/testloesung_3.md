@@ -1,6 +1,6 @@
 # Testlösung 3 – Blindtest „Tannennacht im Haus Lärche“
 
-Getestet: `umschlaege.html` (35 Seiten), der Reihe nach gelesen, ohne fall_bibel / testloesung 1+2 / build_skripte.
+Getestet: `umschlaege.html` (35 Seiten), der Reihe nach gelesen, ohne fall_akte / testloesung 1+2 / build_skripte.
 Simuliert: aufmerksame Gruppe; pro Runde nur Beweis-Umschläge, Pflicht-Infos und naheliegende Direktfragen. Täter-Teile der Täterperson ignoriert, Annahme: geschickte Lügen.
 
 **Ergebnis kurz:** Lösung = Erick, mein Tipp ab Runde 1 = Erick. Fall ist fair, widerspruchsarm und hat in Runde 3 einen sehr guten Aha-Moment. Er ist aber eher **zu leicht**: Das Motiv zeigt ab Runde 2 so klar auf Erick, dass Runde 3 nur noch klärt, *wie* er es gemacht hat, nicht mehr, *wer* es war. **Schwierigkeit 4/10.**
@@ -113,7 +113,7 @@ Nötig ist keiner davon, das Spiel funktioniert auch so. Wenn die Gruppe nicht s
 3. Dorits 19:15-Info → Runde 3 (F).
 4. Graces R1-Ziel: „Was hat Papa vorne so lange gemacht?“ (Ruhamas R1-Ziel geändert in „Wo war Markus nach 22:00?“).
 5. Markus R2: „gleich danach“ statt „in dem Moment“.
-6. Lücke 22:17–22:21: Holzstapel neben der Außentreppe (Ericks R2-Wahrheit, Lösung, Fall-Bibel; Matthias R3 F nennt den Holzstapel als fairen Hinweis).
+6. Lücke 22:17–22:21: Holzstapel neben der Außentreppe (Ericks R2-Wahrheit, Lösung, Fall-Akte; Matthias R3 F nennt den Holzstapel als fairen Hinweis).
 7. Markus R3: Chat-Protokoll steht direkt hinter „lies es vor:“, der Treppen-Absatz danach.
 
-Zusätzlich: Erick-Rolle in R1 ohne Frankreich, 20:35/„flau“-Eintrag neutralisiert, Erick ohne Balkon-Erwähnung in der Rolle; Matthias' Schuhgröße 45 in R1 (Markus F); Graces „Musik lauter“ (Punkt 5 der Unschärfen) entfernt. Ranglisten-Simulation steht in fall_bibel.md, Abschnitt 6.
+Zusätzlich: Erick-Rolle in R1 ohne Frankreich, 20:35/„flau“-Eintrag neutralisiert, Erick ohne Balkon-Erwähnung in der Rolle; Matthias' Schuhgröße 45 in R1 (Markus F); Graces „Musik lauter“ (Punkt 5 der Unschärfen) entfernt. Ranglisten-Simulation steht in fall_akte.md, Abschnitt 6.

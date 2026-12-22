@@ -1,6 +1,6 @@
 # Testlösung „Tannennacht im Haus Lärche“ (SPOILER)
 
-Testdetektiv-Durchlauf auf Basis von `umschlaege.html`. `fall_bibel.md` und `build_skripte/` wurden nicht geöffnet.
+Testdetektiv-Durchlauf auf Basis von `umschlaege.html`. `fall_akte.md` und `build_skripte/` wurden nicht geöffnet.
 
 **Hinweis zur Blindheit:** Ein erster `grep` nach dem Wort „Lösung“ hat versehentlich eine Zeile aus Ericks Runde-3-Umschlag angezeigt („Du bist der Täter“). Ericks Runde-2/3-Umschläge liegen außerdem in der Seitenfolge vor den Lösungsseiten. Der Test war also nicht vollständig blind. Ich habe die Herleitung trotzdem bewusst nur aus dem aufgebaut, was am Tisch hörbar ist (Beweis-Umschläge, Pflicht-Infos, Direktfragen). Den Wahrheits-Teil von Ericks Umschlag habe ich ignoriert und angenommen, dass Erick geschickt lügt.
 
@@ -126,7 +126,7 @@ Nichts Verletzendes gefunden.
 
 ## Erledigt (Überarbeitung nach dem Test)
 
-1. **Abspielposition korrigiert:** Joys Runde-3-Protokoll und Lösungsseite 1 nennen jetzt „fortgesetzt bei 3:10 von 3:41“ (1074 s = 4 × 221 s + 190 s). Die Fall-Bibel ist angepasst.
+1. **Abspielposition korrigiert:** Joys Runde-3-Protokoll und Lösungsseite 1 nennen jetzt „fortgesetzt bei 3:10 von 3:41“ (1074 s = 4 × 221 s + 190 s). Die Fall-Akte ist angepasst.
 2. **Ericks Runde-2-Umschlag** hat jetzt denselben Aufbau wie die anderen:
    - zwei Pflicht-Infos: Stiefel und Jacke hängen seit dem Nachmittag am Balkon; Sternhagel hat Ruhamas Kringel erkannt
    - zwei „Nur auf direkte Frage“-Punkte mit vorgegebenen Lügen-Antworten (Flackern um 22:20, Lyon)
@@ -137,7 +137,7 @@ Nichts Verletzendes gefunden.
    - Runde 3: Graces Grill-Anekdote („La nuit des sapins“) und Ruhamas Schleife am Gitarrenkoffer gibt es nur noch „auf direkte Frage“.
    - Runde 2: Graces Beobachtung „Musik stoppt mit dem Licht, setzt mitten im Satz ein“ gibt es nur noch auf direkte Frage. Dafür ist das Poltern auf der Gartenseite jetzt Pflicht.
    - Nach Runde 2 bleiben damit realistisch mindestens drei Verdächtige.
-   - Die Drei-Hinweise-Regel ist weiter erfüllt. Die Hinweis-Matrix in der Bibel markiert, was Pflicht und was nur auf Frage ist.
+   - Die Drei-Hinweise-Regel ist weiter erfüllt. Die Hinweis-Matrix in der Fall-Akte markiert, was Pflicht und was nur auf Frage ist.
 5. **Kleinigkeiten:**
    - Einführung: „22:25–22:35 treffen alle sieben nach und nach ein“ statt „ab 22:30 alle sieben“, Deutsch und Englisch.
    - Erick hilft nach 21:50 noch beim Abräumen, bevor er um ca. 21:58 auf der Treppe ist.
@@ -146,6 +146,6 @@ Nichts Verletzendes gefunden.
 6. **Keine echte Überraschung mehr:**
    - Dorits Geheimnis ist jetzt eine fiktive Löffelliste („55 Dinge, die ich mit 55 endlich mache“) statt einer Überraschungsparty.
    - Ericks Geheimnis ist ein Weihnachtssong für die Familie (Premiere um Mitternacht der Spielhandlung) statt eines Geburtstagssongs.
-   - Notizbuch, Lösung und Bibel sind angepasst.
+   - Notizbuch, Lösung und Fall-Akte sind angepasst.
 7. **Längenbalance:** Abweichung pro Runde maximal ±11 % (R1 −9 bis +6 %, R2 −7 bis +11 %, R3 −6 bis +10 %).
-8. **Neu gebaut:** `umschlaege.html`, `umschlaege.pdf` (weiterhin 35 Seiten, gleiche Seitenfolge, keine Überläufe) und `fall_bibel.md`. Die Skripte liegen in `build_skripte/`; sie lesen und schreiben mit den Pfaden aus dem ursprünglichen Scratchpad, also bei Bedarf in `build.py` und `namen.py` anpassen.
+8. **Neu gebaut:** `umschlaege.html`, `umschlaege.pdf` (weiterhin 35 Seiten, gleiche Seitenfolge, keine Überläufe) und `fall_akte.md`. Die Skripte liegen in `build_skripte/`; sie lesen und schreiben mit den Pfaden aus dem ursprünglichen Scratchpad, also bei Bedarf in `build.py` und `namen.py` anpassen.

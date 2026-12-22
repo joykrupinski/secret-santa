@@ -123,7 +123,7 @@ INTRO_DE = [
 """
 <h1 class="title">Tannennacht im Haus Lärche</h1>
 <p class="subtitle">Ein Weihnachts-Krimidinner in drei Gängen</p>
-<p class="lead">Heiligabend 2026. Seit dem Nachmittag tobt ein Schneesturm, wie ihn das Tal seit Jahrzehnten nicht
+<p class="lead">Weihnachtsabend, 24. Dezember 2026. Seit dem Nachmittag tobt ein Schneesturm, wie ihn das Tal seit Jahrzehnten nicht
 gesehen hat. Drinnen duftet es nach Zimt, frischem Lärchenholz und ein bisschen nach Stolz: Matthias und Dorit haben
 ihr Haus fertig gebaut – das <b>Haus Lärche</b>, Holzbau vom Fundament bis zum First. Zum ersten Mal ist die ganze
 Familie hier versammelt: Ruhama und Erick aus Kopenhagen, Joy aus Berlin, Grace und Markus aus NRW.</p>
@@ -137,7 +137,7 @@ Um 23:05 war er tot.</p>
 <tr><td>18:30</td><td>Sternhagel kommt. Weil niemand mit ihm gerechnet hat, wird schnell ein Notgeschenk organisiert.</td></tr>
 <tr><td>19:00</td><td>Festessen.</td></tr>
 <tr><td>20:35</td><td>Sternhagel steht auf und zitiert feierlich den berühmten ersten Satz aus „Tannennacht“:
-<i>„Der Schnee fiel, als hätte der Himmel etwas zu verbergen.“</i> Höflicher Applaus.</td></tr>
+<i>„Der Schnee fiel, als hätten die Wolken etwas zu verbergen.“</i> Höflicher Applaus.</td></tr>
 <tr><td>21:30</td><td>Beim Dessert klopft er an sein Glas: „Mein nächster Roman spielt in einem Holzhaus. Mit einer
 Familie. Mit Ihnen. Ich habe Sie alle beobachtet, und – wie soll ich sagen – jeder von Ihnen hat ein Geheimnis. Es steht
 alles hier drin.“ Er klopft auf das schwarze Notizbuch. „Morgen früh lese ich Ihnen das erste Kapitel vor.“
@@ -177,7 +177,7 @@ Vielleicht wisst ihr es selbst noch nicht einmal.</p>
 
 INTRO_EN = """
 <h1 class="title">For Erick – English version</h1>
-<p><b>Christmas Eve 2026.</b> A snowstorm has been raging since the afternoon. Matthias and Dorit have just finished
+<p><b>The evening of December 24th, 2026.</b> A snowstorm has been raging since the afternoon. Matthias and Dorit have just finished
 building their house, <b>Haus Lärche</b> (“Larch House”), timber from foundation to ridge. For the first time the whole
 family is here: Ruhama and Erick from Copenhagen, Joy from Berlin, Grace and Markus from North Rhine-Westphalia.</p>
 <p>And a guest nobody really invited: <b>Leopold Sternhagel</b>, 68, the new neighbour. Bestselling author
@@ -188,7 +188,7 @@ everyone – and a black notebook he never puts down. Dorit invited him because 
 <table class="tl">
 <tr><td>18:30</td><td>Sternhagel arrives. Since nobody expected him, an emergency present is quickly organised.</td></tr>
 <tr><td>19:00</td><td>Christmas dinner.</td></tr>
-<tr><td>20:35</td><td>Sternhagel stands and solemnly quotes the famous first sentence of “Tannennacht”: <i>“The snow fell as if the sky had something to hide.”</i> Polite applause.</td></tr>
+<tr><td>20:35</td><td>Sternhagel stands and solemnly quotes the famous first sentence of “Tannennacht”: <i>“The snow fell as if the clouds had something to hide.”</i> Polite applause.</td></tr>
 <tr><td>21:30</td><td>At dessert he taps his glass: “My next novel is set in a timber house. With a family. With you. I have observed you all, and every one of you has a secret. It's all in here.” He taps the black notebook. “Tomorrow morning I'll read you the first chapter.” Silence. Someone drops a spoon.</td></tr>
 <tr><td>21:50</td><td>The storm stops abruptly. Sternhagel: “I shall now smoke a cigar in the workshop. I do not wish to be disturbed.” Matthias takes him there. The family scatters through the house.</td></tr>
 <tr><td>22:20</td><td>All lights in the house flicker, the Wi-Fi drops for almost a minute.</td></tr>
@@ -255,7 +255,7 @@ zwei bis drei Minuten von selbst aus.</i></p>
 <div class="zeitung-cols">
 <p>Leopold Sternhagel (68) zieht aufs Land. Der Autor, der fast zwanzig Jahre im Ausland lebte und dort
 Schreibwerkstätten für junge Autorinnen und Autoren leitete, gelang 2021 mit „Tannennacht“ der späte Durchbruch.
-Der erste Satz – „Der Schnee fiel, als hätte der Himmel etwas zu verbergen“ – ist inzwischen ein geflügeltes Wort.</p>
+Der erste Satz – „Der Schnee fiel, als hätten die Wolken etwas zu verbergen“ – ist inzwischen ein geflügeltes Wort.</p>
 <p>Kritiker lobten damals die „erstaunlich junge, frische Stimme“ des Romans, die man von Sternhagels früheren,
 eher schwerfälligen Werken nicht kannte. Sternhagel selbst sagt dazu nur: „Man wächst an seinen Schülern.“
 Sein neues Buch soll im Herbst erscheinen. Arbeitstitel: geheim.</p>
@@ -346,7 +346,7 @@ Die Einträge des Abends:</p>
 <p><span class="nb-t">20:10</span> M. – 38&nbsp;cm. Er weiß es. Ich weiß es. Nach Neujahr weiß es mein Anwalt.</p>
 <p><span class="nb-t">21:00</span> Mk. schleppt eine Spielkonsole auf den Dachboden. Bildschirmverbot der Hausherrin! Köstlich.</p>
 <p><span class="nb-t">21:05</span> J. mit Laptop vor dem Technikraum. „Projekt Lichterloh“?? Hackt das Haus ihrer eigenen Eltern.</p>
-<p class="nb-last">Letzte Seite, groß unterstrichen: <u>„Stille Nacht, tödliche Nacht“</u> – Roman in sieben Geheimnissen.</p>
+<p class="nb-last">Letzte Seite, groß unterstrichen: <u>„Kalte Nacht, tödliche Nacht“</u> – Roman in sieben Geheimnissen.</p>
 </div>
 <div class="en-box"><b>For Erick (summary):</b> At 01:30 Markus, shovelling the path behind the house, finds
 Sternhagel's black notebook under the bottom step of the outside staircase, half in the snow, not snowed over. Tonight's
@@ -354,7 +354,7 @@ entries: 18:40 G. wraps a present in 38 seconds, 40 rolls of paper in her suitca
 binder “PROJECT 55 – 55 things I'll finally do at 55” hidden in a box labelled “Taxes 2019”. <b>[One page torn out – only “19:1…” is
 legible at the fold.]</b> 19:30 R. – the “home-baked” cardamom pastries are from Bageri Bølle, Nørrebro. 20:10 M. –
 38 cm, “after New Year my lawyer will know”. 21:00 Mk. carries a game console into the attic despite the screen ban.
-21:05 J. with laptop at the tech room, “Project Lichterloh”, hacking her parents' house. Last page: “Silent Night, Deadly
+21:05 J. with laptop at the tech room, “Project Lichterloh”, hacking her parents' house. Last page: “Cold Night, Deadly
 Night – a novel in seven secrets”.</div>
 """,
 ]

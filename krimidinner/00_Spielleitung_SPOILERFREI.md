@@ -9,7 +9,7 @@ Weihnachts-Krimidinner für 7 Personen · Freitag, 25.12.2026 · ca. 17:00–22:
 
 ## 1. Worum es geht (Teaser)
 
-Heiligabend im frisch fertig gebauten Holzhaus von Matthias und Dorit. Draußen ein Schneesturm, drinnen die ganze
+Weihnachtsabend im frisch fertig gebauten Holzhaus von Matthias und Dorit. Draußen ein Schneesturm, drinnen die ganze
 Familie und ein ungebetener Gast: **Leopold Sternhagel**, Bestsellerautor, neuer Nachbar, Besitzer eines schwarzen
 Notizbuchs voller Geheimnisse. Um 23:05 liegt er tot in der Werkstatt. Die Straße ist dicht, die Kommissarin kommt erst
 morgen früh, und eine Person am Tisch war es.
@@ -27,7 +27,7 @@ Umschläge zu lesen und sich gegenseitig auszufragen.
 | `namenskarten_haftbefehle.pdf` | Tischkarten, Grundriss, Regelkarte, Haftbefehle, Award-Stimmzettel | alle (spoilerfrei) |
 | `SPOILER_nicht_oeffnen/umschlaege.pdf` | **alle Umschläge** inkl. Lösung (35 Seiten) | nur drucken, nicht lesen |
 | `SPOILER_nicht_oeffnen/umschlaege.html` | Quelle der PDF | nicht öffnen |
-| `SPOILER_nicht_oeffnen/fall_bibel.md` | komplette Lösung | nicht öffnen |
+| `SPOILER_nicht_oeffnen/fall_akte.md` | komplette Lösung | nicht öffnen |
 
 ---
 
@@ -206,7 +206,7 @@ Orden aus Goldpapier.
 >
 > Am **25.12. um 17:00** wird im neuen Haus von Mama und Papa gegessen, gelacht … und ermittelt.
 >
-> Heiligabend. Ein Schneesturm. Ein frisch gebautes Holzhaus. Und ein Gast, den keiner eingeladen hat: **Leopold
+> Weihnachtsabend. Ein Schneesturm. Ein frisch gebautes Holzhaus. Und ein Gast, den keiner eingeladen hat: **Leopold
 > Sternhagel**, Bestsellerautor, neuer Nachbar, Besitzer eines schwarzen Notizbuchs, in dem über **jede und jeden von
 > euch** ein Geheimnis steht. Um 23:05 liegt er tot in der Werkstatt. Die Straße ist dicht. Die Kommissarin kommt erst
 > morgen früh.
@@ -234,7 +234,7 @@ Orden aus Goldpapier.
 *(Für Erick ggf. auf Englisch:)*
 
 > 🎄🔪 **INVITATION: Fir Night at Larch House** 🔪🎄
-> **Dec 25, 5 pm.** Christmas Eve, a snowstorm, a brand-new timber house, and an uninvited guest: bestselling author
+> **Dec 25, 5 pm.** Christmas evening, a snowstorm, a brand-new timber house, and an uninvited guest: bestselling author
 > **Leopold Sternhagel**, whose black notebook holds a secret about every one of you. At 11:05 pm he's found dead in the
 > workshop. One person at the table did it. You all play yourselves, just a little more dramatic. No preparation
 > needed, everything comes in envelopes (yours in German *and* English). **Dress code: “festively suspicious”**: velvet,

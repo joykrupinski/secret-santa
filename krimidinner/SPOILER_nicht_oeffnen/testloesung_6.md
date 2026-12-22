@@ -104,7 +104,7 @@ Fazit: druckfertig; Fixes nur Politur.
 ## Erledigt
 
 1. Matthias R1: „22:20 Das Licht flackert – du stürmst los und bist um 22:21 durch die Haustür drin. Im Wohnzimmer sitzen Dorit und Ruhama.“
-2. Einführung DE/EN: „22:18–22:32 … ab 22:30 wird Karten gespielt“ bzw. „from 22:30 they play cards“ (Fall-Bibel angeglichen).
+2. Einführung DE/EN: „22:18–22:32 … ab 22:30 wird Karten gespielt“ bzw. „from 22:30 they play cards“ (Fall-Akte angeglichen).
 3. Grace R1: „… Gitarre spielen und leise dazu singen. Klingt schön.“; analog Ruhama R2: „ganz leise Gitarre und Gesang“. Erick-EN R1/R3 unverändert (wie empfohlen).
 
 Neu gebaut: umschlaege.html/pdf, 35 Seiten, kein Überlauf, Längenbalance max. ±10 %.

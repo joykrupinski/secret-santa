@@ -1,6 +1,6 @@
 # Testlösung 4 – Testdetektiv-Durchlauf „Tannennacht im Haus Lärche“
 
-Grundlage: `umschlaege.html`, der Reihe nach gelesen (als Klartext in Abschnitten). `fall_bibel.md`, ältere Testlösungen und `build_skripte/` habe ich nicht geöffnet.
+Grundlage: `umschlaege.html`, der Reihe nach gelesen (als Klartext in Abschnitten). `fall_akte.md`, ältere Testlösungen und `build_skripte/` habe ich nicht geöffnet.
 
 **Offenlegung:** Um den Grundriss (SVG) zu verstehen, habe ich einmal nach „Balkon“ gesucht. Dabei habe ich vorzeitig zwei Bruchstücke aus Runde 2 gesehen: Die Balkon-Fundmeldung nennt das Gästezimmer Garten, und laut Matthias' R2-Umschlag gehören ihm die Stiefel und er ist unschuldig. Meine R1-Rangliste stützt sich auf den Grundriss, der in R1 öffentlich ist. Matthias' Unschuld habe ich bewusst ausgeblendet. Ein leichter Bias ist trotzdem möglich.
 
@@ -146,7 +146,7 @@ Nötig ist nur Vorschlag 1. Vorschläge 2 und 3 helfen, das Zielbild auch für s
 
 1. Stiefel-Widerspruch: Markus R1 (F) lautet jetzt „Matthias hat Schuhgröße 45. Du hast ihm letztes Jahr Gummistiefel mit grobem Profil geschenkt.“ Passt zu R2 und Lösung (Gr. 45, seine Größe).
 2. R1-Frühlösung gedämpft: Grace R1 „Klingt schön. Du denkst: Fleißig, der Mann übt.“ Zusätzlich bei Erick R1 (DE/EN) „immer wieder dieselbe Stelle“ entfernt („Du feilst an deinem Song …“). Das Wiederholungsdetail steht nur noch in R3.
-3. Smart-Home-Protokoll: Quelle „Pixel-7“ an beiden Stellen, Joy R3 (F) „Wem es gehört, zeigt die App nicht.“ Bindeglied: Ruhama R3 (F) „Erick hat das gestern mit seinem Handy ausprobiert, einem alten Pixel.“ Ericks R3-Umschlag (DE/EN) kennt seinen Gerätenamen. Lösung und Fall-Bibel angepasst.
+3. Smart-Home-Protokoll: Quelle „Pixel-7“ an beiden Stellen, Joy R3 (F) „Wem es gehört, zeigt die App nicht.“ Bindeglied: Ruhama R3 (F) „Erick hat das gestern mit seinem Handy ausprobiert, einem alten Pixel.“ Ericks R3-Umschlag (DE/EN) kennt seinen Gerätenamen. Lösung und Fall-Akte angepasst.
 4. „Licht ausgeht/ausging“ → „flackert/flackerte“ in Erick R2 (DE/EN), Erick R3 (DE/EN) und Lösung.
 5. Grace R3: „(die Kamera stand am Fenster)“.
 

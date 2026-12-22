@@ -1,6 +1,6 @@
 # Testlösung 2: Schwierigkeitstest „Tannennacht im Haus Lärche“
 
-Grundlage: nur `umschlaege.html`, der Reihe nach gelesen. `fall_bibel.md`, `testloesung.md` und `build_skripte/` habe ich nicht geöffnet.
+Grundlage: nur `umschlaege.html`, der Reihe nach gelesen. `fall_akte.md`, `testloesung.md` und `build_skripte/` habe ich nicht geöffnet.
 Simuliert habe ich eine aufmerksame Gruppe aus 7 Personen. Sie hört die Pflicht-Infos und stellt naheliegende direkte Fragen. Ab Runde 2 lügt die Täterperson geschickt.
 
 ---

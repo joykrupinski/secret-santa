@@ -1,4 +1,4 @@
-# Fall-Bibel: „Tannennacht im Haus Lärche“
+# Fall-Akte: „Tannennacht im Haus Lärche“
 
 > **SPOILER.** Diese Datei enthält die komplette Lösung. Nicht öffnen, wenn du mitspielst.
 

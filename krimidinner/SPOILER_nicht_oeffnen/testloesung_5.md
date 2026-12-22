@@ -1,6 +1,6 @@
 # Testlösung 5 – Blindtest „Tannennacht im Haus Lärche“ (finale Abnahme vor dem Druck)
 
-Gelesen strikt der Reihe nach (Text per Python aus `umschlaege.html` extrahiert, abschnittsweise gelesen; Grundriss-SVG einmal im Quelltext angeschaut). `fall_bibel.md`, `testloesung*.md` und `build_skripte/` nicht geöffnet. Hinweis zur Methode: Beim Lesen in Reihenfolge stehen die Täter-Umschläge von Erick (R2/R3) **vor** den Umschlägen von R3. Ab R2 habe ich also die Wahrheit gekannt; die Ranglisten für R2 sind deshalb bewusst aus Sicht des Tisches geschätzt (Erick lügt gemäß Anweisung), nicht aus meinem Wissen.
+Gelesen strikt der Reihe nach (Text per Python aus `umschlaege.html` extrahiert, abschnittsweise gelesen; Grundriss-SVG einmal im Quelltext angeschaut). `fall_akte.md`, `testloesung*.md` und `build_skripte/` nicht geöffnet. Hinweis zur Methode: Beim Lesen in Reihenfolge stehen die Täter-Umschläge von Erick (R2/R3) **vor** den Umschlägen von R3. Ab R2 habe ich also die Wahrheit gekannt; die Ranglisten für R2 sind deshalb bewusst aus Sicht des Tisches geschätzt (Erick lügt gemäß Anweisung), nicht aus meinem Wissen.
 
 ---
 
@@ -138,6 +138,6 @@ Keine Widersprüche bei Größen (Gr. 45 „fast jede Person“), Wissen (nieman
 
 1. Ortslücke Brennholz: Matthias R1 „… und holst Brennholz aus dem Korb in der Anbau-Diele.“
 2. Einführung: „Ericks Umschläge enthalten zusätzlich eine Seite mit englischer Übersetzung. Deshalb sind sie dicker – das hat nichts zu bedeuten.“ (Spielleitung entsprechend angeglichen.)
-3. Sprachliche Kleinigkeiten: Notizbuch „nicht eingeschneit“ (DE und englische Zusammenfassung); Markus R3 „in der Diele“ statt „im Flur“ (Fall-Bibel angeglichen).
+3. Sprachliche Kleinigkeiten: Notizbuch „nicht eingeschneit“ (DE und englische Zusammenfassung); Markus R3 „in der Diele“ statt „im Flur“ (Fall-Akte angeglichen).
 
 Optionaler Schwierigkeits-Vorschlag bewusst nicht umgesetzt. Neu gebaut: 35 Seiten, kein Überlauf, Längenbalance max. ±10 %.
