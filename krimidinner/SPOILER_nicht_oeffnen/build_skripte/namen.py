@@ -8,9 +8,9 @@ OUT = "/home/user/secret-santa/krimidinner/SPOILER_nicht_oeffnen/build_skripte/n
 
 CARDS = [
     ("Matthias", "Der Bauherr", "Kennt jeden Balken im Haus Lärche – und jeden Zentimeter des Grundstücks."),
-    ("Dorit", "Die Hausherrin", "Bei ihr hat sogar die Gewürzschublade ein Inhaltsverzeichnis."),
-    ("Ruhama", "Die Weltbürgerin", "Verhandelt alles. Sogar den letzten Bratapfel."),
-    ("Joy", "Die Tüftlerin", "Baut Dinge, die es vorher nicht gab – am liebsten nachts."),
+    ("Dorit", "Die Hausherrin", "Unglaublich neugierig – und am glücklichsten im Garten."),
+    ("Ruhama", "Die Weltbürgerin", "Diskutiert leidenschaftlich gern. Über alles."),
+    ("Joy", "Die Tüftlerin", "Baut Dinge, die es vorher nicht gab – am liebsten mit viel Tee."),
     ("Grace", "Die Menschenkennerin", "Liest Menschen wie offene Bücher."),
     ("Markus", "Der Stratege", "Denkt immer drei Züge voraus."),
     ("Erick", "Der Künstler · The Artist", "Songs, Geschichten und jede Boulderwand, die nicht bei drei oben ist."),

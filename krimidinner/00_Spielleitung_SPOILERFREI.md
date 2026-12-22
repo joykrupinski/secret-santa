@@ -222,9 +222,9 @@ Orden aus Goldpapier.
 >
 > Eure Rollen vorab:
 > 🪵 **Matthias**, der Bauherr: kennt jeden Balken im Haus Lärche und jeden Zentimeter des Grundstücks.
-> 📁 **Dorit**, die Hausherrin: Bei ihr hat sogar die Gewürzschublade ein Inhaltsverzeichnis.
-> 🌍 **Ruhama**, die Weltbürgerin: verhandelt alles, sogar den letzten Bratapfel.
-> 💡 **Joy**, die Tüftlerin: baut Dinge, die es vorher nicht gab, am liebsten nachts.
+> 🔍 **Dorit**, die Hausherrin: unglaublich neugierig und am glücklichsten im Garten.
+> 🌍 **Ruhama**, die Weltbürgerin: diskutiert leidenschaftlich gern, über alles.
+> 💡 **Joy**, die Tüftlerin: baut Dinge, die es vorher nicht gab, am liebsten mit viel Tee.
 > 🧠 **Grace**, die Menschenkennerin: liest Menschen wie offene Bücher.
 > ♟️ **Markus**, der Stratege: denkt immer drei Züge voraus.
 > 🎸 **Erick**, der Künstler: Songs, Geschichten und jede Boulderwand, die nicht bei drei oben ist.

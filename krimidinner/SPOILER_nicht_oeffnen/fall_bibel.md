@@ -73,7 +73,7 @@ fällt aus, die „Gitarre“ verstummt im selben Moment und setzt 42 Sekunden s
 | 22:25 | Grace und Joy ins Wohnzimmer. |
 | 22:28–22:29 | Markus verabschiedet sich im Chat und kommt herunter. |
 | 22:30:02 | Erick stoppt den Stream. |
-| 22:32 | Erick im Wohnzimmer (als Letzter; öffentlich heißt es nur „22:25–22:35 treffen alle nach und nach ein“). Kartenspiel bis 23:00. |
+| 22:32 | Erick im Wohnzimmer (als Letzter; öffentlich heißt es nur „22:18–22:32 treffen alle nach und nach ein“). Kartenspiel bis 23:00. |
 | 23:05 | Matthias und Markus finden die Leiche (Innentür verriegelt, außen herum über die Ostseite). |
 | 23:30 | Ruhama oben: Schleife unberührt, Pfütze vor der Balkontür. |
 | 00:20 | Stiefel und Jacke nass am Balkon gefunden. |

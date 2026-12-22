@@ -145,7 +145,7 @@ Stille. Jemand lässt einen Löffel fallen.</td></tr>
 <tr><td>21:50</td><td>Der Schneesturm hört schlagartig auf. Sternhagel verkündet: „Ich rauche jetzt eine Zigarre in
 der Werkstatt. Ich wünsche nicht gestört zu werden.“ Matthias bringt ihn hin. Die Familie verteilt sich im Haus.</td></tr>
 <tr><td>22:20</td><td>Im ganzen Haus flackert das Licht, das WLAN fällt für knapp eine Minute aus.</td></tr>
-<tr><td>22:25–22:35</td><td>Nach und nach treffen alle sieben im Wohnzimmer ein und spielen Karten.</td></tr>
+<tr><td>22:18–22:32</td><td>Nach und nach treffen alle sieben im Wohnzimmer ein; ab 22:30 wird Karten gespielt.</td></tr>
 <tr><td>23:00</td><td>Dorit ruft: „Feuerzangenbowle!“ Matthias und Markus gehen Sternhagel holen.</td></tr>
 <tr><td>23:05</td><td>Die Tür von der Anbau-Diele in die Werkstatt ist von innen verriegelt. Die beiden gehen außen
 herum zur Seitentür – zu, aber nicht abgeschlossen. Drinnen liegt Leopold Sternhagel neben der Hobelbank. Neben ihm:
@@ -192,7 +192,7 @@ everyone – and a black notebook he never puts down. Dorit invited him because 
 <tr><td>21:30</td><td>At dessert he taps his glass: “My next novel is set in a timber house. With a family. With you. I have observed you all, and every one of you has a secret. It's all in here.” He taps the black notebook. “Tomorrow morning I'll read you the first chapter.” Silence. Someone drops a spoon.</td></tr>
 <tr><td>21:50</td><td>The storm stops abruptly. Sternhagel: “I shall now smoke a cigar in the workshop. I do not wish to be disturbed.” Matthias takes him there. The family scatters through the house.</td></tr>
 <tr><td>22:20</td><td>All lights in the house flicker, the Wi-Fi drops for almost a minute.</td></tr>
-<tr><td>22:25–22:35</td><td>One by one, all seven gather in the living room to play cards.</td></tr>
+<tr><td>22:18–22:32</td><td>One by one, all seven gather in the living room; from 22:30 they play cards.</td></tr>
 <tr><td>23:00</td><td>Dorit: “Feuerzangenbowle!” (flaming punch). Matthias and Markus go to fetch Sternhagel.</td></tr>
 <tr><td>23:05</td><td>The door from the annex corridor into the workshop is bolted from the inside. They go round the outside to the workshop's side door – closed but not locked. Sternhagel lies next to the workbench. Beside him: <b>King Knackfried</b>, Matthias's 1.20 m hand-carved oak nutcracker. Toppled. With unmistakable traces. The black notebook is gone.</td></tr>
 </table>

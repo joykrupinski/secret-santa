@@ -24,7 +24,7 @@ P[1]["Matthias"] = dict(
         ("22:00", "Du gehst durch die Innentür zurück. Hinter dir klackt der Riegel: Er hat sich eingeschlossen."),
         ("22:00–22:08", "Wohnzimmer. Du machst Kaminfeuer, Dorit ist dabei."),
         ("22:08", "Du gehst vorne raus zum Schneeschippen – grüne Daunenjacke, Lederstiefel."),
-        ("22:21", "Das Licht flackert, du stürmst durch die Haustür rein. Im Wohnzimmer sitzen Dorit und Ruhama."),
+        ("22:20", "Das Licht flackert – du stürmst los und bist um 22:21 durch die Haustür drin. Im Wohnzimmer sitzen Dorit und Ruhama."),
         ("23:05", "Du findest Sternhagel, zusammen mit Markus."),
     ],
     pflicht=[
@@ -45,8 +45,8 @@ P[1]["Matthias"] = dict(
 )
 
 P[1]["Dorit"] = dict(
-    rolle="Die Hausherrin. 54 Jahre – in einer Woche 55, aber das muss ja keiner wissen. Strukturgenie: Bei Dorit "
-          "hat sogar die Gewürzschublade ein Inhaltsverzeichnis. Hat Sternhagel eingeladen, weil man an Heiligabend "
+    rolle="Die Hausherrin. 54 Jahre – in einer Woche 55, aber das muss ja keiner wissen. Unglaublich neugierig: "
+          "Klappt im Haus irgendwo eine Tür, weiß Dorit, wer es war. Am glücklichsten im Garten. Hat Sternhagel eingeladen, weil man an Heiligabend "
           "niemanden allein lässt. Bereut es seit 21:30 ein ganz kleines bisschen.",
     abend=[
         ("21:50–22:00", "Küche, Glühwein nachfüllen. Ruhama und Grace spülen."),
@@ -81,7 +81,7 @@ P[1]["Dorit"] = dict(
 
 P[1]["Ruhama"] = dict(
     rolle="Die Weltbürgerin. 30 Jahre, lebt mit Erick in Kopenhagen, Master in Global Studies, will die Welt "
-          "retten – notfalls Land für Land. Verhandelt alles, sogar den letzten Bratapfel. Gewinnt seit drei Jahren "
+          "retten – notfalls Land für Land. Diskutiert leidenschaftlich gern, am liebsten mit Andersdenkenden. Gewinnt seit drei Jahren "
           "den Familien-Plätzchenwettbewerb mit ihren Kardamomkringeln. Verdächtig souverän.",
     abend=[
         ("21:50–22:05", "Küche, spülen mit Grace. Gegen 22:05 geht Grace nach oben."),
@@ -112,8 +112,8 @@ P[1]["Ruhama"] = dict(
 )
 
 P[1]["Joy"] = dict(
-    rolle="Die Tüftlerin. 29 Jahre, lebt in Berlin, baut Dinge, die es vorher nicht gab – am liebsten nachts, am "
-          "liebsten mit Laptop. Kennt das Smart Home ihrer Eltern besser als die Eltern selbst. Schläft im "
+    rolle="Die Tüftlerin. 29 Jahre, lebt in Berlin, baut Dinge, die es vorher nicht gab – am liebsten mit "
+          "Laptop und einer großen Kanne Tee. Kennt das Smart Home ihrer Eltern besser als die Eltern selbst. Schläft im "
           "Arbeitszimmer: Schlafsofa, drei Ladekabel, kreatives Chaos (Dorit leidet still).",
     abend=[
         ("21:50–22:13", "Arbeitszimmer im OG (Gartenseite, Rollo unten), Laptop auf. Warum? Siehe Geheimnis."),
@@ -150,7 +150,7 @@ P[1]["Grace"] = dict(
         ("21:50–22:05", "Küche, spülen mit Ruhama."),
         ("22:05", "Du gehst hoch ins Gästezimmer Straße (dein und Markus' Zimmer, Fenster nach vorne). Dort bleibst "
                   "du bis 22:25. Warum? Siehe Geheimnis."),
-        ("ab 22:05", "Durch die Holzwand hörst du Erick nebenan im Gästezimmer Garten Gitarre spielen. Klingt "
+        ("ab 22:05", "Durch die Holzwand hörst du Erick nebenan im Gästezimmer Garten Gitarre spielen und leise dazu singen. Klingt "
                      "schön. Du denkst: Fleißig, der Mann übt."),
         ("22:20", "Das Licht flackert."),
         ("22:25", "Du gehst runter ins Wohnzimmer."),
@@ -210,7 +210,7 @@ P[1]["Markus"] = dict(
 P[1]["Erick"] = dict(
     rolle="Der Künstler. Um die 32, lebt mit Ruhama in Kopenhagen. "
           "Tagsüber Software, nachts Songs, am Wochenende jede Boulderwand, die nicht bei drei oben "
-          "ist. Spricht vier Sprachen und kann in jeder davon Dorits Braten loben.",
+          "ist. Spricht vier Sprachen und kann in jeder davon Dorits Garten loben.",
     abend=[
         ("20:40–20:50", "Du gehst kurz raus aus dem Esszimmer. Zu viel Rotwein, zu viel Braten – danach geht es "
                         "wieder."),
@@ -242,7 +242,7 @@ P[1]["Erick"] = dict(
     en="""
 <p class="en-role"><b>Your role:</b> The Artist. Around 32, lives with Ruhama in Copenhagen.
 Software by day, songs by night, and on weekends every bouldering wall that can't
-escape fast enough. Speaks four languages and can praise Dorit's roast in every one of them.</p>
+escape fast enough. Speaks four languages and can praise Dorit's garden in every one of them.</p>
 <h3>What you know about tonight</h3>
 <table class="tl">
 <tr><td>20:40–20:50</td><td>You step out of the dining room for a bit. Too much red wine, too much roast – afterwards you feel better.</td></tr>
@@ -296,7 +296,7 @@ P[2]["Matthias"] = dict(
 P[2]["Dorit"] = dict(
     status=UNSCHULDIG,
     pflicht=[
-        "Du saßt im HWR direkt neben der Tür zur Anbau-Diele. Zwischen 22:10 und 22:20 ist außer Joy niemand in den "
+        "Du saßt im HWR direkt neben der Tür zur Anbau-Diele – neugierig, wie du bist, mit offenen Ohren. Zwischen 22:10 und 22:20 ist außer Joy niemand in den "
         "Anbau gegangen – und niemand kam aus dem Anbau heraus.",
         "Das Rumms um 22:13 klang nicht nach Holz. Eher schwer und dumpf, wie ein Sack Kartoffeln. Danach war es still.",
     ],
@@ -323,9 +323,9 @@ P[2]["Ruhama"] = dict(
         "schließen – Papa wollte sie nach Weihnachten richten. Man kommt also auch von außen hinein.",
     ],
     frage=[
-        "Um 21:45 hast du Sternhagel im Flur leise angezischt: „Wenn Sie das in Ihr Buch schreiben, sind Sie "
+        "Um 21:45 hast du im Flur mit Sternhagel diskutiert und ihn am Ende leise angezischt: „Wenn Sie das in Ihr Buch schreiben, sind Sie "
         "erledigt!“ Worum es ging, gehört zu deinem Geheimnis – du darfst ausweichen.",
-        "Durch die offene Küchentür zur Diele hast du ab etwa 22:05 ganz leise Gitarrenmusik von oben gehört.",
+        "Durch die offene Küchentür zur Diele hast du ab etwa 22:05 ganz leise Gitarre und Gesang von oben gehört.",
         "Zwischen 22:05 und 22:18 warst du allein in Küche und Speisekammer.",
     ],
     geheimnis="Die Kringel von Bageri Bølle. In dieser Runde darfst du noch schweigen oder flunkern. In Runde 3 "
