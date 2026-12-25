@@ -42,3 +42,15 @@
 **Funktion im Fall:** Das Detail soll nur zeigen, dass die Fenster zu waren bzw. nicht als Weg benutzt wurden (Locked-Room-Rahmen). Es kommt sonst nirgends in Fallakte oder Lösung vor und ist kein versteckter Hinweis, den die Gruppe entschlüsseln soll. Es ist auch kein Schreibfehler. Allenfalls ist die Formulierung missverständlich; ein optionaler Fix wäre „Fenster: alle zu, Scheiben innen mit Eisblumen, Riegel festgefroren“.
 
 **Antwort an Joy:** physikalische Erklärung (kalte Scheibe trotz warmem Raum), ohne Schlussfolgerung zu Zugängen oder Personen.
+
+## Tischfrage: Einladung/Roman
+
+**Fundstellen (öffentlich):**
+- Einführung: Dorit hat Sternhagel eingeladen, „weil der arme Mann doch ganz allein ist“; 18:30 Ankunft. 21:30 Ankündigung: „Mein nächster Roman spielt in einem Holzhaus. Mit einer Familie. Mit Ihnen. … Es steht alles hier drin.“
+- Beweise Runde 1, Zeitungsartikel „Der Waldbote“, **Dienstag, 3. November 2026** (also 7 Wochen *vor* dem Abend): „Sein neues Buch soll im Herbst erscheinen. Arbeitstitel: geheim.“ Außerdem Schreibwerkstätten im Ausland, „erstaunlich junge, frische Stimme“, „Man wächst an seinen Schülern.“
+
+**Missverständnis am Tisch:** Der Artikel sagt *nicht*, dass der neue Roman von dieser Nacht handelt. Das „Familien-im-Holzhaus“-Buch kündigt Sternhagel erst am Abend selbst an (21:30). Im Artikel geht es um ein „neues Buch im Herbst“ mit geheimem Titel, ohne Bezug zur Familie.
+
+**Lösung (intern):** Sternhagel wusste vorher nicht, dass Erick da ist. Er erkennt ihn erst um 19:15 (Fallakte-Zeitleiste) aus der Lyoner Schreibwerkstatt wieder. Die Einladung kam von Dorit aus Mitleid. Das Familien-Notizbuch-Projekt („Kalte Nacht, tödliche Nacht“, R3) entsteht erst am Abend. Das „neue Buch im Herbst“ im Artikel ist nicht näher bestimmt und muss es auch nicht sein. Die Zeitung dient als Motiv-Hinweis (junge Stimme, Schüler, Ausland).
+
+**Bewertung:** Kein Fehler. Die Datumsangabe ist stimmig (3. 11. 2026, vor dem 24. 12. 2026). Die Fragen „Wusste er, wer da sitzt?“ und „Was hat es mit seinen Büchern auf sich?“ sind Ermittlungsfragen und berühren das Motiv. Fall A: nicht beantworten, nur den Wortlaut des Artikels richtigstellen.
