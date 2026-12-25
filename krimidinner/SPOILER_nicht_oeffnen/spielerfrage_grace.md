@@ -24,3 +24,11 @@
 **Antwort an Grace:** neutral-erklärend, nur mit Infos aus Einführung (18:30 Ankunft, danach Notgeschenk) und ihrem Umschlag. Kein Verweis auf Notizbuch-Inhalt R3.
 
 **Änderungsbedarf:** keiner zwingend. Optional zur Klarheit für künftige Runden: Rolle umformulieren zu „… ein Notgeschenk eingepackt – direkt vor seinen Augen, weil niemand mit ihm gerechnet hatte.“
+
+## Folgefrage: „Also wusste er, was er bekommt, als ich es eingepackt hab?“
+
+**Was die Dateien festlegen:** Nur, dass Grace um 18:40 das Notgeschenk (Zigarrenkiste aus Matthias' Vorrat, Goldpapier „Sternenstaub“) eingepackt hat, während Sternhagel schon im Haus war (Ankunft 18:30), und dass er die Zeit mitgestoppt hat. Das Notizbuch (R3) notiert nur „G. verpackt ein Geschenk in 38 Sekunden“, also keinen Inhalt. Ob er gesehen hat, *was* eingepackt wurde, legt die Geschichte **nicht** fest.
+
+**Lösungsrelevanz:** Nein. Der Inhalt des Geschenks (Zigarrenkiste, Goldpapier) taucht später am Tatort auf (Aschenbecher und Kiste in R1-Tatortbeweisen, Goldpapier gehört zu Graces Red Herring). Ob Sternhagel den Inhalt *vorher* kannte, spielt aber für keine Schlussfolgerung eine Rolle: weder für den Tathergang noch für die Zigarren-Brenndauer oder die Alibis.
+
+**Antwort an Grace:** charmante In-Story-Erklärung (er hat auf die Uhr bzw. auf ihre Hände geschaut, nicht auf den Inhalt, oder er hat sich beim Auspacken überrascht gegeben). Ohne Hinweis auf den Tatort oder spätere Runden.
