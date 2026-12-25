@@ -32,3 +32,13 @@
 **Lösungsrelevanz:** Nein. Der Inhalt des Geschenks (Zigarrenkiste, Goldpapier) taucht später am Tatort auf (Aschenbecher und Kiste in R1-Tatortbeweisen, Goldpapier gehört zu Graces Red Herring). Ob Sternhagel den Inhalt *vorher* kannte, spielt aber für keine Schlussfolgerung eine Rolle: weder für den Tathergang noch für die Zigarren-Brenndauer oder die Alibis.
 
 **Antwort an Grace:** charmante In-Story-Erklärung (er hat auf die Uhr bzw. auf ihre Hände geschaut, nicht auf den Inhalt, oder er hat sich beim Auspacken überrascht gegeben). Ohne Hinweis auf den Tatort oder spätere Runden.
+
+## Frage Joy: Fenster/Kamin
+
+**Fundstelle:** Beweise Runde 1, Tatortprotokoll Werkstatt (public.py BEWEIS[1]): Punkt 3 „Fenster der Werkstatt: alle zu, von innen vereist.“ und Punkt 5 „Kaminofen: noch warm, Glut.“ Beides betrifft denselben Raum, die Werkstatt im Anbau mit Kaminofen (fall_akte: Ofen von Matthias um 21:50 angeheizt). Die englische Zusammenfassung sagt „windows iced shut“.
+
+**Bewertung:** Kein echter Widerspruch. Eisblumen bzw. Reif innen auf der Scheibe entstehen gerade in *beheizten* Räumen: Bei starkem Frost draußen (Schneesturm) ist die Glasoberfläche eines einfach verglasten Werkstatt- oder Anbaufensters unter 0 °C, auch wenn die Raumluft warm ist. Die Feuchtigkeit (Atem, Glühwein, Holz, Ofen) schlägt sich dort nieder und gefriert. Früher war das in Wohnräumen mit Ofen der Normalfall. Die Raumtemperatur muss dafür nicht unter 0 °C fallen.
+
+**Funktion im Fall:** Das Detail soll nur zeigen, dass die Fenster zu waren bzw. nicht als Weg benutzt wurden (Locked-Room-Rahmen). Es kommt sonst nirgends in Fallakte oder Lösung vor und ist kein versteckter Hinweis, den die Gruppe entschlüsseln soll. Es ist auch kein Schreibfehler. Allenfalls ist die Formulierung missverständlich; ein optionaler Fix wäre „Fenster: alle zu, Scheiben innen mit Eisblumen, Riegel festgefroren“.
+
+**Antwort an Joy:** physikalische Erklärung (kalte Scheibe trotz warmem Raum), ohne Schlussfolgerung zu Zugängen oder Personen.
