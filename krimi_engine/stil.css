@@ -1,0 +1,98 @@
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; color: #1d1d1d; }
+body { font-family: 'Bitstream Charter', 'Caladea', 'DejaVu Serif', serif; }
+
+/* ---------- Umschlag-Seiten ---------- */
+.page { width: 210mm; height: 297mm; padding: 52mm 11mm 6mm 11mm; position: relative; overflow: hidden;
+        page-break-after: always; break-after: page; display: flex; flex-direction: column; }
+.label { position: absolute; top: 5mm; left: 11mm; right: 11mm; height: 21mm; border: 2px solid --C1--; border-radius: 4mm;
+         padding: 2.4mm 12mm 0; text-align: center; font-family: 'Inter', sans-serif; color: --C1--; }
+.label .l1 { font-size: 22pt; line-height: 1.15; font-weight: 800; letter-spacing: .04em; }
+.label .l2 { font-size: 10.5pt; font-weight: 600; color: --C2--; margin-top: .8mm; letter-spacing: .06em; text-transform: uppercase; }
+.label .stars { position: absolute; top: 5.5mm; font-size: 16pt; color: --C2--; }
+.label .stars.l { left: 5mm; } .label .stars.r { right: 5mm; }
+.fold { position: absolute; top: 28.5mm; left: 0; right: 0; border-top: 1.6px dashed #555; text-align: center;
+        font-family: 'Inter', sans-serif; font-size: 9pt; color: #555; padding-top: 1mm; }
+.foldmark { position: absolute; top: 162.75mm; width: 7mm; border-top: 1.2px solid #999; }
+.foldmark.l { left: 0; } .foldmark.r { right: 0; }
+.cframe { flex: 1; min-height: 0; border: 2px solid --C1--; border-radius: 4mm; padding: 3.2mm 5.5mm 1.6mm;
+          position: relative; display: flex; flex-direction: column; }
+.cframe .st { position: absolute; top: -3.4mm; font-size: 14pt; line-height: 1; color: --C2--; background: #fff; padding: 0 1.5mm; }
+.cframe .st.l { left: 6mm; } .cframe .st.r { right: 6mm; }
+.cframe .st.bl { top: auto; bottom: -3.2mm; left: 6mm; } .cframe .st.br { top: auto; bottom: -3.2mm; right: 6mm; }
+.content { flex: 1; overflow: hidden; font-size: 12pt; line-height: 1.28; }
+h1.title { font-family: 'Inter', sans-serif; font-weight: 800; color: --C1--; text-align: center; font-size: 22pt; margin: 0 0 1mm; }
+.subtitle { text-align: center; font-style: italic; margin: 0 0 4mm; color: --C2--; }
+h2 { font-family: 'Inter', sans-serif; font-size: 13.5pt; color: --C2--; margin: 4mm 0 1.5mm; border-bottom: 1px solid --C3--; padding-bottom: .5mm; }
+h2.ptitle { font-size: 15pt; color: --C1--; border-bottom: 2px solid --C3--; margin-top: 0; }
+h2.ptitle span { color: --C2--; font-weight: 500; }
+h3 { font-family: 'Inter', sans-serif; font-size: 10.5pt; text-transform: uppercase; letter-spacing: .05em; color: --C1--; margin: 2.6mm 0 .8mm; }
+p { margin: 0 0 1.5mm; }
+ul, ol { margin: 0 0 1.4mm; padding-left: 6mm; }
+li { margin-bottom: .8mm; }
+.einstieg { margin-bottom: 1mm; }
+table.tl { border-collapse: collapse; width: 100%; margin-bottom: 1mm; }
+table.tl td { vertical-align: top; padding: .4mm 1.5mm .5mm 0; }
+table.tl td:first-child { font-family: 'Inter', sans-serif; font-weight: 700; white-space: nowrap; color: --C2--; font-size: 10.5pt;
+                          padding-top: .9mm; width: 1%; padding-right: 3mm; }
+.status { border: 2px solid #1d1d1d; padding: 2mm 4mm; margin: 0 0 2mm; border-radius: 2mm; }
+.status b { font-family: 'Inter', sans-serif; font-size: 12.5pt; }
+.rule { font-size: 10.5pt; color: #444; border-top: 1px dotted #999; padding-top: 1mm; margin-top: 2mm; }
+.small { font-size: 11pt; color: #444; }
+.center { text-align: center; }
+/* Requisiten-Bausteine für Beweise */
+.doc { border: 1.2px solid #8a7a5a; border-radius: 1.5mm; padding: 2.2mm 4mm; margin: 0 0 2.4mm; background: #fff; }
+.doc-head { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 10.5pt; color: #5a4a2a; letter-spacing: .03em; margin-bottom: 1.5mm; }
+.protokoll, table.log { font-family: 'Liberation Mono', 'DejaVu Sans Mono', monospace; font-size: 10.5pt; }
+table.log { border-collapse: collapse; width: 100%; margin: 1mm 0 2mm; border: 1px solid #999; }
+table.log td { padding: .6mm 2mm; vertical-align: top; border-bottom: 1px dotted #ccc; }
+table.log td:first-child { white-space: nowrap; font-weight: 700; }
+.zeitung-kopf { font-family: 'Liberation Serif', serif; font-weight: 700; font-size: 16pt; border-bottom: 2px solid #222; letter-spacing: .08em; }
+.zeitung-cols { column-count: 2; column-gap: 6mm; font-size: 11pt; text-align: justify; font-family: 'Liberation Serif', serif; }
+.handschrift { font-style: italic; font-size: 12.5pt; border-left: 3px double #b33; padding: 1.5mm 4mm; }
+.chat { font-family: 'Inter', sans-serif; font-size: 10.5pt; }
+.chat .m { border-radius: 3mm; padding: 1.2mm 3mm; margin: 1mm 0; max-width: 80%; background: #eef2e8; }
+.chat .m.r { margin-left: auto; background: #e6ecf6; }
+.chat .m small { color: #777; display: block; font-size: 8.5pt; }
+.reveal { text-align: center; font-family: 'Inter', sans-serif; font-size: 24pt; color: --C1--; border: 3px double --C1--; padding: 3mm; margin: 2mm 0 3mm; }
+svg.plan { width: 100%; display: block; }
+
+/* ---------- Tischkarten / Regeln / Haftbefehle ---------- */
+.kpage { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; break-after: page; }
+.card { position: absolute; left: 0; width: 210mm; height: 148.5mm; }
+.card.top { top: 0; } .card.bottom { top: 148.5mm; border-top: 1px dashed #aaa; }
+.half { position: absolute; left: 12mm; right: 12mm; height: 74.25mm; display: flex; flex-direction: column;
+        align-items: center; justify-content: center; text-align: center; }
+.half.up { top: 0; transform: rotate(180deg); } .half.down { top: 74.25mm; }
+.foldline { position: absolute; top: 74.25mm; left: 0; right: 0; border-top: 1px dotted #ccc; }
+.cutnote { position: absolute; bottom: 1.5mm; right: 4mm; font-family: 'Inter', sans-serif; font-size: 7pt; color: #aaa; }
+.frame { border: 2px solid --C1--; border-radius: 4mm; padding: 5mm 8mm; width: 100%; height: 62mm;
+         display: flex; flex-direction: column; justify-content: center; position: relative; }
+.frame .st { position: absolute; top: 3mm; font-size: 16pt; color: --C2--; } .frame .st.l { left: 5mm; } .frame .st.r { right: 5mm; }
+.name { font-family: 'Inter', sans-serif; font-weight: 800; font-size: 34pt; color: --C1--; letter-spacing: .02em; line-height: 1.05; }
+.name.long { font-size: 24pt; }
+.role { font-family: 'Inter', sans-serif; font-size: 14pt; color: --C2--; margin-top: 1.5mm; letter-spacing: .06em; text-transform: uppercase; }
+.teaser { font-style: italic; font-size: 13pt; margin-top: 2.5mm; }
+.inner { padding: 14mm 16mm; }
+.inner h1 { font-family: 'Inter', sans-serif; font-weight: 800; color: --C1--; text-align: center; margin: 0 0 2mm; font-size: 22pt; }
+.sub { text-align: center; font-style: italic; color: --C2--; margin-bottom: 4mm; }
+ol.rules { font-size: 12.5pt; line-height: 1.4; } ol.rules li { margin-bottom: 3mm; }
+.box { border: 2px solid --C1--; border-radius: 3mm; padding: 6mm 8mm; }
+.warrant { position: absolute; left: 12mm; right: 12mm; height: 140mm; border: 2.5px double #222; padding: 6mm 9mm; }
+.warrant.w1 { top: 4mm; } .warrant.w2 { top: 152.5mm; }
+.w-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #222; padding-bottom: 1.5mm; }
+.w-title { font-family: 'Inter', sans-serif; font-weight: 800; font-size: 22pt; letter-spacing: .12em; color: --C1--; }
+.w-org { font-family: 'Inter', sans-serif; font-size: 9pt; text-align: right; color: #444; }
+.w-intro { font-size: 11.5pt; margin: 2.5mm 0 1mm; font-style: italic; padding-right: 32mm; min-height: 13mm; }
+.field { font-family: 'Inter', sans-serif; font-size: 10.5pt; font-weight: 600; margin-top: 2.6mm; color: --C2--; }
+.line { border-bottom: 1px solid #555; height: 6.6mm; }
+.w-sign { display: flex; gap: 8mm; margin-top: 4mm; } .w-sign > div { flex: 1; }
+.stamp { position: absolute; right: 10mm; top: 19mm; width: 26mm; height: 26mm; border: 2px dashed --C1--; border-radius: 50%;
+         display: flex; align-items: center; justify-content: center; text-align: center; font-family: 'Inter', sans-serif;
+         font-size: 7pt; color: --C1--; transform: rotate(-12deg); }
+.ballots { position: absolute; inset: 8mm; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, 1fr); }
+.ballot { border: 1px dashed #999; padding: 4mm 5mm; font-size: 10.5pt; }
+.ballot h3 { margin: 0 0 1.5mm; }
+.ballot .aw { display: flex; align-items: flex-end; margin-top: 2.2mm; }
+.ballot .aw span { white-space: nowrap; margin-right: 2mm; } .ballot .aw i { flex: 1; border-bottom: 1px solid #555; height: 4mm; }

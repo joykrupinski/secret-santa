@@ -1,0 +1,718 @@
+{
+ "meta": {
+  "titel": "Testfall Mitternacht",
+  "untertitel": "Beispiel für die Engine",
+  "anlass": "Silvester",
+  "gaenge": [
+   "Vorspeise",
+   "Hauptgang",
+   "Dessert"
+  ],
+  "farben": {
+   "haupt": "#1f2a5a",
+   "akzent": "#b08a2e",
+   "linie": "#d8c48f"
+  },
+  "ornament": "✦",
+  "polizei": "Kriminalpolizei Testhausen",
+  "aktenzeichen": "31-12-0000",
+  "tat": "des Mordes an Graf Beispiel"
+ },
+ "spieler": [
+  {
+   "name": "Anna",
+   "rolle_titel": "Rolle Anna",
+   "teaser": "Ein kurzer öffentlicher Satz über Anna."
+  },
+  {
+   "name": "Bert",
+   "rolle_titel": "Rolle Bert",
+   "teaser": "Ein kurzer öffentlicher Satz über Bert."
+  },
+  {
+   "name": "Clara",
+   "rolle_titel": "Rolle Clara",
+   "teaser": "Ein kurzer öffentlicher Satz über Clara."
+  },
+  {
+   "name": "David",
+   "rolle_titel": "Rolle David",
+   "teaser": "Ein kurzer öffentlicher Satz über David."
+  },
+  {
+   "name": "Emil",
+   "rolle_titel": "Rolle Emil",
+   "teaser": "Ein kurzer öffentlicher Satz über Emil."
+  }
+ ],
+ "opfer_karte": {
+  "name": "Graf Beispiel",
+  "rolle_titel": "In Gedenken",
+  "teaser": "Gefunden um 0:05."
+ },
+ "taeter": "Clara",
+ "einfuehrung": [
+  "<h1 class='title'>Testfall</h1><p>Einführungstext.</p>"
+ ],
+ "beweise": {
+  "1": [
+   "<h2>Beweise Runde 1</h2><div class='doc'><div class='doc-head'>Protokoll</div><p>Ein Beweisstück.</p></div>"
+  ],
+  "2": [
+   "<h2>Beweise Runde 2</h2><div class='doc'><div class='doc-head'>Protokoll</div><p>Ein Beweisstück.</p></div>"
+  ],
+  "3": [
+   "<h2>Beweise Runde 3</h2><div class='doc'><div class='doc-head'>Protokoll</div><p>Ein Beweisstück.</p></div>"
+  ]
+ },
+ "loesung": [
+  "<div class='reveal'>Clara</div><p>Erklärung.</p>"
+ ],
+ "schluesse": {
+  "K1": "Wer war zur Tatzeit im Keller?",
+  "K2": "Wer hatte das Gift?"
+ },
+ "hinweise": [
+  {
+   "id": "H1",
+   "runde": 1,
+   "quelle": "Beweis",
+   "schluss": "K1",
+   "zeigt_auf": "Anna",
+   "aufgeloest_in": 3
+  },
+  {
+   "id": "H2",
+   "runde": 2,
+   "quelle": "Beweis",
+   "schluss": "K1",
+   "zeigt_auf": "Bert",
+   "aufgeloest_in": 3
+  },
+  {
+   "id": "H3",
+   "runde": 3,
+   "quelle": "Beweis",
+   "schluss": "K1",
+   "zeigt_auf": "Clara",
+   "aufgeloest_in": null
+  },
+  {
+   "id": "H4",
+   "runde": 1,
+   "quelle": "Beweis",
+   "schluss": "K2",
+   "zeigt_auf": "Anna",
+   "aufgeloest_in": 3
+  },
+  {
+   "id": "H5",
+   "runde": 2,
+   "quelle": "Beweis",
+   "schluss": "K2",
+   "zeigt_auf": "Bert",
+   "aufgeloest_in": 3
+  },
+  {
+   "id": "H6",
+   "runde": 3,
+   "quelle": "Beweis",
+   "schluss": "K2",
+   "zeigt_auf": "Clara",
+   "aufgeloest_in": null,
+   "entscheidend": true
+  }
+ ],
+ "personen": {
+  "Anna": {
+   "motiv": {
+    "text": "Motiv von Anna",
+    "staerke": 5,
+    "oeffentlich_ab": 1
+   },
+   "runden": {
+    "1": {
+     "einstieg": "<p>Was Anna in Runde 1 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P1a",
+       "text": "Du hast um 23:10 etwas im Flur gesehen."
+      },
+      {
+       "id": "P1b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F1",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Bert"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Emil gehört hat.",
+       "durch": [
+        "Emil:F1"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:1"
+       ]
+      }
+     ],
+     "geheimnis": "Ein peinliches Geheimnis."
+    },
+    "2": {
+     "einstieg": "<p>Was Anna in Runde 2 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P2a",
+       "text": "Du hast um 23:20 etwas im Flur gesehen."
+      },
+      {
+       "id": "P2b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F2",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Bert"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Emil gehört hat.",
+       "durch": [
+        "Emil:F2"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:2"
+       ]
+      }
+     ],
+     "geheimnis": "Ein peinliches Geheimnis.",
+     "status": "unschuldig"
+    },
+    "3": {
+     "einstieg": "<p>Was Anna in Runde 3 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P3a",
+       "text": "Du hast um 23:30 etwas im Flur gesehen."
+      },
+      {
+       "id": "P3b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F3",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Bert"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Emil gehört hat.",
+       "durch": [
+        "Emil:F3"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:3"
+       ]
+      }
+     ],
+     "status": "unschuldig"
+    }
+   }
+  },
+  "Bert": {
+   "motiv": {
+    "text": "Motiv von Bert",
+    "staerke": 4,
+    "oeffentlich_ab": 1
+   },
+   "runden": {
+    "1": {
+     "einstieg": "<p>Was Bert in Runde 1 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P1a",
+       "text": "Du hast um 23:10 etwas im Flur gesehen."
+      },
+      {
+       "id": "P1b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F1",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Clara"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Anna gehört hat.",
+       "durch": [
+        "Anna:F1"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:1"
+       ]
+      }
+     ],
+     "geheimnis": "Ein peinliches Geheimnis."
+    },
+    "2": {
+     "einstieg": "<p>Was Bert in Runde 2 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P2a",
+       "text": "Du hast um 23:20 etwas im Flur gesehen."
+      },
+      {
+       "id": "P2b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F2",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Clara"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Anna gehört hat.",
+       "durch": [
+        "Anna:F2"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:2"
+       ]
+      }
+     ],
+     "geheimnis": "Ein peinliches Geheimnis.",
+     "status": "unschuldig"
+    },
+    "3": {
+     "einstieg": "<p>Was Bert in Runde 3 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P3a",
+       "text": "Du hast um 23:30 etwas im Flur gesehen."
+      },
+      {
+       "id": "P3b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F3",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Clara"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Anna gehört hat.",
+       "durch": [
+        "Anna:F3"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:3"
+       ]
+      }
+     ],
+     "status": "unschuldig"
+    }
+   }
+  },
+  "Clara": {
+   "motiv": {
+    "text": "Motiv von Clara",
+    "staerke": 4,
+    "oeffentlich_ab": 2
+   },
+   "runden": {
+    "1": {
+     "einstieg": "<p>Was Clara in Runde 1 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P1a",
+       "text": "Du hast um 23:10 etwas im Flur gesehen."
+      },
+      {
+       "id": "P1b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F1",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "David"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Bert gehört hat.",
+       "durch": [
+        "Bert:F1"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:1"
+       ]
+      }
+     ],
+     "geheimnis": "Ein peinliches Geheimnis."
+    },
+    "2": {
+     "einstieg": "<p>Was Clara in Runde 2 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P2a",
+       "text": "Du hast um 23:20 etwas im Flur gesehen."
+      },
+      {
+       "id": "P2b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F2",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "David"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Bert gehört hat.",
+       "durch": [
+        "Bert:F2"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:2"
+       ]
+      }
+     ],
+     "geheimnis": "Ein peinliches Geheimnis.",
+     "status": "taeter"
+    },
+    "3": {
+     "einstieg": "<p>Was Clara in Runde 3 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P3a",
+       "text": "Du hast um 23:30 etwas im Flur gesehen."
+      },
+      {
+       "id": "P3b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F3",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "David"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Bert gehört hat.",
+       "durch": [
+        "Bert:F3"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:3"
+       ]
+      }
+     ],
+     "status": "taeter"
+    }
+   }
+  },
+  "David": {
+   "motiv": {
+    "text": "Motiv von David",
+    "staerke": 4,
+    "oeffentlich_ab": 1
+   },
+   "runden": {
+    "1": {
+     "einstieg": "<p>Was David in Runde 1 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P1a",
+       "text": "Du hast um 23:10 etwas im Flur gesehen."
+      },
+      {
+       "id": "P1b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F1",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Emil"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Clara gehört hat.",
+       "durch": [
+        "Clara:F1"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:1"
+       ]
+      }
+     ],
+     "geheimnis": "Ein peinliches Geheimnis."
+    },
+    "2": {
+     "einstieg": "<p>Was David in Runde 2 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P2a",
+       "text": "Du hast um 23:20 etwas im Flur gesehen."
+      },
+      {
+       "id": "P2b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F2",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Emil"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Clara gehört hat.",
+       "durch": [
+        "Clara:F2"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:2"
+       ]
+      }
+     ],
+     "geheimnis": "Ein peinliches Geheimnis.",
+     "status": "unschuldig"
+    },
+    "3": {
+     "einstieg": "<p>Was David in Runde 3 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P3a",
+       "text": "Du hast um 23:30 etwas im Flur gesehen."
+      },
+      {
+       "id": "P3b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F3",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Emil"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was Clara gehört hat.",
+       "durch": [
+        "Clara:F3"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:3"
+       ]
+      }
+     ],
+     "status": "unschuldig"
+    }
+   }
+  },
+  "Emil": {
+   "motiv": {
+    "text": "Motiv von Emil",
+    "staerke": 2,
+    "oeffentlich_ab": 1
+   },
+   "runden": {
+    "1": {
+     "einstieg": "<p>Was Emil in Runde 1 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P1a",
+       "text": "Du hast um 23:10 etwas im Flur gesehen."
+      },
+      {
+       "id": "P1b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F1",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Anna"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was David gehört hat.",
+       "durch": [
+        "David:F1"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:1"
+       ]
+      }
+     ],
+     "geheimnis": "Ein peinliches Geheimnis."
+    },
+    "2": {
+     "einstieg": "<p>Was Emil in Runde 2 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P2a",
+       "text": "Du hast um 23:20 etwas im Flur gesehen."
+      },
+      {
+       "id": "P2b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F2",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Anna"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was David gehört hat.",
+       "durch": [
+        "David:F2"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:2"
+       ]
+      }
+     ],
+     "geheimnis": "Ein peinliches Geheimnis.",
+     "status": "unschuldig"
+    },
+    "3": {
+     "einstieg": "<p>Was Emil in Runde 3 weiß: ein Absatz mit etwa gleich vielen Wörtern für alle Personen.</p>",
+     "pflicht": [
+      {
+       "id": "P3a",
+       "text": "Du hast um 23:30 etwas im Flur gesehen."
+      },
+      {
+       "id": "P3b",
+       "text": "Du warst kurz auf der Terrasse."
+      }
+     ],
+     "frage": [
+      {
+       "id": "F3",
+       "text": "Du hast ein Klirren gehört.",
+       "stichwort": "Was hast du in der Küche gehört",
+       "wegweiser_an": "Anna"
+      }
+     ],
+     "ziele": [
+      {
+       "text": "Finde heraus, was David gehört hat.",
+       "durch": [
+        "David:F3"
+       ]
+      },
+      {
+       "text": "Finde heraus, wer im Flur war.",
+       "durch": [
+        "Beweis:3"
+       ]
+      }
+     ],
+     "status": "unschuldig"
+    }
+   }
+  }
+ }
+}
