@@ -28,13 +28,17 @@ def lade(pfad):
         return json.load(f)
 
 
+INLINE = r"</?(b|i|em|strong|span|small|u|a)\b[^>]*>"
+
+
 def text(h):
-    return html.unescape(re.sub(r"<[^>]+>", " ", h or ""))
+    return html.unescape(re.sub(r"<[^>]+>", " ", re.sub(INLINE, "", h or "")))
 
 
 def md(h):
     """Grobe HTML→Text-Umwandlung mit Zeilenumbrüchen (für Exporte)."""
-    h = re.sub(r"<h[23][^>]*>", "\n## ", h or "")
+    h = re.sub(INLINE, "", h or "")
+    h = re.sub(r"<h[23][^>]*>", "\n## ", h)
     h = re.sub(r"<li[^>]*>", "\n- ", h)
     h = re.sub(r"<tr[^>]*>", "\n", h)
     h = re.sub(r"</(p|div|h2|h3|ul|ol|table)>|<br\s*/?>", "\n", h)
@@ -504,11 +508,11 @@ def export(F, out):
                 pf, fr = d["pflicht"], d.get("frage", [])   # Pflicht/Frage = was die Person tatsächlich sagt (Täter: inkl. Lügen)
                 L.append(f"### {n}")
                 L += [f"- {text(i['text'])}" for i in pf]
-                L += [f"- (auf Nachfrage) {text(i['text'])}" for i in fr]
-                if rr == 3 and n != T:
+                L += [f"- (auf Nachfrage „{i.get('stichwort', '')}?“) {text(i['text'])}" for i in fr]
+                if rr == 3:
                     g = d.get("geheimnis") or F["personen"][n]["runden"]["2"].get("geheimnis")
                     if g:
-                        L.append(f"- (gesteht ihr Geheimnis) {text(g)}")
+                        L.append(f"- (gesteht das Geheimnis) {text(g)}")
         open(os.path.join(out, f"tisch_runde{r}.md"), "w", encoding="utf-8").write("\n".join(L))
         M = [f"# Öffentlich bekannte Motive bis Runde {r}\n"]
         for n in N:

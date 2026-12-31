@@ -9,6 +9,9 @@ Joy, diese Datei kannst du lesen. Sie verrät nichts über die Lösung. Du spiel
 ## Teaser (zum Vorlesen oder Verschicken)
 > Silvester 2026. Leander Voss – Gym-König, Filmproduzent, Investor und Besitzer eines ganzen Kreuzberger Altbaus – lädt fünf Gäste in sein Dachloft ein. „Um Mitternacht verkünde ich, was 2027 für jeden von euch bringt“, schreibt er. Um 23:52 kommt seine letzte Nachricht: „Komme gleich hoch.“ Er kommt nie oben an. Jeder Gast hatte einen Grund, diese Rede zu fürchten. Und ausgerechnet ein Polizist sitzt mit am Tisch.
 
+## Ansage vor Spielbeginn (bitte zuerst vorlesen)
+> „Kurz vorweg: Dieser Fall wurde heute komplett neu gebaut. Was in einer früheren Fassung stand, gilt nicht mehr – weder die Täterperson noch die Tricks noch die Entlastungen. Die Person, die es getan hat, wurde aus allen fünf neu ausgelost. Wer also glaubt, schon etwas zu wissen: vergessen und frisch ermitteln. Es gelten nur die Infos von heute Abend.“
+
 ## Ablauf (Vorschlag)
 | Uhrzeit | Was passiert |
 |---|---|
