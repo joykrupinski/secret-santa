@@ -12,7 +12,7 @@ Die Wahrheit, nur für dich: Um 23:28 raunte Leander dir zu: „Gleich ins Büro
 
 ## Nur wenn man dich fragt
 
-- Wenn dich jemand fragt: „Was kann man als Polizist über die Todeszeit sagen?“ → Bei gekipptem Fenster und minus 4 Grad kühlt ein Körper schnell aus. Nach Gefühl lässt sich die Todeszeit nicht bestimmen. Da müssen wir uns auf die Handydaten verlassen.
+- Wenn dich jemand fragt: „Was kann man als Polizist über die Todeszeit sagen?“ → Bei gekipptem Fenster und minus 4 Grad kühlt ein Körper schnell aus. Nach Gefühl lässt sich die Todeszeit da nicht bestimmen.
 - Wenn dich jemand fragt: „Was war das für ein Gefallen im September?“ → Du hast für Leander nachgeschaut, ob gegen einen Geschäftspartner in Zürich ermittelt wird. Dumm, ja. Aber die Sache ist erledigt – die Mail ist nie rausgegangen. Und sie hätte ihn ja selbst belastet.
 
 ## Diese Fragen stellst du

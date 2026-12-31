@@ -149,13 +149,13 @@ Karten: Aaron, Greta, Joy ✔ geschrieben · Claudia ✔ schon übergeben (22:40
 - (auf Nachfrage) Um 23:12: Aaron brüllte: „Nur über meine Leiche wird das ein Actionfilm!“ Leander lachte: „Deine Leiche brauche ich nicht. Nur meine Unterschrift.“
 ### Aaron
 - Ja, „Nur über meine Leiche“ war von dir – gemeint war das Drehbuch. Die Option lief um 0:00 aus, Leander wollte um Mitternacht „als Feuerwerk“ verlängern. Jetzt fallen die Rechte an dich zurück.
-- Um 0:02, als du aus dem Bad kamst, war die Bürotür angelehnt. Du hast an der Wendeltreppe gewartet. Um 0:03 kam Greta mit den Berlinern herein und ging durch den Flur am Büro vorbei nach oben. Um 0:06 stand die Bürotür einen Spalt offen.
+- Um 0:02, als du aus dem Bad kamst, war die Bürotür nur angelehnt – kaum ein Fingerbreit Spalt, das Schild hing an der Klinke. Du hast an der Wendeltreppe gewartet. Um 0:03 kam Greta mit den Berlinern durch den Flur am Büro vorbei nach oben; du hast gerade auf dein Handy geschaut, ob sie die Tür berührt hat, weißt du nicht. Um 0:06 stand die Tür eine Handbreit offen, Licht fiel in den Flur, das Schild lag am Boden.
 - (auf Nachfrage) Ja. Er sagte: „Für zwei habe ich mir was ganz Besonderes ausgedacht – die Kassenwartin und den Herrn Kommissar.“ Und er klopfte auf das iPad.
 - (auf Nachfrage) Auf dem Sideboard am Fenster, mit Schleife. Leander hat beim Streit darauf gezeigt: „Gretas Friedensangebot. Süß, oder?“ Angefasst hat er sie nicht.
 ### Kevin
 - Von 23:31 bis 23:42 warst du unten im Hof am Auto. Der Kofferraum klemmte, deshalb hat es gedauert.
 - Ja, die Notiz stimmt im Kern: Du hast Leander im September einen Gefallen getan, den du bereust. Mehr möchtest du dazu nicht sagen.
-- (auf Nachfrage) Bei gekipptem Fenster und minus 4 Grad kühlt ein Körper schnell aus. Nach Gefühl lässt sich die Todeszeit nicht bestimmen. Da müssen wir uns auf die Handydaten verlassen.
+- (auf Nachfrage) Bei gekipptem Fenster und minus 4 Grad kühlt ein Körper schnell aus. Nach Gefühl lässt sich die Todeszeit da nicht bestimmen.
 - (auf Nachfrage) Du hast für Leander nachgeschaut, ob gegen einen Geschäftspartner in Zürich ermittelt wird. Dumm, ja. Aber die Sache ist erledigt – die Mail ist nie rausgegangen. Und sie hätte ihn ja selbst belastet.
 ### Joy
 - Das Büro-iPad hat keinen Code. Leander sagte um 23:22 laut: „Codes nerven!“ Wer davorsaß, konnte als Leander Nachrichten schreiben.
@@ -193,16 +193,18 @@ Zugestellt 23:52:00 automatisch, ohne weiteres Zutun
 
 Außerdem Ein Mail-Entwurf mit Audio-Anhang (0:47 min), geplant für 1.1. 0:01 – gelöscht 23:38:31 am Büro-iPad. Empfänger nicht mehr lesbar.
 
+Kevins Handy eingesammelt 0:20 – zwischen 0:00 und 0:20 kein Anruf, keine Nachricht, keine Mail aus Zürich
+
 Fotobox · Bildstreifen 22:50 Uhr (aus dem Ausgabefach)
 
 Vier Bilder: Greta und Claudia mit Partybrillen „2027“, beim dritten Bild hat Claudia die Augen schon halb zu. Im Hintergrund durch die offene Flurtür: die Garderobe. Neben den Jacken steht deutlich lesbar ein großer Karton – Batterie „Kreuzberger Nächte“ .
+Nachtrag 0:52 Uhr: Garderobe – kein Karton mehr. Auf dem Dach: eine abgebrannte Batterie „Kreuzberger Nächte“. Eine zweite gibt es nicht.
 
 ## Aussagen Runde 3
 
 ### Greta
 - Der Fotobox-Streifen von 22:50 ist deiner: du und deine Mutter mit Partybrillen. Beim dritten Bild ist sie schon fast eingeschlafen. Auf die Garderobe im Hintergrund hast du nie geachtet.
 - Zwischen 23:25 und 23:54 hast du das Dach nicht verlassen. Dein Wachs sah übrigens aus wie eine Kettlebell.
-- (auf Nachfrage) Ja. Um 23:24, bevor du aufs Dach bist, hast du deinen Schal an die Garderobe gehängt – direkt neben den großen Karton.
 - (auf Nachfrage) Es war eiskalt im Flur. Unter der angelehnten Bürotür zog es, als stünde drinnen schon lange ein Fenster offen.
 - (gesteht ihr Geheimnis) Jetzt gestehst du beides: Du hast Leander ungefragt als HYROX-Partner eingetragen – und um Mitternacht heimlich drei Berliner gegessen, statt das Blech fallen zu lassen.
 ### Aaron

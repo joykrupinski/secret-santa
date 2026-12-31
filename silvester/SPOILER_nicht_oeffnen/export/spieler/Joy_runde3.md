@@ -16,7 +16,6 @@ Letzte Runde. Mehr Reichweite als deine Handy-Videos hatte nicht mal dein Pitch-
 
 ## Diese Fragen stellst du
 
-- Frag Greta : „Stand der Batterie-Karton noch an der Garderobe, als du aufs Dach gingst?“
 - Frag Aaron : „Wer hat die Batterie „Kreuzberger Nächte“ mitgebracht?“
 
 ## Dein Geheimnis

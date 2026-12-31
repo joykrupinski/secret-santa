@@ -20,7 +20,7 @@
   "haftbefehl_felder": [
    "Beschuldigte Person",
    "Motiv – warum?",
-   "Wann starb Leander wirklich – und wie?",
+   "Gelegenheit – wann und wie?",
    "Wichtigster Beweis"
   ],
   "awards": [
@@ -81,11 +81,11 @@
    "<h2>Beweise Runde 2 · Spuren und eine Rede</h2>\n<div class='doc'><div class='doc-head'>Kriminaltechnik · Kurzbericht 2:05 Uhr</div><table class='log'>\n<tr><td>Kettlebell</td><td>Fingerabdrücke von <b>Greta</b> an der Kugel und an den seitlichen Griffhörnern. Griffbügel oben: mit Stoff abgewischt, keine Abdrücke.</td></tr>\n<tr><td>Aktenvernichter</td><td>Fingerabdrücke von <b>Aaron</b> am Einwurf.</td></tr>\n</table></div>\n<div class='doc'><div class='doc-head'>Auswertung Büro-iPad (kein Code, eingeloggt mit Leanders Apple-ID)</div><table class='log'>\n<tr><td>23:52:00</td><td>iMessage an Gruppe „Silvester bei Leander 🎆“: „Komme gleich hoch …“<br>Gesendet von: <b>Leanders iPad (Büro)</b> – nicht vom iPhone.</td></tr>\n<tr><td>Hinweis</td><td>Das iPhone lag in seiner Hosentasche. Weitere Auswertung des iPads läuft.</td></tr>\n</table></div>\n<div class='doc'><div class='doc-head'>Notizen-App auf dem iPad · „Rede 0:00“ (Entwurf, zuletzt bearbeitet 22:55)</div>\n<div class='handschrift'><b>CLAUDIA:</b> Liebe Kassenwartin! 18.400 € hat mein Charity-Lauf für den Kinder-Tennis Bergstraße e. V. gesammelt. Live auf Instagram verrate ich um Mitternacht, warum davon nur 4.000 € im Verein angekommen sind. Die Quittung trägt ja deine Unterschrift. Am 2. Januar geht die Anzeige raus. 😉</div>\n<div class='handschrift'><b>KEVIN:</b> Prost, Herr Kommissar! Deine Sprachnachricht vom 14. September – du weißt schon, die Sache mit der Datenbank – geht um 0:01 als Neujahrsgruß an deine Dienststelle in Zürich. Außer, du hilfst mir 2027 noch ein bisschen. 🎆</div>\n<div class='handschrift'><b>Karten:</b> Aaron, Greta, Joy ✔ geschrieben · Claudia ✔ schon übergeben (22:40) · Kevin: keine Karte nötig – die Sprachnachricht spricht für sich.</div></div>"
   ],
   "3": [
-   "<h2>Beweise Runde 3 · Die Zeit kippt</h2>\n<div class='doc'><div class='doc-head'>Smartwatch des Opfers · Herzfrequenz (Cloud-Sync 3:10 Uhr)</div><table class='log'>\n<tr><td>23:29–23:31</td><td>78–84 bpm (Ruhe)</td></tr>\n<tr><td>23:32–23:36</td><td>96–131 bpm (Aufregung)</td></tr>\n<tr><td>23:37:12</td><td><b>letzte Messung: 148 bpm</b> – danach kein Puls mehr</td></tr>\n</table><p class='small'>Rechtsmedizin: Todeszeit passt zu 23:37. Das gekippte Fenster hat den Körper schneller auskühlen lassen.</p></div>\n<div class='doc'><div class='doc-head'>Büro-iPad · Metadaten der Nachricht „Komme gleich hoch“</div><table class='log'>\n<tr><td>Erstellt</td><td><b>23:38:05</b> am Büro-iPad</td></tr>\n<tr><td>Funktion</td><td><b>„Später senden“</b> – geplant für 23:52:00</td></tr>\n<tr><td>Zugestellt</td><td>23:52:00 automatisch, ohne weiteres Zutun</td></tr>\n<tr><td>Außerdem</td><td>Ein Mail-Entwurf mit Audio-Anhang (0:47 min), geplant für 1.1. 0:01 – <b>gelöscht 23:38:31</b> am Büro-iPad. Empfänger nicht mehr lesbar.</td></tr>\n</table></div>\n<div class='doc'><div class='doc-head'>Fotobox · Bildstreifen 22:50 Uhr (aus dem Ausgabefach)</div>\n<p>Vier Bilder: Greta und Claudia mit Partybrillen „2027“, beim dritten Bild hat Claudia die Augen schon halb zu. Im Hintergrund durch die offene Flurtür: die Garderobe. Neben den Jacken steht deutlich lesbar ein großer Karton – <b>Batterie „Kreuzberger Nächte“</b>.</p></div>"
+   "<h2>Beweise Runde 3 · Die Zeit kippt</h2>\n<div class='doc'><div class='doc-head'>Smartwatch des Opfers · Herzfrequenz (Cloud-Sync 3:10 Uhr)</div><table class='log'>\n<tr><td>23:29–23:31</td><td>78–84 bpm (Ruhe)</td></tr>\n<tr><td>23:32–23:36</td><td>96–131 bpm (Aufregung)</td></tr>\n<tr><td>23:37:12</td><td><b>letzte Messung: 148 bpm</b> – danach kein Puls mehr</td></tr>\n</table><p class='small'>Rechtsmedizin: Todeszeit passt zu 23:37. Das gekippte Fenster hat den Körper schneller auskühlen lassen.</p></div>\n<div class='doc'><div class='doc-head'>Büro-iPad · Metadaten der Nachricht „Komme gleich hoch“</div><table class='log'>\n<tr><td>Erstellt</td><td><b>23:38:05</b> am Büro-iPad</td></tr>\n<tr><td>Funktion</td><td><b>„Später senden“</b> – geplant für 23:52:00</td></tr>\n<tr><td>Zugestellt</td><td>23:52:00 automatisch, ohne weiteres Zutun</td></tr>\n<tr><td>Außerdem</td><td>Ein Mail-Entwurf mit Audio-Anhang (0:47 min), geplant für 1.1. 0:01 – <b>gelöscht 23:38:31</b> am Büro-iPad. Empfänger nicht mehr lesbar.</td></tr>\n<tr><td>Kevins Handy</td><td>eingesammelt 0:20 – zwischen 0:00 und 0:20 kein Anruf, keine Nachricht, keine Mail aus Zürich</td></tr>\n</table></div>\n<div class='doc'><div class='doc-head'>Fotobox · Bildstreifen 22:50 Uhr (aus dem Ausgabefach)</div>\n<p>Vier Bilder: Greta und Claudia mit Partybrillen „2027“, beim dritten Bild hat Claudia die Augen schon halb zu. Im Hintergrund durch die offene Flurtür: die Garderobe. Neben den Jacken steht deutlich lesbar ein großer Karton – <b>Batterie „Kreuzberger Nächte“</b>.</p><p class='small'>Nachtrag 0:52 Uhr: Garderobe – kein Karton mehr. Auf dem Dach: eine abgebrannte Batterie „Kreuzberger Nächte“. Eine zweite gibt es nicht.</p></div>"
   ]
  },
  "loesung": [
-  "<div class='reveal'>Kevin</div>\n<h2>Was wirklich geschah</h2>\n<p><b>Die Zeit kippt:</b> Leander starb um <b>23:37</b>. Sein Puls stieg ab 23:32 – eine Minute, nachdem Kevin das Dach verlassen hatte. Die Nachricht „Komme gleich hoch“ wurde um <b>23:38</b> am Büro-iPad erstellt und per „Später senden“ auf 23:52 gelegt. Um 23:38 waren Greta, Aaron und Joy beim Wachsgießen auf dem Dach. Ohne Dach-Alibi: Kevin (23:31–23:42) und Claudia (allein im Kinoraum).</p>\n<p><b>Das Täterwissen:</b> Um 23:38:31 wurde am iPad eine Mail gelöscht, geplant für 0:01 – genau die Uhrzeit, zu der laut Rede-Notiz Kevins Sprachnachricht an seine Dienststelle gehen sollte. In Runde 2 sagte Kevin: „Die Mail ist nie rausgegangen.“ Von einer Mail stand nirgends etwas, und sein Handy lag seit 0:20 bei der Polizei. Wissen konnte das nur, wer sie gelöscht hat.</p>\n<p><b>Wem nützt die geplante Nachricht?</b> Nur jemandem, der um 23:52 sichtbar woanders ist. Kevin stand vor Joys Kamera und rief: „Joy, lies mal vor!“ Claudia lag allein im Kinoraum, ihr bringt die falsche Uhrzeit nichts – und Leons Nachricht von 23:36 las sie erst um 0:07.</p>\n<p><b>Die Batterie-Lüge:</b> Kevin trug den Karton um 19:40 hoch (Aaron), um 22:50 stand er in der Garderobe (Fotobox), um 23:24 immer noch (Greta). Er musste nie zum Auto.</p>\n<p><b>Die Tat:</b> Kevin folgte Leander ins Büro, wo der ihm mit der 0:01-Mail drohte. Kevin riss die Schleife vom Griffbügel, schlug zu und wischte den Bügel ab. Das iPad lag entsperrt vor ihm, die Playlist lief – er musste nichts vorher wissen. Dann kippte er das Fenster, das um 23:26 noch zu war (Joy). Als Polizist wusste er: Bei −4 °C kühlt ein Körper so unberechenbar aus, dass niemand mehr über die Temperatur sagen kann, ob jemand um 23:37 oder um 23:52 starb („Da müssen wir uns auf die Handydaten verlassen“). Dann zählte nur noch die Nachricht. Seine Rechnung wäre ohne Leanders Smartwatch aufgegangen. Er ließ die Tür angelehnt, holte die Batterie aus der Garderobe und war um 23:42 oben.</p>\n<h2>Die falschen Fährten</h2>\n<p><b>Greta:</b> Die Kettlebell war ihr Geschenk, die Abdrücke stammen vom Einpacken. <b>Die Türen:</b> Durch das gekippte Fenster zog es. Das Klappen um 23:48 war die angelehnte Bürotür im Luftzug, und zwischen 0:02 und 0:06 schob Frau Krawuttke sie auf – mit dem Glitzer der abgerissenen Schleife im Fell. <b>Aaron:</b> Streit und Schredder um 23:16, Leander lebte danach noch. <b>Joy:</b> Die Küche um 23:46 ist egal, um 23:38 stand sie auf dem Dach. <b>Claudia:</b> Sie schlief wirklich, wie bei jedem Film.</p>\n<p class='small'><b>Epilog:</b> Auf Leanders Konto finden sich die 14.400 € – Claudias Verein bekommt sein Geld zurück. Jule lässt alle Mieter wohnen, und Greta läuft den HYROX jetzt doch allein. Schneller als je geplant.</p>"
+  "<div class='reveal'>Kevin</div>\n<h2>Was wirklich geschah</h2>\n<p><b>Die Zeit kippt:</b> Leander starb um <b>23:37</b>. Sein Puls stieg ab 23:32 – eine Minute, nachdem Kevin das Dach verlassen hatte. Die Nachricht „Komme gleich hoch“ wurde um <b>23:38</b> am Büro-iPad erstellt und per „Später senden“ auf 23:52 gelegt. Um 23:38 waren Greta, Aaron und Joy beim Wachsgießen auf dem Dach. Ohne Dach-Alibi: Kevin (23:31–23:42) und Claudia (allein im Kinoraum).</p>\n<p><b>Das Täterwissen:</b> Um 23:38:31 wurde am iPad eine Mail gelöscht, geplant für 0:01 – genau die Uhrzeit, zu der laut Rede-Notiz Kevins Sprachnachricht an seine Dienststelle gehen sollte. In Runde 2 sagte Kevin: „Die Mail ist nie rausgegangen.“ Von einer Mail stand nirgends etwas, und sein Handy lag seit 0:20 bei der Polizei – bis dahin hatte ihm niemand aus Zürich geschrieben. Wissen konnte das nur, wer sie gelöscht hat.</p>\n<p><b>Wem nützt die geplante Nachricht?</b> Nur jemandem, der um 23:52 sichtbar woanders ist. Kevin stand vor Joys Kamera und rief: „Joy, lies mal vor!“ Claudia lag allein im Kinoraum, ihr bringt die falsche Uhrzeit nichts – und Leons Nachricht von 23:36 las sie erst um 0:07.</p>\n<p><b>Die Batterie-Lüge:</b> Kevin trug den Karton um 19:40 hoch (Aaron), um 22:50 stand er in der Garderobe (Fotobox), und es gab nur diese eine Batterie. Im Kofferraum konnte sie um 23:31 nicht liegen – er musste nie zum Auto.</p>\n<p><b>Die Tat:</b> Kevin folgte Leander ins Büro, wo der ihm mit der 0:01-Mail drohte. Kevin riss die Schleife vom Griffbügel, schlug zu und wischte den Bügel ab. Das iPad lag entsperrt vor ihm, die Playlist lief – er musste nichts vorher wissen. Dann kippte er das Fenster, das um 23:26 noch zu war (Joy). Als Polizist wusste er: Bei −4 °C kühlt ein Körper so unberechenbar aus, dass niemand mehr über die Temperatur sagen kann, ob jemand um 23:37 oder um 23:52 starb („Nach Gefühl lässt sich die Todeszeit da nicht bestimmen“). Dass die Kälte den Tod eher früher wirken ließ, war ihm egal: Hauptsache, die Temperatur taugte nicht mehr als Beweis und alle verließen sich auf die Nachricht. Seine Rechnung wäre ohne Leanders Smartwatch aufgegangen. Er ließ die Tür angelehnt, holte die Batterie aus der Garderobe und war um 23:42 oben.</p>\n<h2>Die falschen Fährten</h2>\n<p><b>Greta:</b> Die Kettlebell war ihr Geschenk, die Abdrücke stammen vom Einpacken. <b>Die Türen:</b> Durch das gekippte Fenster zog es. Das Klappen um 23:48 war die angelehnte Bürotür im Luftzug, und zwischen 0:02 und 0:06 schob Frau Krawuttke sie auf – mit dem Glitzer der abgerissenen Schleife im Fell. <b>Aaron:</b> Streit und Schredder um 23:16, Leander lebte danach noch. <b>Joy:</b> Die Küche um 23:46 ist egal, um 23:38 stand sie auf dem Dach. <b>Claudia:</b> Sie schlief wirklich, wie bei jedem Film. Und Kevins gelöschte Mail hätte ihr nichts gebracht.</p>\n<p class='small'><b>Epilog:</b> Kevin wird noch in der Nacht festgenommen. Auf Leanders Konto finden sich die 14.400 € – Claudias Verein bekommt sein Geld zurück. Jule lässt alle Mieter wohnen, und Greta läuft den HYROX jetzt doch allein. Schneller als je geplant.</p>"
  ],
  "personen": {
   "Greta": {
@@ -203,12 +203,6 @@
      ],
      "frage": [
       {
-       "id": "G3F2",
-       "text": "Ja. Um 23:24, bevor du aufs Dach bist, hast du deinen Schal an die Garderobe gehängt – direkt neben den großen Karton.",
-       "stichwort": "Stand der Batterie-Karton noch an der Garderobe, als du aufs Dach gingst",
-       "wegweiser_an": "Joy"
-      },
-      {
        "id": "G3F",
        "text": "Es war eiskalt im Flur. Unter der angelehnten Bürotür zog es, als stünde drinnen schon lange ein Fenster offen.",
        "stichwort": "Was hast du um 23:54 im Flur gespürt oder gehört",
@@ -284,7 +278,7 @@
        ]
       },
       {
-       "text": "Finde heraus, wer Leander schon von früher kannte und trotzdem keine Karte im Karteikasten hat.",
+       "text": "Finde heraus, wer mit Leander heute Abend „noch etwas zu besprechen“ hatte – und ob dafür eine Karte im Karteikasten liegt.",
        "durch": [
         "Claudia:C1F2",
         "Beweis:1"
@@ -301,7 +295,7 @@
       },
       {
        "id": "A2b",
-       "text": "Um 0:02, als du aus dem Bad kamst, war die Bürotür angelehnt. Du hast an der Wendeltreppe gewartet. Um 0:03 kam Greta mit den Berlinern herein und ging durch den Flur am Büro vorbei nach oben. Um 0:06 stand die Bürotür einen Spalt offen."
+       "text": "Um 0:02, als du aus dem Bad kamst, war die Bürotür nur angelehnt – kaum ein Fingerbreit Spalt, das Schild hing an der Klinke. Du hast an der Wendeltreppe gewartet. Um 0:03 kam Greta mit den Berlinern durch den Flur am Büro vorbei nach oben; du hast gerade auf dein Handy geschaut, ob sie die Tür berührt hat, weißt du nicht. Um 0:06 stand die Tür eine Handbreit offen, Licht fiel in den Flur, das Schild lag am Boden."
       }
      ],
      "frage": [
@@ -380,7 +374,7 @@
   "Kevin": {
    "motiv": {
     "text": "Im September hat Kevin für Leander in der Zürcher Polizeidatenbank nach einem Geschäftspartner gesucht (Amtsgeheimnisverletzung). Leander speicherte die Sprachnachricht und drohte, sie um 0:01 an Kevins Dienststelle zu schicken: Job weg, Strafverfahren.",
-    "oeffentlicher_text": "Leander hatte eine alte Sprachnachricht von Kevin über eine Datenbank-Abfrage. Laut Rede-Notiz sollte sie an Kevins Dienststelle gehen. Kevin sagt, sie sei dort nie angekommen, und Leander hätte sich damit ja selbst belastet.",
+    "oeffentlicher_text": "Leander hatte eine alte Sprachnachricht von Kevin über eine Datenbank-Abfrage. Laut Rede-Notiz sollte sie an Kevins Dienststelle gehen. Kevin sagt, die Mail sei nie rausgegangen, und Leander hätte sich damit ja selbst belastet.",
     "staerke": 4,
     "oeffentlich_ab": 2,
     "oeffentlicher_text_r3": "Die Mail mit Kevins Sprachnachricht war tatsächlich für 0:01 geplant – an seine Dienststelle. Wäre sie rausgegangen: Job weg, Strafverfahren."
@@ -449,7 +443,7 @@
      "frage": [
       {
        "id": "K2F1",
-       "text": "Bei gekipptem Fenster und minus 4 Grad kühlt ein Körper schnell aus. Nach Gefühl lässt sich die Todeszeit nicht bestimmen. Da müssen wir uns auf die Handydaten verlassen.",
+       "text": "Bei gekipptem Fenster und minus 4 Grad kühlt ein Körper schnell aus. Nach Gefühl lässt sich die Todeszeit da nicht bestimmen.",
        "stichwort": "Was kann man als Polizist über die Todeszeit sagen",
        "wegweiser_an": "Greta"
       },
@@ -655,7 +649,6 @@
        "durch": [
         "Beweis:3",
         "Aaron:A3F",
-        "Greta:G3F2",
         "Kevin:K3a"
        ]
       }

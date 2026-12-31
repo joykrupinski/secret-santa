@@ -8,7 +8,7 @@ Deine Abdrücke am Aktenvernichter, ein Satz mit „Leiche“, und um Mitternach
 ## Pflicht – das erzählst du von dir aus
 
 - Ja, „Nur über meine Leiche“ war von dir – gemeint war das Drehbuch. Die Option lief um 0:00 aus, Leander wollte um Mitternacht „als Feuerwerk“ verlängern. Jetzt fallen die Rechte an dich zurück.
-- Um 0:02, als du aus dem Bad kamst, war die Bürotür angelehnt. Du hast an der Wendeltreppe gewartet. Um 0:03 kam Greta mit den Berlinern herein und ging durch den Flur am Büro vorbei nach oben. Um 0:06 stand die Bürotür einen Spalt offen.
+- Um 0:02, als du aus dem Bad kamst, war die Bürotür nur angelehnt – kaum ein Fingerbreit Spalt, das Schild hing an der Klinke. Du hast an der Wendeltreppe gewartet. Um 0:03 kam Greta mit den Berlinern durch den Flur am Büro vorbei nach oben; du hast gerade auf dein Handy geschaut, ob sie die Tür berührt hat, weißt du nicht. Um 0:06 stand die Tür eine Handbreit offen, Licht fiel in den Flur, das Schild lag am Boden.
 
 ## Nur wenn man dich fragt
 

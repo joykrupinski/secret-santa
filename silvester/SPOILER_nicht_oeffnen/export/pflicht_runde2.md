@@ -33,7 +33,7 @@ Karten: Aaron, Greta, Joy ✔ geschrieben · Claudia ✔ schon übergeben (22:40
 - Leanders Schwester Jule erbt das Haus. Sie hat den Mietern im Sommer versprochen: „Mit mir gibt es keine Entmietung.“ Ja, Leanders Tod rettet deine Wohnung.
 ### Aaron
 - Ja, „Nur über meine Leiche“ war von dir – gemeint war das Drehbuch. Die Option lief um 0:00 aus, Leander wollte um Mitternacht „als Feuerwerk“ verlängern. Jetzt fallen die Rechte an dich zurück.
-- Um 0:02, als du aus dem Bad kamst, war die Bürotür angelehnt. Du hast an der Wendeltreppe gewartet. Um 0:03 kam Greta mit den Berlinern herein und ging durch den Flur am Büro vorbei nach oben. Um 0:06 stand die Bürotür einen Spalt offen.
+- Um 0:02, als du aus dem Bad kamst, war die Bürotür nur angelehnt – kaum ein Fingerbreit Spalt, das Schild hing an der Klinke. Du hast an der Wendeltreppe gewartet. Um 0:03 kam Greta mit den Berlinern durch den Flur am Büro vorbei nach oben; du hast gerade auf dein Handy geschaut, ob sie die Tür berührt hat, weißt du nicht. Um 0:06 stand die Tür eine Handbreit offen, Licht fiel in den Flur, das Schild lag am Boden.
 ### Kevin
 - Von 23:31 bis 23:42 warst du unten im Hof am Auto. Der Kofferraum klemmte, deshalb hat es gedauert.
 - Ja, die Notiz stimmt im Kern: Du hast Leander im September einen Gefallen getan, den du bereust. Mehr möchtest du dazu nicht sagen.

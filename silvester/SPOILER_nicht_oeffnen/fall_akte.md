@@ -48,3 +48,14 @@ Greta 4 (R1), Aaron 4 (R1), Joy 3 (R1), Claudia 4 (R2), Kevin 4 (R2).
 - Batterie-Lücke geschlossen: Greta hat den Karton um 23:24 noch in der Garderobe gesehen.
 - Fenster in der Lösung begründet (Polizistenwissen: Todeszeit verwischen). Türklappen um 23:48 = Luftzug. Epilog ergänzt.
 - „Griffbügel/Griffhörner“ statt „oberer Griff“.
+
+## V5 (Feinschliff)
+- O1: R3-Beweis: Kevins Handy 0:00–0:20 ohne Zürich-Kontakt; Lösung ergänzt.
+- O2: R3-Beweis: Nachtrag 0:52, nur eine Batterie.
+- O3: Motivtext R2 angeglichen („die Mail sei nie rausgegangen“). O4: Lösung: Claudia-Satz ergänzt (Türen-Punkt war schon separat).
+- Aaron-Fix 1: Türbeobachtung R2 mit klarem Kontrast (Fingerbreit/Schild an Klinke → Handbreit/Licht/Schild am Boden), Greta-Unsicherheit.
+- Aaron-Fix 2: „Handydaten“-Lenkung aus K2F1 entfernt (Mail-Satz bleibt als Täterwissen).
+- Aaron-Fix 3: Greta-G3F2 (Karton 23:24) gestrichen; Batterie-Lüge über Aaron + Fotobox + „nur eine Batterie“. Damit ist Fix 4 (Schal) erledigt.
+- Aaron-Fix 5: Lösung erklärt das Fenster (Temperatur als Indiz unbrauchbar machen).
+- Aaron-Fix 6: R1-Ziel umformuliert („noch etwas zu besprechen“).
+- Epilog: Festnahme ergänzt.

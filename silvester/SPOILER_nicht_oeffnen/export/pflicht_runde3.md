@@ -25,9 +25,12 @@ Zugestellt 23:52:00 automatisch, ohne weiteres Zutun
 
 Außerdem Ein Mail-Entwurf mit Audio-Anhang (0:47 min), geplant für 1.1. 0:01 – gelöscht 23:38:31 am Büro-iPad. Empfänger nicht mehr lesbar.
 
+Kevins Handy eingesammelt 0:20 – zwischen 0:00 und 0:20 kein Anruf, keine Nachricht, keine Mail aus Zürich
+
 Fotobox · Bildstreifen 22:50 Uhr (aus dem Ausgabefach)
 
 Vier Bilder: Greta und Claudia mit Partybrillen „2027“, beim dritten Bild hat Claudia die Augen schon halb zu. Im Hintergrund durch die offene Flurtür: die Garderobe. Neben den Jacken steht deutlich lesbar ein großer Karton – Batterie „Kreuzberger Nächte“ .
+Nachtrag 0:52 Uhr: Garderobe – kein Karton mehr. Auf dem Dach: eine abgebrannte Batterie „Kreuzberger Nächte“. Eine zweite gibt es nicht.
 
 ## Pflicht-Aussagen Runde 3
 

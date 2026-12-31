@@ -25,5 +25,5 @@ Dein Drehbuch „Schlittenherz“ ist fertig: eine deutsche Komödie über zwei 
 ## Deine Ziele
 
 - Finde heraus, was Leander zu Gretas Geschenk gesagt hat.
-- Finde heraus, wer Leander schon von früher kannte und trotzdem keine Karte im Karteikasten hat.
+- Finde heraus, wer mit Leander heute Abend „noch etwas zu besprechen“ hatte – und ob dafür eine Karte im Karteikasten liegt.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

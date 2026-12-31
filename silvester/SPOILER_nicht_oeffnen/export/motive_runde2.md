@@ -2,6 +2,6 @@
 
 - **Greta:** Leander wollte Greta zum 31. März aus ihrer Wohnung werfen (Eigenbedarf, seine Rede-Karte). Seine Erbin, Schwester Jule, hat den Mietern versprochen, niemanden zu entmieten. Mit seinem Tod darf Greta bleiben.
 - **Aaron:** Leander wollte Aarons Komödie „Schlittenherz“ um Mitternacht per Unterschrift in einen Actionfilm verwandeln. Die Option lief um 0:00 aus: Mit Leanders Tod bekommt Aaron sein Drehbuch zurück.
-- **Kevin:** Leander hatte eine alte Sprachnachricht von Kevin über eine Datenbank-Abfrage. Laut Rede-Notiz sollte sie an Kevins Dienststelle gehen. Kevin sagt, sie sei dort nie angekommen, und Leander hätte sich damit ja selbst belastet.
+- **Kevin:** Leander hatte eine alte Sprachnachricht von Kevin über eine Datenbank-Abfrage. Laut Rede-Notiz sollte sie an Kevins Dienststelle gehen. Kevin sagt, die Mail sei nie rausgegangen, und Leander hätte sich damit ja selbst belastet.
 - **Joy:** Leander wollte Joys Start-up Fernweh.ai am 2. Januar mit 51 % übernehmen. Sein Wandlungsrecht ist persönlich und erlischt mit seinem Tod – Joy behält ihre Firma. Allerdings hat sie auch schon eine Anwältin darauf angesetzt.
 - **Claudia:** Leander wollte Claudia um Mitternacht live auf Instagram als Diebin von 14.400 € Vereinsgeld hinstellen – mit einer gefälschten Quittung – und am 2. Januar Anzeige erstatten. Beweisen konnte sie ihre Unschuld nicht. Ruf, Ehrenamt, vielleicht ein Strafverfahren.
