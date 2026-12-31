@@ -135,13 +135,13 @@ def main():
     rc = {1: "", 2: codes[0], 3: codes[1]}
     links, m = [], F["meta"]
     for n in krimi.namen(F):
-        k, pid = secrets.token_urlsafe(16), secrets.token_urlsafe(9)
+        k, pid = secrets.token_urlsafe(16), secrets.token_hex(6)
         ab = [{"t": f"Runde {r}", "code": bool(rc[r]), "blob": enc(karte(krimi.person_html(F, n, r)), k, rc[r])} for r in (1, 2, 3)]
         open(os.path.join(aus, pid + ".html"), "w", encoding="utf-8").write(
             seite(F, m["titel"], f"Dein Umschlag, {n}", ab, pid))
         links.append((n, f"{basis}/{pid}.html#{k}"))
     # Tisch-Seite: Einführung (offen), Beweise je Runde, Lösung
-    k, pid = secrets.token_urlsafe(16), secrets.token_urlsafe(9)
+    k, pid = secrets.token_urlsafe(16), secrets.token_hex(6)
     vl = '<div class="vorlesen">📣 Zum Vorlesen für alle</div>'
     ab = [{"t": "Einführung", "code": False, "blob": enc(vl + "".join(karte(x) for x in F["einfuehrung"]), k, "")}]
     for r in (1, 2, 3):
