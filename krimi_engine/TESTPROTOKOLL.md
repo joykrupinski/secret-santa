@@ -25,3 +25,28 @@ Erst danach bekommt ein Tester die Lösungsseite und `tisch_runde3.md`.
 
 ## Berichtsregel (Spoilerschutz)
 Spielt die Auftraggeberin mit, dürfen die Abschlussberichte an den Koordinator **keine Namen** in Ranglisten enthalten. Erlaubt sind nur Zahlen, z. B. „Täterperson nach R2: Platz 2, 30 %“, „3 Kandidaten über 15 %“, „2 kleine Widersprüche“. Details landen in `SPOILER_nicht_oeffnen/test_*.md`.
+
+## Test 4: Persona-Durchlauf (Spielbarkeit und Spaß)
+Fünf getrennte Tester spielen je **eine** Person, jeweils mit einer anderen Persona. Beispiele:
+- **Tüftlerin:** liest alles genau, rechnet Zeiten nach.
+- **Gesellige:** hat wenig Lust zu lesen, will quatschen.
+- **Skeptiker:** traut keinem Ziel und keiner Regel.
+- **Zurückhaltende:** redet nur, wenn sie muss.
+- **Krimi-Fan:** will überrascht werden und hasst Offensichtliches.
+
+Jeder Tester bekommt Runde für Runde:
+1. `spieler/<Name>_runde<r>.md`: nur der eigene Umschlag.
+2. `pflicht_runde<r>.md`: was alle von sich aus erzählen, plus die Beweise.
+3. Er entscheidet, welche Fragen er stellt. Erst danach öffnet er `tisch_runde<r>.md`, den Stand nach der Befragung und der Aufdeck-Minute.
+
+Er berichtet pro Runde:
+- Sind die Ziele erreichbar?
+- Weiß er, wen er was fragen soll?
+- Kamen seine eigenen Frage-Infos realistisch zur Sprache?
+- Was war unklar oder widersprüchlich?
+- Wie viel Spaß macht die Rolle (1–10)?
+- Seine Rangliste in Prozent.
+
+Am Ende kommen Tipp, Gesamteindruck und die drei größten Probleme.
+
+Die Täterperson-Persona bewertet zusätzlich: Kann sie glaubwürdig lügen, ohne dass ihre Lügen sofort auffliegen?

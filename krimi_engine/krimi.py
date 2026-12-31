@@ -32,6 +32,17 @@ def text(h):
     return html.unescape(re.sub(r"<[^>]+>", " ", h or ""))
 
 
+def md(h):
+    """Grobe HTML→Text-Umwandlung mit Zeilenumbrüchen (für Exporte)."""
+    h = re.sub(r"<h[23][^>]*>", "\n## ", h or "")
+    h = re.sub(r"<li[^>]*>", "\n- ", h)
+    h = re.sub(r"<tr[^>]*>", "\n", h)
+    h = re.sub(r"</(p|div|h2|h3|ul|ol|table)>|<br\s*/?>", "\n", h)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", h))
+    t = re.sub(r"[ \t]+", " ", t)
+    return re.sub(r"\n\s*\n+", "\n\n", "\n".join(l.strip() for l in t.splitlines())).strip()
+
+
 def woerter(h):
     return len(re.findall(r"\w[\w'’\-]*", text(h)))
 
@@ -483,10 +494,10 @@ def export(F, out):
     N = namen(F)
     T = F["taeter"]
     for r in (1, 2, 3):
-        L = [f"# Was der Tisch bis Runde {r} weiß\n", "## Einführung\n", *[text(x) for x in F["einfuehrung"]]]
+        L = [f"# Was der Tisch bis Runde {r} weiß\n", "## Einführung\n", *[md(x) for x in F["einfuehrung"]]]
         for rr in range(1, r + 1):
             L.append(f"\n## Beweise Runde {rr}\n")
-            L += [text(x) for x in F["beweise"][str(rr)]]
+            L += [md(x) for x in F["beweise"][str(rr)]]
             L.append(f"\n## Aussagen Runde {rr}\n")
             for n in N:
                 d = F["personen"][n]["runden"][str(rr)]
@@ -504,6 +515,22 @@ def export(F, out):
             m = F["personen"][n]["motiv"]
             M.append(f"- **{n}:** " + (text(m.get("oeffentlicher_text", m["text"])) if m["oeffentlich_ab"] <= r else "(kein Motiv bekannt)"))
         open(os.path.join(out, f"motive_runde{r}.md"), "w", encoding="utf-8").write("\n".join(M))
+        # Nur Pflicht-Aussagen + Beweise (Stand vor der freien Befragung) – für Rollen-Simulation
+        B = [f"# Runde {r}: Beweise und Pflicht-Aussagen (vor der Befragung)\n"]
+        if r == 1:
+            B += ["## Einführung\n", *[md(x) for x in F["einfuehrung"]]]
+        B += [f"\n## Beweise Runde {r}\n", *[md(x) for x in F["beweise"][str(r)]], f"\n## Pflicht-Aussagen Runde {r}\n"]
+        for n in N:
+            B.append(f"### {n}")
+            B += [f"- {text(i['text'])}" for i in F["personen"][n]["runden"][str(r)]["pflicht"]]
+        open(os.path.join(out, f"pflicht_runde{r}.md"), "w", encoding="utf-8").write("\n".join(B))
+    # Eigene Umschläge pro Person (enthält Status → nur an die jeweilige Persona geben)
+    pdir = os.path.join(out, "spieler")
+    os.makedirs(pdir, exist_ok=True)
+    for n in N:
+        for r in (1, 2, 3):
+            open(os.path.join(pdir, f"{n}_runde{r}.md"), "w", encoding="utf-8").write(
+                f"# Dein Umschlag – Runde {r} – {n}\n\n" + md(person_html(F, n, r)))
     print("Export geschrieben nach", out)
 
 
