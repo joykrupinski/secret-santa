@@ -1,0 +1,110 @@
+# Was der Tisch bis Runde 1 weiß
+
+## Einführung
+
+Der letzte Countdown Silvester 2026 · Dachloft Voss · Kreuzberg
+
+Leander Voss hatte alles, was man in Berlin haben kann: drei Boutique-Gyms namens VOSS ATHLETICS , eine kleine Filmfirma, Anteile an einem halben Dutzend Start-ups – und ein ganzes Altbauhaus in der Wrangelstraße, oben drauf ein Dachloft mit Terrasse und Blick bis zum Fernsehturm. Ein Bensheimer Jung, der es geschafft hat, wie er gern betonte.
+
+Zu Silvester lud er nur fünf Gäste ein. „Kleines Dinner, nur die Liebsten“ , stand in der Einladung. Und: „Um Mitternacht verkünde ich, was 2027 für jeden von euch bringt.“
+
+Gekommen sind: Greta , die Mieterin aus dem 4. Stock, mit selbst gebackenen Berlinern und ihrer Mutter Claudia , die aus Köln zu Besuch ist und Leander aus dem Bensheimer Tennisverein kennt. Aaron , dessen Drehbuch Leanders Filmfirma unter Option hat, und sein Partner Kevin , Kriminalpolizist aus Zürich, der dank Leander seit Monaten gratis in allen VOSS-Studios trainiert. Und Joy , deren Start-up Fernweh.ai Leanders neuestes Investment ist.
+
+Es gab Raclette, Sekt, Wachsgießen auf der Dachterrasse und Dinner for One im Kinoraum. Um 23:28 verabschiedete sich Leander ins Büro: „Rede schreiben. Nicht stören bis zum Countdown!“ Um 23:52 schrieb er in die Gruppe: „Komme gleich hoch.“
+
+Er kam nicht. Um 0:09 , während über Kreuzberg noch die Raketen knallten, öffneten Aaron und Claudia die Bürotür. Leander Voss lag vor seinem Schreibtisch. Neben ihm: eine rosa Kettlebell mit goldener Schleife.
+## Was jetzt passiert
+
+Es ist 0:45 Uhr. Die Mordkommission hat das Haus abgesperrt. Kommissarin Ilka Brandauer bittet alle fünf an die lange Tafel: „Niemand geht nach Hause, bevor wir wissen, wer es war. Die Küche hat ja noch genug.“
+
+Dann sieht sie Kevin an. „Herr Kollege, ich weiß, Sie würden jetzt gern ermitteln. Heute sind Sie aber Gast. Und genauso verdächtig wie alle anderen.“ Kevin seufzt: „Ich müsste eigentlich ermitteln.“ Aaron tätschelt ihm den Arm.
+
+Was bisher feststeht
+
+- Leander wurde im Büro mit einem schweren Gegenstand am Hinterkopf getroffen.
+
+- 23:28 ging er ins Büro – 23:52 kam seine Nachricht „Komme gleich hoch“ – 0:09 wurde er gefunden.
+
+- Von der Dachterrasse führt nur die Wendeltreppe in den Loft. Wer das Dach verließ, kam durch den Wohnbereich.
+
+- Außer den fünf Gästen und Leander war in dieser Nacht niemand im Loft.
+
+## So wird gespielt
+
+Ihr spielt euch selbst – in einer etwas schärferen Version. Jede Runde öffnet ihr einen Umschlag mit eurem Wissen und einen Beweis-Umschlag für die Tischmitte. Erzählt eure Pflicht -Infos, stellt eure Wegweiser-Fragen , und wer gefragt wird, antwortet ehrlich. Nur eine Person darf ab Runde 2 lügen: die Person, die es getan hat. Sie weiß es selbst erst ab Runde 2.
+
+Am Ende schreibt jede und jeder einen Haftbefehl. Erst dann wird die Lösung geöffnet. Und dann: Sekt, Countdown, 2027. Hoffentlich mit allen.
+
+## Beweise Runde 1
+
+## Beweise Runde 1 · Der Tatort
+
+LKA Berlin · Tatortbefund · Büro, 5. OG · 0:52 Uhr
+
+Opfer: Leander Voss, 44. Bauchlage vor dem Schreibtisch.
+
+Verletzung: stumpfe Gewalt, Hinterkopf. Ein Schlag.
+
+Tatwerkzeug: Kettlebell, 6 kg, rosa, neben dem Opfer.
+
+Goldene Schleife abgerissen, am Boden. Anhänger:
+
+„Auf gute Nachbarschaft! Deine Greta ✦“
+
+Fenster: gekippt. Außentemperatur −4 °C.
+
+Schreibtisch: iPad, entsperrt, Playlist „Silvester-KI-DJ“ läuft.
+
+Karteikasten „REDE 0:00 – 5 Karten“: nur 3 Karten darin.
+
+Aktenvernichter: frische Schnipsel, lesbar u. a.
+
+„OPTIONSVERTRAG … SCHLITTENHERZ … Autor: Aaron“
+
+iPhone des Opfers: Hosentasche, gesperrt, Display gesprungen.
+
+Die drei Karten aus dem Karteikasten (Leanders Handschrift)
+
+AARON: Gute Nachricht! Um 0:00 unterschreibe ich die Verlängerung. SCHLITTENHERZ wird Actionfilm – Englisch, Explosionen, Hauptrolle ein Wrestler. Herfurth? Nein. Dein Name im Abspann? Klein.
+
+GRETA: Liebe Nachbarin, Eigenbedarf zum 31. März. Deine Küche wird meine Sauna fürs VOSS ROOFTOP GYM. Danke für drei Jahre Kuchen!
+
+JOY: Fernweh.ai heißt ab 2. Januar VOSS TRAVEL. Ich wandle meine Anteile, dann gehören mir 51 %. Du darfst gern Praktikantin bleiben.
+
+Gruppenchat „Silvester bei Leander 🎆“ (Ausdruck)
+
+Leander · 23:28 Ich verzieh mich ins Büro, Rede schreiben. NICHT STÖREN bis zum Countdown! 😎
+
+Leander · 23:52 Komme gleich hoch. Holt schon mal den Champagner 🍾
+
+Joy · 23:53 🥂🥂🥂
+
+Aaron · 0:04 Leander?? Der Champagner wird warm
+
+## Aussagen Runde 1
+
+### Greta
+- 19:45: Du hast Leander eine rosa Kettlebell geschenkt, 6 kg, mit goldener Schleife um den oberen Griff und dem Anhänger „Auf gute Nachbarschaft!“. Er hat sie im Büro aufs Sideboard gestellt.
+- 23:31: Kevin ging vom Dach die Wendeltreppe hinunter und sagte: „Ich hol die Batterie aus dem Auto.“ Um 23:42 war er mit der Batterie „Kreuzberger Nächte“ zurück. Der Kofferraum habe geklemmt, sagte er.
+- 23:54 bist du runter in deine Wohnung, um die Berliner zu holen. Erst um 0:04 warst du wieder auf dem Dach. Den Countdown hast du verpasst – dir sei das Blech heruntergefallen.
+- (auf Nachfrage) Um 23:12, auf dem Weg ins Bad, stand die Bürotür halb offen. Die Kettlebell stand noch mit Schleife auf dem Sideboard.
+### Aaron
+- 23:08 bis 23:18 warst du bei Leander im Büro. Er will aus „Schlittenherz“ einen englischen Actionfilm machen. Um 23:16 hast du deine Vertragskopie im Aktenvernichter geschreddert, „symbolisch“. Er hat nur gelacht.
+- 23:57 bis 0:02 warst du im Bad gegenüber vom Büro. Den Countdown hast du verpasst. Gehört hast du nur Feuerwerk.
+- 0:05 bist du runter, um Leander zu holen. Im Kinoraum hast du Claudia geweckt, um 0:09 habt ihr zusammen die Bürotür geöffnet.
+- (auf Nachfrage) 0:06: Claudia schlief tief, Decke bis zur Nase, der Beamer zeigte „Dinner for One“ in Dauerschleife. Und unter dem Sofa hat irgendetwas gefaucht.
+### Kevin
+- 21:30: Du hast allen deine neuen schwarzen Neopren-Trainingshandschuhe gezeigt, für das Probetraining morgen um 9 im „Iron Kiez“ (gratis, natürlich). Danach steckten sie in deiner Jacke.
+- 23:31 bist du vom Dach runter, um die Batterie „Kreuzberger Nächte“ zu holen. Um 23:42 warst du damit wieder oben und bist bis 0:10 auf dem Dach geblieben – Joys Countdown-Video zeigt dich.
+- 0:10 hast du Leander untersucht: kein Puls mehr. Um 0:11 hast du die 110 gewählt und alle aufgefordert, nichts anzufassen.
+- (auf Nachfrage) Hinterkopf, Kettlebell daneben, der obere Griff sauber. Seine Hände waren schon ziemlich kühl – aber das Fenster war gekippt, draußen minus 4 Grad.
+### Joy
+- 23:20 bis 23:26 warst du mit Leander im Büro und hast auf seinem iPad deine Playlist „Silvester-KI-DJ“ eingerichtet. Er war bester Laune.
+- Von 23:30 bis 0:10 warst du die ganze Zeit auf dem Dach. Um 0:00 sind auf deinem Countdown-Video nur du und Kevin. Greta und Aaron fehlen, Claudia auch.
+- 23:52 kam Leanders Nachricht „Komme gleich hoch“. Du hast mit drei Sektgläsern geantwortet.
+- (auf Nachfrage) 23:28 ging Leander mit einer Flasche Wasser die Wendeltreppe hinunter: „Rede schreiben – nicht stören bis zum Countdown!“ Er wirkte bestens gelaunt.
+### Claudia
+- Um 23:00 lief „Dinner for One“ im Kinoraum, mit Joy und Aaron. Ab etwa 23:20 warst du allein – und bist eingeschlafen. Aufgewacht bist du erst um 0:06, als Aaron dich weckte.
+- 0:09 standest du mit Aaron an der Bürotür. Leander lag vor dem Schreibtisch, die rosa Kettlebell daneben, die Schleife am Boden, das Fenster gekippt.
+- Leander hat 2026 für deinen Tennisverein einen Charity-Lauf organisiert. Beim Raclette hat er zweimal gesagt: „Claudia und ich, wir haben noch was zu besprechen.“
+- (auf Nachfrage) Um 23:19 hast du Joy nebenan im Büro mit Leander lachen hören, dann ging Musik an. Danach weißt du nichts mehr – eingeschlafen bei „Same procedure as every year“.
