@@ -74,6 +74,38 @@ table.log{border:1px solid #999}table.log td{border-bottom:1px dotted #ccc;paddi
 svg{max-width:100%%;height:auto}.small{font-size:14px;color:#555}.center{text-align:center}
 .vorlesen{background:#fff4d6;border-radius:10px;padding:8px 12px;font:600 14px system-ui,sans-serif;color:#5a4a2a;margin-bottom:12px}
 .hint{color:#b9c0e0;text-align:center;font-size:14px;margin-top:22px}
+body{font-size:17.5px;min-height:100vh;background-attachment:fixed}
+header{position:relative;overflow:hidden;padding:30px 16px 14px}
+header .o{animation:fun 2.4s ease-in-out infinite alternate}
+@keyframes fun{from{opacity:.45;letter-spacing:8px}to{opacity:1;letter-spacing:12px}}
+header h1{font-size:30px;text-shadow:0 2px 14px rgba(214,176,90,.45)}
+header p{font-size:17px;margin-top:4px}
+.tab{padding:12px 2px 8px;scrollbar-width:none}.tab::-webkit-scrollbar{display:none}
+.tab button{padding:10px 16px;font-size:15.5px;transition:all .15s}
+.card{padding:20px 16px 14px;border-radius:20px;border:0;background:linear-gradient(180deg,#fffdf7,#fbf6ea)}
+h2.ptitle{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;font-size:22px;border-bottom:0;padding-bottom:0;margin-bottom:12px}
+h2.ptitle span{font-size:15px;background:var(--c3);color:#3a2f12;border-radius:999px;padding:2px 10px}
+.status{border:0;border-radius:14px;padding:12px 14px;margin:0 0 14px;background:#1f2a5a;color:#fff;box-shadow:0 3px 12px rgba(31,42,90,.25)}
+.status b{font-size:17px;display:block;margin-bottom:4px;color:#f3d98b}
+.einstieg{font-size:17.5px;margin-bottom:6px}
+.sec{border-radius:14px;padding:12px 14px 6px;margin:12px 0;background:#fff;border-left:5px solid var(--c2);box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.sec h3{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:13.5px}
+.sec .ico{font-size:19px;line-height:1}
+.sec ul,.sec ol{padding-left:20px}.sec li{margin-bottom:9px}
+.sec.pflicht{border-color:#2f7d4f;background:#f2faf4}.sec.pflicht h3{color:#2f7d4f}
+.sec.frage{border-color:#7a4fb3;background:#f7f2fd}.sec.frage h3{color:#7a4fb3}
+.sec.fragen{border-color:#2563a8;background:#eff5fc}.sec.fragen h3{color:#2563a8}
+.sec.geheim{border-color:#b3261e;background:#fdf1f0}.sec.geheim h3{color:#b3261e}
+.sec.ziele{border-color:#b08a2e;background:#fdf8ea}.sec.ziele h3{color:#8a6a1c}
+.sec.zeit{border-color:#555;background:#f6f6f6}
+.sec i{color:#444}
+.rule{background:#fff4d6;border:0;border-radius:12px;padding:10px 12px;margin-top:14px;color:#5a4a2a;font-size:14.5px}
+.rule::before{content:"⏱️ "}
+.vorlesen{border-radius:999px;text-align:center;font-size:15px;padding:9px 12px}
+.lock{background:rgba(255,255,255,.06);border:1px dashed var(--c2);border-radius:20px;margin-top:14px;padding:30px 16px}
+.lock p:first-child{font-size:20px}
+.lock input{width:100%%;max-width:300px;display:block;margin:0 auto 10px}
+.lock button{margin:0;width:100%%;max-width:300px}
 """
 
 JS = r"""
@@ -114,6 +146,32 @@ def seite(F, titel, unter, abschnitte, pid):
 <script type="application/json" id="d">{data}</script><script>{JS}</script></body></html>"""
 
 
+SEK = [("Deine Zeiten", "zeit", "🕰️"), ("Pflicht", "pflicht", "📣"), ("Nur wenn man dich fragt", "frage", "🤫"),
+       ("Diese Fragen stellst du", "fragen", "🔎"), ("Dein Geheimnis", "geheim", "🗝️"), ("Deine Ziele", "ziele", "🎯")]
+
+
+def schoen(h):
+    """Personen-Umschlag in farbige Abschnitts-Boxen zerlegen."""
+    import re
+    h = h.replace("</b><br>", "</b>")
+    h = re.sub(r'(<h2 class="ptitle">.*?) <span>· ([^<]*)</span>', lambda m: m.group(1) + ("" if "Runde" in m.group(2) else f" <span>{m.group(2)}</span>"), h)
+    teile = re.split(r"(?=<h3>)", h)
+    out = [teile[0]]
+    for t in teile[1:]:
+        m = re.match(r"<h3>(.*?)</h3>(.*)", t, re.S)
+        titel, rest = m.group(1), m.group(2)
+        regel = ""
+        if '<p class="rule">' in rest:
+            rest, regel = rest.split('<p class="rule">', 1)
+            regel = '<p class="rule">' + regel
+        cls, ico = "sonst", "✦"
+        for key, c, i in SEK:
+            if titel.startswith(key):
+                cls, ico = c, i
+        out.append(f'<section class="sec {cls}"><h3><span class="ico">{ico}</span>{titel}</h3>{rest}</section>{regel}')
+    return "".join(out)
+
+
 def karte(inner):
     return f'<div class="card">{inner}</div>'
 
@@ -148,7 +206,7 @@ def main():
     links, m = [], F["meta"]
     for n in krimi.namen(F):
         k, pid = ids(n)
-        ab = [{"t": f"Runde {r}", "code": bool(rc[r]), "blob": enc(karte(krimi.person_html(F, n, r)), k, rc[r])} for r in (1, 2, 3)]
+        ab = [{"t": f"Runde {r}", "code": bool(rc[r]), "blob": enc(karte(schoen(krimi.person_html(F, n, r))), k, rc[r])} for r in (1, 2, 3)]
         open(os.path.join(aus, pid + ".html"), "w", encoding="utf-8").write(
             seite(F, m["titel"], f"Dein Umschlag, {n}", ab, pid))
         links.append((n, f"{basis}/{pid}.html#{k}"))
