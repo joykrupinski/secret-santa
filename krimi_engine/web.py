@@ -131,6 +131,76 @@ else{D.s.forEach((s,i)=>{const b=document.createElement('button');b.textContent=
  let last=0;D.s.forEach((s,i)=>{if(s.code&&stored(i))last=i});show(last)}
 """
 
+DESIGN = """
+body{font-family:'Lora',Georgia,serif;color:#221d14;background:#070b22 linear-gradient(170deg,#0b1240 0%,#120d36 45%,#05071a 100%) fixed}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+header,main{position:relative;z-index:1}
+header{padding:38px 16px 18px}
+header .o{font-size:0;height:30px;animation:none;letter-spacing:0}
+header .o span{display:inline-block;font-size:22px;margin:0 9px;color:#f6d77a;filter:drop-shadow(0 0 8px #f6d77a);animation:tw 1.8s ease-in-out infinite}
+header .o span:nth-child(2){font-size:30px;animation-delay:.6s}header .o span:nth-child(3){animation-delay:1.2s}
+@keyframes tw{0%,100%{transform:scale(.7) rotate(0);opacity:.55}50%{transform:scale(1.15) rotate(20deg);opacity:1}}
+header h1{font:700 clamp(34px,9vw,54px)/1.05 'Playfair Display',Georgia,serif;letter-spacing:.01em;margin:8px 0 8px;text-shadow:none;
+ background:linear-gradient(100deg,#b8862b 0%,#f9e7a6 22%,#d4a63c 40%,#fff6d0 50%,#c9952f 62%,#f7dd8c 80%,#b8862b 100%);background-size:250% 100%;
+ -webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite;filter:drop-shadow(0 3px 18px rgba(246,200,90,.35))}
+@keyframes shine{to{background-position:-250% 0}}
+header p{font:500 13px/1.4 'Inter',system-ui,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#cdb77a;font-style:normal}
+main{padding:6px 14px 70px}
+.tab{background:rgba(9,12,40,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(246,215,122,.18);
+ border-radius:999px;padding:6px;margin:4px 0 6px;gap:4px;top:8px;box-shadow:0 8px 30px rgba(0,0,0,.45)}
+.tab button{border:0;background:transparent;color:#e9e3cf;font:600 14.5px 'Inter',system-ui,sans-serif;padding:10px 15px;border-radius:999px;opacity:.85}
+.tab button.on{background:linear-gradient(135deg,#f9e7a6,#d4a63c 55%,#b8862b);color:#1b1404;opacity:1;box-shadow:0 0 18px rgba(246,200,90,.55)}
+.tab button.zu::after{content:"";display:inline-block;width:7px;height:7px;margin-left:7px;border-radius:50%;background:#f6d77a;box-shadow:0 0 6px #f6d77a;vertical-align:middle;opacity:.7}
+.vorlesen{background:none;border:0;color:#f6d77a;font:600 12.5px 'Inter',system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;margin:18px 0 0;padding:0}
+.vorlesen::before,.vorlesen::after{content:" ✦ "}
+.card{position:relative;background:#fffcf4;border:0;border-radius:24px;padding:26px 20px 16px;margin:14px 0;
+ box-shadow:0 0 0 1px rgba(212,166,60,.55),0 0 0 6px rgba(255,252,244,.06),0 18px 50px rgba(0,0,0,.55)}
+.card::before{content:"";position:absolute;left:22px;right:22px;top:0;height:3px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,transparent,#d4a63c,#f9e7a6,#d4a63c,transparent)}
+.title{font:700 30px/1.15 'Playfair Display',Georgia,serif;color:#141a44;margin:2px 0 4px}
+.subtitle{font:500 12px 'Inter',system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#a67c22;font-style:normal;margin-bottom:18px}
+.subtitle::after{content:"";display:block;width:60px;height:1px;margin:14px auto 0;background:#d4a63c}
+h2{font:700 24px/1.2 'Playfair Display',Georgia,serif;color:#141a44;border:0;padding:0;margin:6px 0 12px}
+h2.ptitle span{font:600 12px 'Inter',sans-serif;letter-spacing:.08em;background:#141a44;color:#f6d77a}
+p,li{font-size:17.5px;line-height:1.6}
+b{color:#141a44}
+.doc{background:#fff;border:1px solid #eadfc4;border-radius:16px;padding:14px 16px 6px;margin:14px 0;box-shadow:0 2px 10px rgba(60,40,0,.06)}
+.doc-head{font:700 11.5px 'Inter',system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#a67c22;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.doc-head::before{content:"✦";color:#d4a63c;font-size:13px}
+.doc ul{list-style:none;padding-left:0}.doc li{position:relative;padding-left:18px;margin-bottom:10px}
+.doc li::before{content:"";position:absolute;left:2px;top:.65em;width:6px;height:6px;border-radius:50%;background:#d4a63c}
+.card>ul{padding-left:20px}.card>ul li::marker{color:#d4a63c}
+.status{background:linear-gradient(135deg,#141a44,#2a2266);border-radius:16px}
+.sec{border-radius:16px;border-left-width:4px}
+.lock{background:rgba(255,255,255,.05);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(246,215,122,.35);border-radius:24px;padding:34px 18px 26px;font-family:'Inter',system-ui,sans-serif}
+.lock p:first-child{font:700 22px 'Playfair Display',Georgia,serif;color:#f9e7a6}
+.lock p{color:#d9d4c3;font-size:15.5px}
+.lock input{border:1px solid rgba(246,215,122,.6);background:rgba(255,255,255,.95);border-radius:14px;font:600 18px 'Inter',sans-serif;letter-spacing:.06em}
+.lock button{border-radius:14px;background:linear-gradient(135deg,#f9e7a6,#d4a63c 55%,#b8862b);color:#1b1404;font:700 16px 'Inter',sans-serif;box-shadow:0 0 20px rgba(246,200,90,.45)}
+.hint{color:#8f94b8;font:13px 'Inter',sans-serif}
+.lock b{color:#f9e7a6}.status b{color:#f6d77a}
+@media (prefers-reduced-motion:reduce){header h1,header .o span{animation:none}}
+"""
+
+FX = r"""
+(()=>{const c=document.getElementById('fx'),x=c.getContext('2d');let W,H,R=Math.min(devicePixelRatio||1,2);
+function rs(){W=innerWidth;H=innerHeight;c.width=W*R;c.height=H*R;x.setTransform(R,0,0,R,0,0)}rs();addEventListener('resize',rs);
+const st=[...Array(70)].map(()=>({x:Math.random(),y:Math.random(),r:Math.random()*1.4+.3,p:Math.random()*6.28,s:.6+Math.random()*1.6}));
+const sp=[...Array(9)].map(()=>({x:Math.random(),y:Math.random(),p:Math.random()*6.28,s:.5+Math.random(),z:4+Math.random()*6}));
+let P=[],t0=0;const col=['#f9e7a6','#f6d77a','#ffb3c7','#bfe3ff','#ffffff'];
+function boom(){const bx=W*(.15+Math.random()*.7),by=H*(.08+Math.random()*.35),k=col[Math.random()*col.length|0];
+ for(let i=0;i<46;i++){const a=i/46*6.28,v=1+Math.random()*2.2;P.push({x:bx,y:by,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,k})}}
+function star4(px,py,z,a){x.globalAlpha=a;x.fillStyle='#f9e7a6';x.beginPath();x.moveTo(px,py-z);x.quadraticCurveTo(px,py,px+z,py);x.quadraticCurveTo(px,py,px,py+z);
+ x.quadraticCurveTo(px,py,px-z,py);x.quadraticCurveTo(px,py,px,py-z);x.fill()}
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function f(t){x.clearRect(0,0,W,H);const q=t/1000;
+ for(const s of st){x.globalAlpha=.25+.75*Math.abs(Math.sin(q*s.s+s.p));x.fillStyle='#fff';x.beginPath();x.arc(s.x*W,s.y*H,s.r,0,6.28);x.fill()}
+ for(const s of sp){const a=Math.max(0,Math.sin(q*s.s+s.p));star4(s.x*W,s.y*H,s.z*a,a*.9)}
+ if(t-t0>2600+Math.random()*1500){boom();t0=t}
+ P=P.filter(p=>p.l>0);for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.vx*=.985;p.vy*=.985;p.l-=.012;x.globalAlpha=Math.max(0,p.l)*.8;x.fillStyle=p.k;
+  x.beginPath();x.arc(p.x,p.y,1.6,0,6.28);x.fill()}
+ x.globalAlpha=1;if(!still)requestAnimationFrame(f)}requestAnimationFrame(f)})();
+"""
+
 
 def seite(F, titel, unter, abschnitte, pid):
     m = F["meta"]
@@ -139,11 +209,11 @@ def seite(F, titel, unter, abschnitte, pid):
     data = json.dumps({"id": pid, "s": abschnitte})
     return f"""<!doctype html><html lang="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex"><title>{html.escape(m['titel'])}</title><style>{css}</style></head><body>
-<header><div class="o">✦ ✦ ✦</div><h1>{html.escape(titel)}</h1><p>{html.escape(unter)}</p></header>
+<meta name="robots" content="noindex"><title>{html.escape(m['titel'])}</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@500;600;700&display=swap" rel="stylesheet"><style>{css}{DESIGN}</style></head><body>
+<canvas id="fx"></canvas><header><div class="o"><span>✦</span><span>✦</span><span>✦</span></div><h1>{html.escape(titel)}</h1><p>{html.escape(unter)}</p></header>
 <main><nav class="tab" id="tabs"></nav><div id="out"></div>
 <p class="hint">Nur auf deinem Handy öffnen – nicht herumzeigen. 🤫</p></main>
-<script type="application/json" id="d">{data}</script><script>{JS}</script></body></html>"""
+<script type="application/json" id="d">{data}</script><script>{JS}</script><script>{FX}</script></body></html>"""
 
 
 SEK = [("Deine Zeiten", "zeit", "🕰️"), ("Pflicht", "pflicht", "📣"), ("Nur wenn man dich fragt", "frage", "🤫"),
