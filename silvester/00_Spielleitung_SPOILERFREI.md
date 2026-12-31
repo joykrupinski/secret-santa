@@ -1,6 +1,6 @@
 # Der letzte Countdown – Spielleitung (spoilerfrei)
 
-*Ein Silvester-Krimidinner über den Dächern von Kreuzberg · 5 Personen · 3 Gänge · ca. 3–3,5 Stunden*
+*Ein Silvester-Krimidinner über den Dächern von Kreuzberg · 5 Personen · 3 Runden am Raclette-Tisch · ca. 3–3,5 Stunden*
 
 Joy, diese Datei kannst du lesen. Sie verrät nichts über die Lösung. Du spielst ganz normal mit und liest nur die Ablauftexte vor.
 
@@ -14,11 +14,11 @@ Joy, diese Datei kannst du lesen. Sie verrät nichts über die Lösung. Du spiel
 |---|---|
 | 19:30 | Ankommen, Sekt, Tischkarten aufstellen, Grundriss in die Tischmitte |
 | 19:45 | **Einführung** öffnen und vorlesen (2 Seiten), Regelkarte vorlesen |
-| 20:00–20:50 | **Runde 1 + Vorspeise** |
+| 20:00–20:50 | **Runde 1** (Raclette läuft) |
 | 20:50–21:00 | Pause |
-| 21:00–22:00 | **Runde 2 + Hauptgang** |
+| 21:00–22:00 | **Runde 2** (Raclette läuft) |
 | 22:00–22:10 | Pause |
-| 22:10–23:00 | **Runde 3 + Dessert** |
+| 22:10–23:00 | **Runde 3** (Nachschlag und Berliner) |
 | 23:00–23:15 | **Haftbefehle** ausfüllen (jede Person allein, ohne Absprache) |
 | 23:15–23:35 | Haftbefehle vorlesen, **Lösung** öffnen, Awards |
 | ab 23:35 | Sekt kalt stellen, Raketen holen, Countdown 🎆 |
@@ -60,6 +60,8 @@ Joy, diese Datei kannst du lesen. Sie verrät nichts über die Lösung. Du spiel
 - **Leander Voss (Opfer, eigene Tischkarte):** Gym-König, Filmproduzent, Investor, Hausbesitzer.
 
 ## Material
+> **Neu in dieser Fassung:** Die Umschlagtexte und die Lösung werden diesmal digital ausgeliefert (eine Webseite pro Person und Runde). Die bereits gedruckten Tischkarten, der Grundriss, die Regelkarte, die Haftbefehle und die Award-Zettel passen unverändert dazu.
+
 - Ausdrucke (siehe unten): Tischkarten, Grundriss, Regelkarte, 5 Haftbefehle, Umschläge
 - 20 Umschläge (oder einfach gefaltete Seiten): Einführung, 3 × Beweise, 3 × 5 Personen, Lösung (gesondert aufbewahren!)
 - 5 Kugelschreiber für die Haftbefehle und Notizzettel (Uhrzeiten mitschreiben lohnt sich)
@@ -71,14 +73,12 @@ Joy, diese Datei kannst du lesen. Sie verrät nichts über die Lösung. Du spiel
 - Absperrband „Tatort – nicht betreten“ an einer Tür (am besten Arbeitszimmer oder Bad 😄)
 - Eine Fotobox-Ecke mit Partybrillen „2027“
 
-## Menü
-| Gang | Krimi-Name | Idee |
-|---|---|---|
-| Aperitif | **„Komme gleich hoch“** | Sekt oder alkoholfreier Spritz mit Granatapfel |
-| Vorspeise (Runde 1) | **Tatort-Terrine & Countdown-Crostini** | Feldsalat mit Birne und Walnuss, kleine Crostini |
-| Hauptgang (Runde 2) | **Raclette „Letzte Pfännchen“** | Raclette mit Kartoffeln, Gemüse, Käse, Cornichons |
-| Dessert (Runde 3) | **Berliner Roulette & Kettlebell-Kugeln** | Berliner (einer mit Senf!) und Schoko-Trüffel |
-| Mitternacht | **„Leanders Rede“** | Der Champagner, zu dem Leander nie gekommen ist |
+## Essen
+Es gibt Raclette, den ganzen Abend durch – keine Gänge, keine Küchenarbeit zwischendurch. Dazu passend:
+- **Aperitif „Komme gleich hoch“:** Sekt oder alkoholfreier Spritz mit Granatapfel
+- **Zum Raclette:** Kartoffeln, Gemüse, Käse, Cornichons, dazu Crostini zum Warten
+- **Süß in Runde 3:** Berliner (einer mit Senf!) und Schoko-Trüffel „Kettlebell-Kugeln“
+- **Mitternacht:** der Champagner, zu dem Leander nie gekommen ist
 
 ## WhatsApp-Einladung (zum Kopieren)
 > 🎆 **Einladung: Der letzte Countdown** 🎆
@@ -86,7 +86,7 @@ Joy, diese Datei kannst du lesen. Sie verrät nichts über die Lösung. Du spiel
 > Leander Voss hat euch zu einem „kleinen Dinner, nur die Liebsten“ in sein Kreuzberger Dachloft eingeladen. Um Mitternacht will er verkünden, was 2027 für jeden von euch bringt … 😏
 > Ihr spielt euch selbst, nur ein bisschen dramatischer. Mitbringen müsst ihr nichts außer guter Laune und einem Pokerface.
 > **Dresscode: „Rooftop Glam“** – Nachtblau, Schwarz, Gold, Glitzer erlaubt. Sneaker auch.
-> Wir spielen drei Gänge lang, und um Mitternacht wird angestoßen, hoffentlich mit allen. 🥂
+> Wir spielen drei Runden lang am Raclette-Tisch, und um Mitternacht wird angestoßen, hoffentlich mit allen. 🥂
 
 ## Drucken (kurz)
 Alles liegt im Ordner `DRUCKEN/`. Die genaue Anleitung mit Seitenplan steht in **`DRUCKEN/DRUCKANLEITUNG.txt`**.
