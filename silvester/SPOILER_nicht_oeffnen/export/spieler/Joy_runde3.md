@@ -3,23 +3,26 @@
 ## Runde 3 · Joy · Dessert
 Dein Status: Unschuldig.
 Du bist unschuldig. In dieser Runde sagst du alles ehrlich, auch dein Geheimnis.
-Letzte Runde. Deine Videos sind plötzlich die wichtigsten Beweise des Abends – mehr Reichweite hatte nicht mal dein Pitch-Deck. Geh sie im Kopf noch mal durch: Wer war wann im Bild, und wer hat was angezündet?
+Letzte Runde. Mehr Reichweite als dein Countdown-Video hatte nicht mal dein Pitch-Deck. Wenn die Nachricht geplant war, ist deine Küchen-Pause egal – entscheidend ist, wer zur geplanten Zeit wo war und wer etwas davon hatte.
 
 ## Pflicht – das erzählst du von dir aus
 
-- Dein Wachsgieß-Video läuft von 23:34:10 bis 23:40:55. Im Bild: Greta, Aaron und du. Kevin und Claudia sind nicht zu sehen.
-- Auf deinem Countdown-Video hält Kevin um 0:00:40 seine Wunderkerze an ein weißes Kärtchen und lässt es in den Wunderkerzen-Eimer fallen.
+- Dein Wachsgieß-Video läuft von 23:34 bis 23:41: Greta, Aaron und du. Kevin und Claudia sind nicht im Bild.
+- Leander hat „Später senden“ nie benutzt. Beim Einrichten sagte er: „Ich schreibe live, alles andere ist was für Feiglinge.“
 
 ## Nur wenn man dich fragt
 
-- Wenn dich jemand fragt: „Was war um 23:26 auf dem iPad offen?“ → Um 23:26 war der Bildschirm an, die Playlist lief, Nachrichten und Mail waren mit Leanders Apple-ID offen. „Später senden“ benutze er nie, sagte er: „Ich schreibe live.“
+- Wenn dich jemand fragt: „Wer konnte außer dir wissen, dass das iPad offen war?“ → Alle, die heute im Büro waren: Bildschirm an, Playlist offen. Und wer um 23:22 im Kinoraum lag, konnte Leanders „Codes nerven!“ durch die Wand hören.
 
 ## Diese Fragen stellst du
 
-- Frag Aaron : „Was hat Kevin um 23:42 über das Auto gesagt?“
+- Frag Aaron : „Wer hat die Batterie „Kreuzberger Nächte“ mitgebracht?“
+
+## Dein Geheimnis
+Jetzt gestehst du beides: das KI-Doppel-Brunch-Date an Neujahr – und dass dein Profil dich als Marathonläuferin ausgibt.
 
 ## Deine Ziele
 
-- Frag Aaron, was Kevin um 23:42 über das Auto gesagt hat.
-- Finde heraus, wann die Nachricht von 23:52 wirklich geschrieben wurde.
+- Frag Aaron, wer die Batterie mitgebracht hat.
+- Finde heraus, ob Kevins Geschichte von der Batterie stimmt.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

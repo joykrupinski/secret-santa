@@ -398,7 +398,7 @@ def build_karten(F):
         "<b>Ablauf jeder Runde:</b> 5 Min. lesen → Beweise vorlesen → reihum alle <b>Pflicht</b>-Infos → freie Befragung (zuerst die Fragen aus „Diese Fragen stellst du“) → <b>Aufdeck-Minute</b>.",
         "<b>Nur wenn man dich fragt:</b> verrätst du, sobald jemand danach fragt. Spätestens in der Aufdeck-Minute liest du es vor.",
         "<b>Dein Geheimnis:</b> In Runde 1 und 2 darfst du darüber schweigen oder flunkern. In Runde 3 gestehst du es.",
-        "<b>Sonst lügt niemand</b> – außer der Person, die es getan hat. Sie erfährt es in Runde 2.",
+        "<b>Sonst lügt niemand über die Tat</b> – nur über ihr eigenes Geheimnis dürfen alle in Runde 1–2 schweigen oder flunkern. Die Person, die es getan hat, darf ab Runde 2 auch über die Tat lügen; sie erfährt es selbst erst in Runde 2.",
         "Nach Runde 3: <b>Haftbefehl</b> ausfüllen. Erst dann wird die Lösung geöffnet.",
     ] + F.get("regeln_extra", [])
     gute = M.get("gute_fragen", "Wo warst du zur Tatzeit? Wer hat dich gesehen? Was hast du gehört? Was wollte das Opfer von dir?")

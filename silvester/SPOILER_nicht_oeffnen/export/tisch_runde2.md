@@ -31,7 +31,7 @@ Was bisher feststeht
 
 ## So wird gespielt
 
-Ihr spielt euch selbst – in einer etwas schärferen Version. Jede Runde öffnet ihr einen Umschlag mit eurem Wissen und einen Beweis-Umschlag für die Tischmitte. Erzählt eure Pflicht -Infos, stellt eure Wegweiser-Fragen , und wer gefragt wird, antwortet ehrlich. Nur eine Person darf ab Runde 2 lügen: die Person, die es getan hat. Sie weiß es selbst erst ab Runde 2.
+Ihr spielt euch selbst – in einer etwas schärferen Version. Jede Runde öffnet ihr einen Umschlag mit eurem Wissen und einen Beweis-Umschlag für die Tischmitte. Erzählt eure Pflicht -Infos, stellt eure Wegweiser-Fragen , und wer gefragt wird, antwortet ehrlich. Über die Tat lügt niemand – nur die Person, die es getan hat, und auch sie erst ab Runde 2 (vorher weiß sie es selbst nicht). Über ihr eigenes kleines Geheimnis dürfen alle bis Runde 2 schweigen oder flunkern.
 
 Am Ende schreibt jede und jeder einen Haftbefehl. Erst dann wird die Lösung geöffnet. Und dann: Sekt, Countdown, 2027. Hoffentlich mit allen.
 
@@ -55,7 +55,7 @@ Fenster: gekippt. Außentemperatur −4 °C.
 
 Schreibtisch: iPad, entsperrt, Playlist „Silvester-KI-DJ“ läuft.
 
-Karteikasten „REDE 0:00 – 5 Karten“: nur 3 Karten darin.
+Karteikasten „REDE 0:00“ mit drei beschriebenen Karten.
 
 Aktenvernichter: frische Schnipsel, lesbar u. a.
 
@@ -84,30 +84,34 @@ Aaron · 0:04 Leander?? Der Champagner wird warm
 ## Aussagen Runde 1
 
 ### Greta
-- 19:45: Du hast Leander eine rosa Kettlebell geschenkt, 6 kg, mit goldener Schleife um den oberen Griff und dem Anhänger „Auf gute Nachbarschaft!“. Er hat sie im Büro aufs Sideboard gestellt.
-- 23:31: Kevin ging vom Dach die Wendeltreppe hinunter und sagte: „Ich hol die Batterie aus dem Auto.“ Um 23:42 war er mit der Batterie „Kreuzberger Nächte“ zurück. Der Kofferraum habe geklemmt, sagte er.
-- 23:54 bist du runter in deine Wohnung, um die Berliner zu holen. Erst um 0:04 warst du wieder auf dem Dach. Den Countdown hast du verpasst – dir sei das Blech heruntergefallen.
-- (auf Nachfrage) Um 23:12, auf dem Weg ins Bad, stand die Bürotür halb offen. Die Kettlebell stand noch mit Schleife auf dem Sideboard.
+- 19:45: Du hast Leander eine rosa Kettlebell geschenkt, 6 kg, die goldene Schleife fest um den oberen Griff geknotet. Er hat sie im Büro aufs Sideboard gestellt.
+- Von 23:25 bis 23:54 warst du auf dem Dach beim Wachsgießen, mit Aaron und Joy (Joy holte zwischendurch kurz Sekt). Kevin ging um 23:31 runter („Ich hol die Batterie aus dem Auto“) und kam um 23:42 mit der Batterie zurück.
+- Um 23:54 bist du runter in deine Wohnung, um die Berliner zu holen. Erst um 0:04 warst du wieder auf dem Dach. Den Countdown hast du verpasst – das Blech sei dir heruntergefallen.
+- (auf Nachfrage) Die Bürotür stand halb offen, drinnen redeten Leander und Aaron sehr laut. Die Kettlebell stand noch mit Schleife auf dem Sideboard.
+- (auf Nachfrage) Er lachte: „Eine Kettlebell? Willst du dich einschleimen, Nachbarin?“ Und dann leise: „Am 2. Januar bekommst du Post.“
 ### Aaron
-- 23:08 bis 23:18 warst du bei Leander im Büro. Er will aus „Schlittenherz“ einen englischen Actionfilm machen. Um 23:16 hast du deine Vertragskopie im Aktenvernichter geschreddert, „symbolisch“. Er hat nur gelacht.
-- 23:57 bis 0:02 warst du im Bad gegenüber vom Büro. Den Countdown hast du verpasst. Gehört hast du nur Feuerwerk.
-- 0:05 bist du runter, um Leander zu holen. Im Kinoraum hast du Claudia geweckt, um 0:09 habt ihr zusammen die Bürotür geöffnet.
-- (auf Nachfrage) 0:06: Claudia schlief tief, Decke bis zur Nase, der Beamer zeigte „Dinner for One“ in Dauerschleife. Und unter dem Sofa hat irgendetwas gefaucht.
+- 23:08 bis 23:18 warst du bei Leander im Büro. Er will aus „Schlittenherz“ einen englischen Actionfilm machen. Um 23:16 hast du deine Vertragskopie in seinen Aktenvernichter gesteckt, „symbolisch“. Er hat nur gelacht.
+- 23:57 bis 0:02 warst du im Bad, schräg gegenüber vom Büro. Den Countdown hast du verpasst. Gehört hast du nur Feuerwerk.
+- Um 0:05 bist du im Loft los, um Leander zu holen. Im Kinoraum hast du Claudia geweckt, dann seid ihr zusammen zur Bürotür.
+- (auf Nachfrage) Ab 23:18 warst du auf dem Dach beim Wachsgießen, mit Greta und Joy, bis 23:57. Um 23:26 hast du Leander oben noch ein Wasser gereicht, um 23:28 ging er die Wendeltreppe runter.
+- (auf Nachfrage) Sie schlief tief, die Decke bis zur Nase, der Beamer zeigte „Dinner for One“ in Dauerschleife. Unter dem Sofa fauchte etwas. Du musstest sie richtig schütteln.
 ### Kevin
-- 21:30: Du hast allen deine neuen schwarzen Neopren-Trainingshandschuhe gezeigt, für das Probetraining morgen um 9 im „Iron Kiez“ (gratis, natürlich). Danach steckten sie in deiner Jacke.
-- 23:31 bist du vom Dach runter, um die Batterie „Kreuzberger Nächte“ zu holen. Um 23:42 warst du damit wieder oben und bist bis 0:10 auf dem Dach geblieben – Joys Countdown-Video zeigt dich.
-- 0:10 hast du Leander untersucht: kein Puls mehr. Um 0:11 hast du die 110 gewählt und alle aufgefordert, nichts anzufassen.
-- (auf Nachfrage) Hinterkopf, Kettlebell daneben, der obere Griff sauber. Seine Hände waren schon ziemlich kühl – aber das Fenster war gekippt, draußen minus 4 Grad.
+- Um 23:31 bist du vom Dach runter. Gesagt hast du: „Ich hol die Batterie aus dem Auto.“ Um 23:42 warst du mit der Batterie wieder oben.
+- Von 23:42 bis 0:10 warst du durchgehend auf dem Dach: Wunderkerzen verteilt, um 0:00 die Batterie gezündet. Joys Countdown-Video zeigt dich.
+- Um 0:10 hast du Leander untersucht: kein Puls mehr. Um 0:11 hast du die 110 gewählt und alle aus dem Büro geschickt.
+- (auf Nachfrage) Im Sommer beim Probetraining. Er hat dir eine Freikarte für alle VOSS-Studios geschenkt, „weil du so ein netter Kommissar bist“. Ihr habt euch seitdem öfter gesehen.
+- (auf Nachfrage) Im Flur war es still, aus dem Büro kam Musik. Die Kinoraum-Tür stand offen, Claudia lag auf dem Sofa und schlief.
 ### Joy
-- 23:20 bis 23:26 warst du mit Leander im Büro und hast auf seinem iPad deine Playlist „Silvester-KI-DJ“ eingerichtet. Er war bester Laune.
-- Von 23:30 bis 0:10 warst du die ganze Zeit auf dem Dach. Um 0:00 sind auf deinem Countdown-Video nur du und Kevin. Greta und Aaron fehlen, Claudia auch.
-- 23:52 kam Leanders Nachricht „Komme gleich hoch“. Du hast mit drei Sektgläsern geantwortet.
-- (auf Nachfrage) 23:28 ging Leander mit einer Flasche Wasser die Wendeltreppe hinunter: „Rede schreiben – nicht stören bis zum Countdown!“ Er wirkte bestens gelaunt.
+- 23:20 bis 23:26 warst du mit Leander im Büro und hast auf seinem iPad deine Playlist „Silvester-KI-DJ“ eingerichtet. Um 23:26 seid ihr zusammen aufs Dach.
+- Von 23:46 bis 23:50 warst du allein unten in der Küche, Sekt aus dem Kühlschrank holen. Sonst warst du ab 23:26 die ganze Zeit auf dem Dach.
+- Um 0:00 sind auf deinem Countdown-Video nur du und Kevin. Greta, Aaron und Claudia fehlen.
+- (auf Nachfrage) Bis 23:19. Da warst du schon eingenickt und hast bei „Same procedure“ leise geschnarcht. Du hast ihr die Decke umgelegt und bist rüber ins Büro.
+- (auf Nachfrage) Aaron, laut, um 23:10 – das hörte man bis in den Kinoraum. Und Greta bekam beim Raclette knallrote Ohren, als Leander „Saunabereich“ sagte.
 ### Claudia
-- Um 23:00 lief „Dinner for One“ im Kinoraum, mit Joy und Aaron. Ab etwa 23:20 warst du allein – und bist eingeschlafen. Aufgewacht bist du erst um 0:06, als Aaron dich weckte.
-- 0:09 standest du mit Aaron an der Bürotür. Leander lag vor dem Schreibtisch, die rosa Kettlebell daneben, die Schleife am Boden, das Fenster gekippt.
-- Leander hat 2026 für deinen Tennisverein einen Charity-Lauf organisiert. Beim Raclette hat er zweimal gesagt: „Claudia und ich, wir haben noch was zu besprechen.“
-- (auf Nachfrage) Um 23:19 hast du Joy nebenan im Büro mit Leander lachen hören, dann ging Musik an. Danach weißt du nichts mehr – eingeschlafen bei „Same procedure as every year“.
+- Ab 23:00 lief „Dinner for One“ im Kinoraum, mit Joy (Aaron schaute nur bis 23:05 mit). Irgendwann bist du eingeschlafen. Aufgewacht bist du erst, als Aaron dich um 0:06 schüttelte.
+- Um 0:09 standest du mit Aaron im Büro: Licht an, Playlist lief, Leander vor dem Schreibtisch, die Schleife am Boden.
+- (auf Nachfrage) Du hast seine Hand genommen: eiskalt. Aber das Fenster war gekippt, draußen minus 4 Grad.
+- (auf Nachfrage) Aus Bensheim: Er hat 2026 einen Charity-Lauf für deinen Tennisverein organisiert. Beim Raclette sagte er zweimal: „Claudia und ich, wir haben noch was zu besprechen.“
 
 ## Beweise Runde 2
 
@@ -115,18 +119,16 @@ Aaron · 0:04 Leander?? Der Champagner wird warm
 
 Kriminaltechnik · Kurzbericht 2:05 Uhr
 
-Kettlebell Fingerabdrücke von Greta an Kugel und unterem Griff. Oberer Griff: abgewischt, keine Abdrücke.
+Kettlebell Fingerabdrücke von Greta an Kugel und unterem Griff. Oberer Griff: mit Stoff abgewischt, keine Abdrücke.
 
 Aktenvernichter Fingerabdrücke von Aaron am Einwurf.
-
-Bürotür Klinke: Abdrücke von Aaron, Joy, Claudia, Leander, Kevin (Kevin: Kollege hat um 0:10 Erste Hilfe geleistet).
 
 Auswertung Büro-iPad (kein Code, eingeloggt mit Leanders Apple-ID)
 
 23:52:00 iMessage an Gruppe „Silvester bei Leander 🎆“: „Komme gleich hoch …“
 Gesendet von: Leanders iPad (Büro) – nicht vom iPhone.
 
-Hinweis Das iPhone lag in der Hosentasche. Wer die Nachricht schrieb, saß am Schreibtisch – oder hatte Zugriff auf das iPad.
+Hinweis Das iPhone lag in seiner Hosentasche. Weitere Auswertung des iPads läuft.
 
 Notizen-App auf dem iPad · „Rede 0:00“ (Entwurf, zuletzt bearbeitet 22:55)
 
@@ -134,28 +136,32 @@ CLAUDIA: Liebe Kassenwartin! 18.400 € hat mein Charity-Lauf für den Kinder-Te
 
 KEVIN: Prost, Herr Kommissar! Deine Sprachnachricht vom 14. September – du weißt schon, die Sache mit der Datenbank – geht um 0:01 als Neujahrsgruß an deine Dienststelle in Zürich. Außer, du hilfst mir 2027 noch ein bisschen. 🎆
 
-AARON / GRETA / JOY: siehe Karten.
+Karten: Aaron, Greta, Joy ✔ geschrieben · Claudia ✔ schon übergeben (22:40) · Kevin: keine Karte nötig – die Sprachnachricht spricht für sich.
 
 ## Aussagen Runde 2
 
 ### Greta
-- Die Fingerabdrücke an der Kettlebell sind deine: Du hast sie eingepackt und hochgetragen. Zuletzt angefasst hast du sie um 19:45 bei der Übergabe.
-- 23:12, auf dem Weg ins Bad: Aus dem Büro hörtest du Aaron brüllen: „Nur über meine Leiche wird das ein Actionfilm!“
+- Die Abdrücke an der Kettlebell sind deine: Du hast sie eingepackt und hochgetragen. Zuletzt angefasst hast du sie um 19:45 bei der Übergabe.
 - Leanders Schwester Jule erbt das Haus. Sie hat den Mietern im Sommer versprochen: „Mit mir gibt es keine Entmietung.“ Ja, Leanders Tod rettet deine Wohnung.
-- (auf Nachfrage) Um 23:54 war die Bürotür zu, das Schild „Bitte nicht stören“ hing daran, drinnen lief leise die KI-Playlist. Du hast nicht geklopft.
+- (auf Nachfrage) Angelehnt, nicht ganz zu. Das Schild „Bitte nicht stören“ hing an der Klinke, drinnen lief leise die Playlist. Du hast nicht geklopft.
+- (auf Nachfrage) Aaron brüllte: „Nur über meine Leiche wird das ein Actionfilm!“ Leander lachte: „Deine Leiche brauche ich nicht. Nur meine Unterschrift.“
 ### Aaron
-- Um 0:02, als du aus dem Bad kamst, war die Bürotür zu. Um 0:06 stand sie einen Spalt offen, drinnen brannte Licht. Dazwischen ist nur Greta mit den Berlinern durch den Loft gekommen.
-- Ja, um 23:12 hast du „Nur über meine Leiche“ gerufen – gemeint war das Drehbuch. Die Option lief um 0:00 aus. Leander wollte die Verlängerung um Mitternacht „als Feuerwerk“ unterschreiben. Jetzt fallen die Rechte an dich zurück.
-- (auf Nachfrage) Leander sagte im Büro: „Heute bekommt jeder seine Karte. Für zwei hab ich mir was ganz Besonderes ausgedacht: die Kassenwartin und den Herrn Kommissar.“
+- Ja, „Nur über meine Leiche“ war von dir – gemeint war das Drehbuch. Die Option lief um 0:00 aus, Leander wollte um Mitternacht „als Feuerwerk“ verlängern. Jetzt fallen die Rechte an dich zurück.
+- Um 0:02, als du aus dem Bad kamst, war die Bürotür angelehnt. Du hast an der Wendeltreppe gewartet. Um 0:03 kam Greta mit den Berlinern herein und ging durch den Flur am Büro vorbei nach oben. Um 0:06 stand die Bürotür einen Spalt offen.
+- (auf Nachfrage) Ja. Er sagte: „Für zwei habe ich mir was ganz Besonderes ausgedacht – die Kassenwartin und den Herrn Kommissar.“ Und er klopfte auf das iPad.
+- (auf Nachfrage) Auf dem Sideboard am Fenster, mit Schleife. Leander hat beim Streit darauf gezeigt: „Gretas Friedensangebot. Süß, oder?“ Angefasst hat er sie nicht.
 ### Kevin
-- Von 23:31 bis 23:42 warst du unten im Hof am Auto. Die Batterie lag im Kofferraum, und der klemmte – deshalb hat es so lange gedauert.
-- Ja, die Notiz stimmt: Im September hast du Leander einen „kleinen Gefallen“ getan. Darüber habt ihr heute aber kein Wort gesprochen, und um 23:52 lebte er ja noch.
-- (auf Nachfrage) Bei gekipptem Fenster und minus 4 Grad kühlt ein Körper schnell aus. Nach Gefühl lässt sich die Todeszeit nicht bestimmen – zum Glück haben wir die Nachricht von 23:52.
+- Von 23:31 bis 23:42 warst du unten im Hof am Auto. Der Kofferraum klemmte, deshalb hat es gedauert.
+- Ja, die Notiz stimmt im Kern: Du hast Leander im September einen Gefallen getan, den du bereust. Aber um 23:52 lebte er ja noch – und da standest du vor Joys Kamera.
+- (auf Nachfrage) Bei gekipptem Fenster und minus 4 Grad kühlt ein Körper schnell aus. Nach Gefühl lässt sich die Todeszeit nicht bestimmen. Zum Glück haben wir die Nachricht von 23:52.
+- (auf Nachfrage) Du hast für Leander nachgeschaut, ob gegen einen Geschäftspartner in Zürich ermittelt wird. Dumm, ja. Aber er hätte es nie verschickt – das hätte ihn selbst reingeritten.
 ### Joy
-- Das Büro-iPad hat keinen Code. Leander sagte um 23:22: „Codes nerven.“ Wer davorsaß, konnte als Leander Nachrichten schreiben.
+- Das Büro-iPad hat keinen Code. Leander sagte um 23:22 laut: „Codes nerven!“ Wer davorsaß, konnte als Leander Nachrichten schreiben.
 - Leanders Wandlungsrecht für Fernweh.ai steht in Klausel 9b: Es ist persönlich und erlischt mit seinem Tod. Du behältst deine Firma. Deine Anwältin hätte es aber wohl auch so gekippt.
-- (auf Nachfrage) Kevin: Ab 23:42 hat er Wunderkerzen verteilt und um 0:00 die Batterie angezündet. Greta, Aaron und Claudia waren nicht durchgehend im Bild.
+- (auf Nachfrage) Nein. Von der Küche sieht man den Flur nicht. Gehört hast du nur die Playlist aus dem Büro, genauso laut wie vorher.
+- (auf Nachfrage) Kevin. Er rief: „Joy, lies mal vor, was Leander schreibt!“ Du hast es laut vorgelesen, alle haben gejubelt – direkt vor deiner Kamera.
 ### Claudia
 - Die Notiz stimmt: Leander hat 14.400 € aus dem Charity-Lauf nie überwiesen und eine Quittung mit deiner Unterschrift gefälscht. Um Mitternacht wollte er dich live als Diebin hinstellen.
-- Die fehlende Karte war deine. Leander hat sie dir um 22:40 im Flur gegeben. Sie steckt in deiner Tasche – du zeigst sie.
+- Deine Karte steckt seit 22:40 in deiner Tasche – du zeigst sie. Wer die anderen Karten hat, weißt du nicht.
 - (auf Nachfrage) Der Lauf brachte 18.400 €, im Verein kamen 4.000 € an. Den Kontoauszug hast du, die gefälschte Quittung hatte er. Er sagte: „Mach mir 2027 die Buchhaltung, dann tauchen die 14.400 € wieder auf.“
+- (auf Nachfrage) Du bist mit klopfendem Herzen in den Kinoraum, hast dich unter die Decke verkrochen und wolltest nur noch, dass „Dinner for One“ dich ablenkt. Hat es. Bis 0:06.

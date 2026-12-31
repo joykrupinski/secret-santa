@@ -5,23 +5,25 @@ Dein Drehbuch „Schlittenherz“ ist fertig: eine deutsche Komödie über zwei 
 
 ## Pflicht – das erzählst du von dir aus
 
-- 23:08 bis 23:18 warst du bei Leander im Büro. Er will aus „Schlittenherz“ einen englischen Actionfilm machen. Um 23:16 hast du deine Vertragskopie im Aktenvernichter geschreddert, „symbolisch“. Er hat nur gelacht.
-- 23:57 bis 0:02 warst du im Bad gegenüber vom Büro. Den Countdown hast du verpasst. Gehört hast du nur Feuerwerk.
-- 0:05 bist du runter, um Leander zu holen. Im Kinoraum hast du Claudia geweckt, um 0:09 habt ihr zusammen die Bürotür geöffnet.
+- 23:08 bis 23:18 warst du bei Leander im Büro. Er will aus „Schlittenherz“ einen englischen Actionfilm machen. Um 23:16 hast du deine Vertragskopie in seinen Aktenvernichter gesteckt, „symbolisch“. Er hat nur gelacht.
+- 23:57 bis 0:02 warst du im Bad, schräg gegenüber vom Büro. Den Countdown hast du verpasst. Gehört hast du nur Feuerwerk.
+- Um 0:05 bist du im Loft los, um Leander zu holen. Im Kinoraum hast du Claudia geweckt, dann seid ihr zusammen zur Bürotür.
 
 ## Nur wenn man dich fragt
 
-- Wenn dich jemand fragt: „In welchem Zustand hast du Claudia im Kinoraum gefunden?“ → 0:06: Claudia schlief tief, Decke bis zur Nase, der Beamer zeigte „Dinner for One“ in Dauerschleife. Und unter dem Sofa hat irgendetwas gefaucht.
+- Wenn dich jemand fragt: „Wo warst du zwischen dem Streit im Büro und dem Bad?“ → Ab 23:18 warst du auf dem Dach beim Wachsgießen, mit Greta und Joy, bis 23:57. Um 23:26 hast du Leander oben noch ein Wasser gereicht, um 23:28 ging er die Wendeltreppe runter.
+- Wenn dich jemand fragt: „Wie hast du Claudia im Kinoraum vorgefunden?“ → Sie schlief tief, die Decke bis zur Nase, der Beamer zeigte „Dinner for One“ in Dauerschleife. Unter dem Sofa fauchte etwas. Du musstest sie richtig schütteln.
 
 ## Diese Fragen stellst du
 
-- Frag Greta : „Wann hast du die Kettlebell zuletzt gesehen?“
+- Frag Greta : „Wie hat Leander auf dein Geschenk reagiert?“
+- Frag Claudia : „Woher kennst du Leander?“
 
 ## Dein Geheimnis
 Über deinem Bett hängt ein selbst gebasteltes Filmplakat: „SCHLITTENHERZ – mit Karoline Herfurth“. Kevin nennt es „das Fan-Poster“. Du nennst es „Vision Board“. Darüber darfst du in dieser Runde noch schweigen oder flunkern.
 
 ## Deine Ziele
 
-- Frag Greta, wann sie die Kettlebell zuletzt gesehen hat.
-- Finde heraus, welche Rede-Karten im Karteikasten fehlen und wem sie gehören könnten.
+- Frag Greta, wie Leander auf ihr Geschenk reagiert hat.
+- Frag Claudia, woher sie Leander kennt.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

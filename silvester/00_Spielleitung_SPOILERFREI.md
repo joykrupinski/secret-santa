@@ -36,10 +36,10 @@ Joy, diese Datei kannst du lesen. Sie verrät nichts über die Lösung. Du spiel
 - Ihr spielt euch selbst, nur etwas zugespitzt. Zeigt euren Umschlag niemandem, erzählt nur daraus.
 - **Pflicht-Infos** erzählt ihr von euch aus. **„Nur wenn man dich fragt“** verratet ihr, sobald jemand danach fragt, spätestens in der Aufdeck-Minute.
 - **Euer Geheimnis** dürft ihr in Runde 1 und 2 verschweigen oder darüber flunkern. In Runde 3 gesteht ihr es.
-- **Sonst lügt niemand.** Nur die Person, die es getan hat, darf ab Runde 2 lügen. Sie erfährt es selbst erst ab Runde 2. In Runde 1 sagen also alle die Wahrheit.
+- **Sonst lügt niemand über die Tat** – nur über ihr eigenes Geheimnis dürfen alle in Runde 1–2 schweigen oder flunkern. Die Person, die es getan hat, darf ab Runde 2 auch über die Tat lügen; sie erfährt es selbst erst in Runde 2. In Runde 1 sagen also alle über die Tat die Wahrheit.
 - Im Umschlag ab Runde 2 steht bei allen im gleichen Kasten „Dein Status“. Verdeckt lesen, nicht kommentieren, Pokerface.
 - Kevin ist zwar Kriminalpolizist, heute aber nur Gast. Die Kommissarin hat es ausdrücklich gesagt: Er ermittelt nicht. Er darf aber so tun, als ob.
-- Ziele sind Fragen, die ihr in der Runde klären sollt. Sie lassen sich alle mit dem lösen, was am Tisch auf den Tisch kommt.
+- Ziele sind Fragen, die ihr in der Runde klären sollt. Meist heißt das: eine bestimmte Person fragen. In Runde 3 müsst ihr außerdem Infos aus allen Runden kombinieren – schreibt euch Uhrzeiten mit!
 
 ## Wer liest was vor
 | Umschlag | Wer liest |
@@ -62,7 +62,7 @@ Joy, diese Datei kannst du lesen. Sie verrät nichts über die Lösung. Du spiel
 ## Material
 - Ausdrucke (siehe unten): Tischkarten, Grundriss, Regelkarte, 5 Haftbefehle, Umschläge
 - 20 Umschläge (oder einfach gefaltete Seiten): Einführung, 3 × Beweise, 3 × 5 Personen, Lösung (gesondert aufbewahren!)
-- 5 Kugelschreiber für die Haftbefehle
+- 5 Kugelschreiber für die Haftbefehle und Notizzettel (Uhrzeiten mitschreiben lohnt sich)
 - Optional: Requisiten für den Tisch, z. B. eine kleine Hantel oder Kettlebell mit goldener Schleife, Karteikarten, Wunderkerzen in einem Eimer
 
 ## Deko

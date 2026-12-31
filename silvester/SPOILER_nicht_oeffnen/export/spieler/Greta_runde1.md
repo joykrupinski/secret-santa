@@ -1,27 +1,29 @@
 # Dein Umschlag – Runde 1 – Greta
 
 ## Runde 1 · Greta · Vorspeise
-Du wohnst seit drei Jahren im 4. Stock, direkt unter Leanders Loft, und backst für das Café in seinem Gym. Heute hast du deine Mutter Claudia mitgebracht, die über Silvester aus Köln bei dir wohnt – und schon zweimal gefragt hat, ob deine Berliner „diesmal durchgebacken“ sind. Seit Wochen gibt es Gerüchte, dass Leander die Mieter rauswerfen will. Deshalb hast du ihm ein Friedensangebot gemacht.
+Du wohnst seit drei Jahren im 4. Stock, direkt unter Leanders Loft, und backst für das Café in seinem Gym. Deine Mutter Claudia ist über Silvester aus Köln bei dir und hat schon zweimal gefragt, ob deine Berliner „diesmal durchgebacken“ sind. Seit Wochen gibt es Gerüchte, dass Leander die Mieter rauswerfen will. Deshalb hast du ihm ein Friedensangebot gemacht.
 
 ## Pflicht – das erzählst du von dir aus
 
-- 19:45: Du hast Leander eine rosa Kettlebell geschenkt, 6 kg, mit goldener Schleife um den oberen Griff und dem Anhänger „Auf gute Nachbarschaft!“. Er hat sie im Büro aufs Sideboard gestellt.
-- 23:31: Kevin ging vom Dach die Wendeltreppe hinunter und sagte: „Ich hol die Batterie aus dem Auto.“ Um 23:42 war er mit der Batterie „Kreuzberger Nächte“ zurück. Der Kofferraum habe geklemmt, sagte er.
-- 23:54 bist du runter in deine Wohnung, um die Berliner zu holen. Erst um 0:04 warst du wieder auf dem Dach. Den Countdown hast du verpasst – dir sei das Blech heruntergefallen.
+- 19:45: Du hast Leander eine rosa Kettlebell geschenkt, 6 kg, die goldene Schleife fest um den oberen Griff geknotet. Er hat sie im Büro aufs Sideboard gestellt.
+- Von 23:25 bis 23:54 warst du auf dem Dach beim Wachsgießen, mit Aaron und Joy (Joy holte zwischendurch kurz Sekt). Kevin ging um 23:31 runter („Ich hol die Batterie aus dem Auto“) und kam um 23:42 mit der Batterie zurück.
+- Um 23:54 bist du runter in deine Wohnung, um die Berliner zu holen. Erst um 0:04 warst du wieder auf dem Dach. Den Countdown hast du verpasst – das Blech sei dir heruntergefallen.
 
 ## Nur wenn man dich fragt
 
-- Wenn dich jemand fragt: „Wann hast du die Kettlebell zuletzt gesehen?“ → Um 23:12, auf dem Weg ins Bad, stand die Bürotür halb offen. Die Kettlebell stand noch mit Schleife auf dem Sideboard.
+- Wenn dich jemand fragt: „Hast du um 23:12 auf dem Weg ins Bad am Büro etwas mitbekommen?“ → Die Bürotür stand halb offen, drinnen redeten Leander und Aaron sehr laut. Die Kettlebell stand noch mit Schleife auf dem Sideboard.
+- Wenn dich jemand fragt: „Wie hat Leander auf dein Geschenk reagiert?“ → Er lachte: „Eine Kettlebell? Willst du dich einschleimen, Nachbarin?“ Und dann leise: „Am 2. Januar bekommst du Post.“
 
 ## Diese Fragen stellst du
 
-- Frag Joy : „Wann und wie ist Leander vom Dach gegangen?“
+- Frag Joy : „Wer hatte heute Abend schon Streit mit Leander?“
+- Frag Claudia : „Was ist dir an Leander aufgefallen, als du ihn gefunden hast?“
 
 ## Dein Geheimnis
 Du hast dich für HYROX Doubles angemeldet und als Partner „Leander Voss“ eingetragen, ohne ihn zu fragen – als Überraschung. Um 21:00 hat er laut gelacht: „Ich laufe doch nicht mit meiner Mieterin.“ Darüber darfst du in dieser Runde noch schweigen oder flunkern.
 
 ## Deine Ziele
 
-- Frag Joy, wann und wie Leander vom Dach gegangen ist.
-- Finde heraus, wer zwischen 23:52 und 0:09 nicht auf dem Dach war.
+- Frag deine Mutter Claudia, was ihr an Leander aufgefallen ist, als sie ihn gefunden hat.
+- Frag Joy, wer heute Abend schon Streit mit Leander hatte.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

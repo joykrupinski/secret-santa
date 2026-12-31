@@ -1,60 +1,33 @@
-# Fall-Akte „Der letzte Countdown“ (SPOILER)
+# Fall-Akte „Der letzte Countdown“ – Version 2 (nach 6 Testberichten) – SPOILER
 
-Täterperson per Zufall gezogen (`random.choice`): **Kevin**. Quelle der Daten: `gen_fall.py` → `fall.json`.
+Täterperson (Zufall): **Kevin**. Quelle der Wahrheit: `gen_fall.py` → `fall.json`.
 
 ## Lösung in 60 Sekunden
-Leander starb um 23:37 (letzter Puls der Smartwatch), nicht nach 23:52. Die Nachricht „Komme gleich hoch“ wurde um 23:38 auf dem Büro-iPad erstellt und per „Später senden“ auf 23:52 geplant. Wer sie schrieb, war um 23:38 im Büro. Joys Wachsgieß-Video (23:34–23:41) zeigt Greta, Aaron und Joy auf dem Dach. Claudia lag laut Tracker im Tiefschlaf. Übrig bleibt Kevin (weg von 23:31 bis 23:42, „am Auto“). Seine Alibis werden widerlegt: Aaron hatte den Schlüssel, die Batterie stand in der Garderobe, und das Treppenhauslicht registrierte zwischen 23:15 und 23:53 niemanden. Motiv: Leander wollte Kevins illegale Datenbankabfrage um 0:01 nach Zürich melden. Dazu passen die Neoprenfasern am Kettlebell-Griff, Kevins verbrannte Rede-Karte und das gekippte Fenster.
+Smartwatch: Leander starb um 23:37. iPad: Die Nachricht „Komme gleich hoch“ wurde um 23:38 per „Später senden“ erstellt. Die Zeit kippt also. Um 23:38 standen Greta, Aaron und Joy auf dem Dach (Aussagen seit R1, Joys Video in R3). Ohne Dach-Alibi sind Kevin (weg von 23:31 bis 23:42) und Claudia (schläft allein nebenan). Wem nützt eine geplante Nachricht? Nur jemandem, der um 23:52 sichtbar woanders ist: Kevin, der sogar „Joy, lies mal vor!“ ruft (R2). Claudia war um 23:52 allein und unbeobachtet, ihr bringt die Nachricht nichts. Kevins Batterie-Ausrede: Laut Aaron (R3) hat er die Batterie um 19:40 hochgetragen, die Fotobox zeigt sie um 22:50 in der Garderobe. Motiv: Rede-Notiz (R2).
+
+## Entscheidende Kombination in R3, nur 3 neue Kernhinweise
+1. Smartwatch 23:37 + iPad „Später senden“ 23:38 (entscheidend). Damit kippt die Zeitachse.
+2. Fotobox 22:50 (Batterie in der Garderobe) + Aaron: Kevin hat sie mitgebracht + Kevins Aussage „Auto“ (R2). Daraus folgt: Die Ausrede war vorgeschoben.
+3. Eine Denkleistung statt eines Beweises: Wem nützt die falsche Uhrzeit? Dafür braucht man die Videos und Kevins „lies mal vor“ aus R2.
+Gegenspur bis zum Ende: Claudia hat kein Alibi, liegt direkt nebenan, hat ein starkes Motiv und konnte vom iPad gehört haben. Auflösen lässt sich das nur über das „Wem nützt es“, und Kevin hat sie um 23:31 schlafend gesehen (R1).
 
 ## Zeitleiste (wahr)
-| Zeit | Ereignis |
-|---|---|
-| 19:22–19:41 | Ankunft. 19:40 stellt Aaron Raketen-Tüte und Batterie in die Garderobe. Der Autoschlüssel bleibt in Aarons Jacke. |
-| 19:45 | Greta schenkt Leander die rosa Kettlebell (6 kg, Schleife am oberen Griff). Sie kommt aufs Sideboard im Büro. |
-| 21:00 | Leander lacht über Gretas HYROX-Anmeldung. |
-| 21:30 | Kevin zeigt seine Neopren-Handschuhe. |
-| 22:40 | Leander gibt Claudia im Flur ihre Karte. |
-| 22:55 | Notiz „Rede 0:00“ auf dem iPad, zuletzt bearbeitet. |
-| 23:00 | „Dinner for One“ im Kinoraum (Claudia, Joy, Aaron). |
-| 23:05 / 23:08–23:18 | Aaron geht ins Büro und streitet mit Leander. 23:12 hört Greta „Nur über meine Leiche …“. 23:16 schreddert Aaron. |
-| 23:19/20–23:26 | Joy richtet im Büro die Playlist auf dem iPad ein (23:22: „Codes nerven“). |
-| 23:21 | Claudia schläft ein (Tiefschlaf 23:30–0:03). |
-| 23:25 | Wachsgießen auf dem Dach: Greta, Aaron, Joy, Kevin, Leander. |
-| 23:28 | Leander schreibt in die Gruppe und geht ins Büro. 23:29 schickt er Kevin privat „Büro. Jetzt.“ |
-| 23:31 | Kevin: „Ich hol die Batterie aus dem Auto.“ Er geht ins Büro und zieht die Handschuhe an. |
-| 23:32–23:36 | Streit. Leander fordert eine zweite Abfrage und droht mit 0:01. |
-| 23:34:10–23:40:55 | Joys Wachsgieß-Video: Greta, Aaron, Joy. |
-| **23:37:12** | Schlag mit der Kettlebell, letzter Puls. |
-| 23:38:05 | Kevin plant auf dem iPad die Nachricht für 23:52. Fenster gekippt, eigene Karte eingesteckt, Tür nur angelehnt. Das iPhone ist gesperrt. |
-| 23:41–23:42 | Batterie aus der Garderobe, zurück aufs Dach („Kofferraum klemmte“). |
-| 23:52 | Die Nachricht kommt an. 23:53 Joy: 🥂 |
-| 23:54–0:04 | Greta in ihrer Wohnung (Treppenhaus 23:54 und 0:03, Türkamera 23:55–0:03). Sie isst drei Berliner. |
-| 23:57:30–0:01:50 | Aaron im Bad, Sprachmemo. 0:02 ist die Bürotür noch zu (angelehnt). |
-| 0:00 | Countdown, Joys Video: Joy, Kevin. 0:00:40 verbrennt Kevin seine Karte mit der Wunderkerze. |
-| 0:02–0:06 | Die Katze drückt die angelehnte Bürotür auf und holt sich eine Serviette. |
-| 0:05/0:06 | Aaron geht runter und weckt Claudia. 0:09 öffnen beide die Bürotür. |
-| 0:10/0:11 | Kevin: „schon länger tot … seit kurz vor zwölf“. Notruf. |
+19:40 Kevin trägt die Batterie hoch und stellt sie in die Garderobe · 19:45 Kettlebell-Geschenk · 21:00 HYROX-Lacher · 22:40 Claudia bekommt ihre Karte · 22:50 Fotobox (Greta + Claudia) · 22:55 Rede-Notiz · 23:00 Dinner for One (Claudia, Joy, Aaron bis 23:05) · 23:08–23:18 Aaron im Büro (23:12 Greta hört den Streit, 23:16 Schredder) · 23:18 Aaron aufs Dach · 23:19 Joy verlässt den Kinoraum, Claudia schläft · 23:20–23:26 Joy und Leander im Büro (23:22 „Codes nerven!“) · 23:25 Greta aufs Dach · 23:26 Leander und Joy aufs Dach · 23:28 Leander geht runter und raunt Kevin zu · 23:31 Kevin geht runter (sieht Claudia schlafen) · 23:32–23:36 Streit · **23:37 Schlag** · 23:38 Nachricht geplant, Ärmel wischt den Griff ab, Fenster gekippt, Tür angelehnt · 23:41 Batterie aus der Garderobe · 23:42 Kevin oben · 23:34–23:41 Joys Wachsgieß-Video (Greta, Aaron, Joy) · 23:46–23:50 Joy in der Küche · 23:52 Nachricht, Kevin: „Joy, lies mal vor!“ · 23:54 Greta runter (Tür angelehnt, Zugluft) · 23:57–0:02 Aaron im Bad · 0:00 Countdown (Joy, Kevin) · 0:02 Aaron an der Wendeltreppe · 0:03 Greta durch den Flur · 0:02–0:05 die Katze drückt die Bürotür auf, holt Glitzer von der Schleife · 0:04 Greta oben · 0:05 Aaron los · 0:06 Claudia geweckt, Tür einen Spalt offen · 0:09 gefunden · 0:10/0:11 Kevin, Notruf.
 
-## Motiv-Raster
-| Person | Motiv | Stärke | öffentlich ab |
-|---|---|---|---|
-| Greta | Eigenbedarfskündigung. Die Erbin stoppt die Entmietung. | 4 | R1 |
-| Aaron | Option „Schlittenherz“ läuft um 0:00 aus, Leander wollte verlängern | 4 | R1 |
-| Joy | Übernahme von Fernweh.ai, Wandlungsrecht erlischt mit Tod (Anwältin ohnehin dran) | 3 | R1 |
-| Claudia | Öffentliche Diebstahls-Anklage mit gefälschter Quittung um Mitternacht | 4 | R2 |
-| **Kevin** | Erpressung: Datenbankabfrage → Job und Strafverfahren | 4 | R2 |
-Die Täterperson ist gleich stark wie drei andere. Nach R2 sind drei unschuldige starke Motive bekannt.
+## Motive
+Greta 4 (R1), Aaron 4 (R1), Joy 3 (R1), Claudia 4 (R2), Kevin 4 (R2).
 
-## Indizien pro Runde (Zählung H-Liste, Stand nach Runde)
-| | Greta | Aaron | Joy | Claudia | Kevin |
-|---|---|---|---|---|---|
-| R1 | 2 (Waffe, fehlt 23:54) | 2 (Schredder, Bad) | 1 (iPad) | 2 (schläft allein, Karte fehlt) | 2 (weg 23:31–42, Karte fehlt) |
-| R2 | 4 (+Abdrücke, +Tür offen nach ihr) | 3 (+„Leiche“) | 3 (+iPad sendet, +kein Code) | 3 (+Karte in Tasche) | 2 |
-Prognose: R1 Greta > Aaron ≈ Claudia > Joy ≈ Kevin (Kevin hat für 23:52–0:09 ein Alibi). R2 Greta, Joy, Kevin/Claudia. Wer an „Später senden“ denkt, rechnet mit einer früheren Tatzeit, und dann kommen Joy, Claudia und Kevin in Frage. R3 ist eindeutig.
-Entscheidend (R3): Die Metadaten „Später senden, erstellt 23:38“ belegen erst zusammen mit Joys Video und Claudias Tracker, dass es Kevin war. Das Treppenhauslog widerlegt seine Lüge.
+## Indizien-Zählung (check)
+- R1: Kevin 1, alle anderen 2–3.
+- R2: Kevin 3, Greta 4 (Abdrücke, Tür nach ihr), Joy 4 (iPad, kein Code, Küche kurz vor 23:52), Claudia 4, Aaron 3.
 
-## Falsche Fährten und ihre Auflösung in R3
-- Greta: Waffe, Abdrücke, abwesend beim Countdown, offene Tür. → Die Abdrücke stammen vom Einpacken. Um 23:37 war sie im Video. Die Tür hat die Katze geöffnet.
-- Aaron: Schredder, „Nur über meine Leiche“, Bad. → Leander lebte nach 23:16 noch. Um 23:37 war er im Video, Sprachmemo.
-- Joy: iPad, kannte „kein Code“. → Um 23:38 war sie im eigenen Video. „Später senden“ wurde um 23:38 erstellt.
-- Claudia: schlief allein neben dem Büro, Karte fehlte, Motiv. → Schlaftracker. Die Karte bekam sie um 22:40.
-- Kevins Lügen: „am Auto“ (R2), widerlegt durch Aaron (A3F) und das Treppenhauslog. „im Treppenhaus telefoniert“ (R3), widerlegt durch das Treppenhauslog. „Vorsatz-Zettel“, widerlegt durch den Ascherest. „Handschuhe in der Jacke“, widerlegt durch die Neoprenfasern.
+## Falsche Fährten und ihre Auflösung
+- **Greta:** Waffe, Abdrücke, Tür ging nach ihr auf, Countdown verpasst. Auflösung: Geschenk, die Katze (Glitzer), drei Berliner, um 23:37 auf dem Dach.
+- **Aaron:** Schredder, „Leiche“, Bad. Auflösung: Leander lebte danach noch, um 23:37 auf dem Dach.
+- **Joy:** iPad, Küche 23:46–23:50. Auflösung: Die Nachricht war schon um 23:38 geplant, da stand Joy auf dem Dach.
+- **Claudia:** Gegenspur bis zum Schluss. Auflösung durch Nachdenken über „Wem nützt es?“.
+
+## Lügen
+- **R2 „Hof/Auto, Kofferraum klemmte“:** widerlegt durch die Kombination aus Aaron A3F, Fotobox und der eigenen Rücknahme in R3.
+- **R3 „im Hof telefoniert“:** nicht prüfbar, fällt durch die Gesamtschau.
+- **R3 „Bürotür um 23:31 zu“:** steht gegen Gretas „angelehnt“ um 23:54. Das ist nur weich, nicht beweiskräftig.
