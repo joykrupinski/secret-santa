@@ -3,12 +3,12 @@
 ## Runde 3 · Claudia · Dessert
 Dein Status: Unschuldig.
 Du bist unschuldig. In dieser Runde sagst du alles ehrlich, auch dein Geheimnis.
-Letzte Runde. Du warst zur wahren Tatzeit allein, direkt neben dem Büro, mit dem stärksten Grund zur Wut. Beweisen kannst du deinen Schlaf nicht. Aber vielleicht kannst du zeigen, dass jemand anderes etwas davon hatte, dass alle an 23:52 glauben – du nämlich nicht.
+Letzte Runde. Ausgerechnet dein berühmtes Film-Schläfchen steht heute im Mittelpunkt. Greta wird dich nie wieder damit aufziehen. Na gut, sie wird. Heute gestehst du auch, wer die ganze Nacht mit im Loft war.
 
 ## Pflicht – das erzählst du von dir aus
 
 - Die Tür und das Fauchen: Frau Krawuttke stromert nachts herum und drückt jede angelehnte Tür auf. Um 0:06 lag sie wieder unter dem Sofa, goldener Glitzer von Gretas Schleife im Fell.
-- Zwischen 23:19 und 0:06 hat dich niemand wach gesehen. Du hast geschlafen – aber Zeugen dafür hast du keine.
+- Dein Handy lag in deiner Tasche. Leon hat dir um 23:36 geschrieben: „Mama, schläfst du schon wieder? 😄“ Gelesen hast du es erst um 0:07, nachdem Aaron dich geweckt hatte.
 
 ## Nur wenn man dich fragt
 
@@ -19,10 +19,10 @@ Letzte Runde. Du warst zur wahren Tatzeit allein, direkt neben dem Büro, mit de
 - Frag Kevin : „Hast du Leander nach 23:28 noch einmal gesehen?“
 
 ## Dein Geheimnis
-Jetzt gestehst du beides: Frau Krawuttke war die ganze Nacht in deiner Tasche bzw. unter dem Sofa – und dein Gym-Abo besteht aus zwei Saunabesuchen.
+Jetzt gestehst du beides: Frau Krawuttke ist heimlich in deiner Tasche mitgereist und irgendwann in der Nacht ausgebüxt – und dein Gym-Abo besteht aus zwei Saunabesuchen.
 
 ## Deine Ziele
 
-- Frag Kevin, ob er Leander nach 23:28 noch einmal gesehen hat.
-- Finde heraus, ob die Nachricht von 23:52 geplant war – und wann.
+- Finde heraus, wer um 23:31 durch den Flur kam und was er dort gesehen haben will.
+- Finde heraus, was mit der für 0:01 geplanten Sprachnachricht passiert ist.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

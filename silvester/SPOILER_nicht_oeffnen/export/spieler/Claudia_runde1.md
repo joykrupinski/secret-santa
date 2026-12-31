@@ -19,10 +19,10 @@ Du kommst aus Bensheim, lebst in Köln und verbringst Silvester bei deiner Tocht
 - Frag Joy : „Wann bist du aus dem Kinoraum gegangen, und war ich da noch wach?“
 
 ## Dein Geheimnis
-Deine Katze Frau Krawuttke ist hier. Sie hat Angst vor Böllern, also hast du sie in deiner großen Tasche mitgebracht, obwohl Leander Haustiere verboten hat. Und: Um 22:40 hat dir Leander im Flur eine Rede-Karte gegeben, „Lies schon mal“. Was draufsteht, behältst du noch für dich. Darüber darfst du in dieser Runde noch schweigen oder flunkern.
+Deine Katze Frau Krawuttke ist hier. Sie hat Angst vor Böllern, also hast du sie in deiner großen Tasche mitgebracht, obwohl Leander Haustiere verboten hat. Wo sie gerade steckt, weißt du nicht genau. Und: Um 22:40 hat dir Leander im Flur eine Rede-Karte gegeben, „Lies schon mal“. Was draufsteht, behältst du noch für dich. Darüber darfst du in dieser Runde noch schweigen oder flunkern.
 
 ## Deine Ziele
 
-- Frag Kevin, was er um 23:31 unten im Loft gesehen hat.
-- Frag Joy, wann sie aus dem Kinoraum gegangen ist und ob du da noch wach warst.
+- Finde heraus, ab wann du nachweislich geschlafen hast.
+- Finde heraus, wer zwischen 23:52 und 0:09 nicht auf dem Dach war.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

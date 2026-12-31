@@ -30,6 +30,7 @@ Ein Krimidinner ist eine einzige JSON-Datei. Daraus baut `krimi.py` die Umschlä
       "motiv": {
         "text": "volles Motiv (intern)",
         "oeffentlicher_text": "so wie es am Tisch bekannt wird",   // optional
+        "oeffentlicher_text_r3": "optional: geänderter Motivtext ab Runde 3 (Enthüllung)",
         "staerke": 4,            // 1 = kaum, 3 = mittel, 4 = würde jemand dafür töten, 5 = sehr stark
         "oeffentlich_ab": 2      // ab welcher Runde der Tisch dieses Motiv kennen kann
       },

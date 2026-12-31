@@ -31,3 +31,13 @@ Greta 4 (R1), Aaron 4 (R1), Joy 3 (R1), Claudia 4 (R2), Kevin 4 (R2).
 - **R2 „Hof/Auto, Kofferraum klemmte“:** widerlegt durch die Kombination aus Aaron A3F, Fotobox und der eigenen Rücknahme in R3.
 - **R3 „im Hof telefoniert“:** nicht prüfbar, fällt durch die Gesamtschau.
 - **R3 „Bürotür um 23:31 zu“:** steht gegen Gretas „angelehnt“ um 23:54. Das ist nur weich, nicht beweiskräftig.
+
+---
+## Version 3 – Änderungen (SPOILER)
+- **Harte Täterwissen-Spur:** In R3 zeigt das iPad, dass die Mail mit „Sprachmemo_14-09“ (0:01) um 23:38:31 gelöscht wurde. Kevin sagt schon in R2: „die Nachricht ist nie in Zürich angekommen.“ Das kann er nur wissen, wenn er sie gelöscht hat. Dafür muss man R2 (Notiz 14. September) und R3 kombinieren.
+- **Schwache Entlastung für Claudia:** Leon schrieb um 23:36, sie las die Nachricht erst um 0:07. Das hilft nur zusammen mit der Todeszeit 23:37.
+- **R2-Balance:** Claudias Motiv ist jetzt 5 (öffentlich, mit Anzeige am 2.1. und ohne Beweis ihrer Unschuld). Kevins öffentliches Motiv in R2 ist abgeschwächt („nie angekommen, hätte ihn selbst belastet“) und wird in R3 voll enthüllt. Neue R2-Spur gegen Claudia: Joy hört um 23:48 eine Tür klappen (Kinoraum/Büro). Auflösung in R3: Luftzug des gekippten Fensters bewegt die angelehnte Bürotür.
+- **Fenster:** Joy R1 bezeugt „um 23:26 zu“.
+- **Kevins R3-Lüge:** bleibt beim Kofferraum. Widerlegt durch die Kombination aus Fotobox und Aaron (Karton um 19:40 hochgetragen). Die prüfbare Telefonat-Ausrede ist gestrichen.
+- **Methode nicht mehr verraten:** Die R3-Einstiege sind neutral. Joys Video nennt die Abwesenden nicht mehr.
+- **Ziele:** reine Info-Ziele, mindestens eins pro Runde nur durch Kombinieren lösbar.

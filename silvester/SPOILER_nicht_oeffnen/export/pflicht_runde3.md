@@ -23,6 +23,8 @@ Funktion „Später senden“ – geplant für 23:52:00
 
 Zugestellt 23:52:00 automatisch, ohne weiteres Zutun
 
+Außerdem Mail-Entwurf, geplant für 1.1. 0:01, Anhang „Sprachmemo_14-09.m4a“ – gelöscht 23:38:31 am Büro-iPad
+
 Fotobox · Bildstreifen 22:50 Uhr (aus dem Ausgabefach)
 
 Vier Bilder: Greta und Claudia mit Partybrillen „2027“, beim dritten Bild hat Claudia die Augen schon halb zu. Im Hintergrund durch die offene Flurtür: die Garderobe. Neben den Jacken steht deutlich lesbar ein großer Karton – Batterie „Kreuzberger Nächte“ .
@@ -36,11 +38,11 @@ Vier Bilder: Greta und Claudia mit Partybrillen „2027“, beim dritten Bild ha
 - Dein Sprachmemo aus dem Bad läuft von 23:57:30 bis 0:01:50: Feuerwerk, Spülung und du in sechs Rollen. Peinlich, aber jetzt raus damit.
 - Die Bürotür war um 0:02 nur angelehnt, nicht eingerastet: Das Schild baumelte, die Tür bewegte sich im Luftzug.
 ### Kevin
-- Okay: Die Batterie stand schon oben in der Garderobe, das hattest du vergessen. Unten im Hof warst du trotzdem – frische Luft, ein Telefonat mit deiner Mutter in Zürich. Deshalb die peinliche Kofferraum-Ausrede.
+- Du bleibst dabei: Von 23:31 bis 23:42 warst du unten am Auto. Die Batterie lag im Kofferraum, und der klemmte. Mehr gibt es dazu nicht zu sagen.
 - Planen konnte die Nachricht jeder, der das offene iPad kannte: Joy hat es eingerichtet, Aaron war vorher im Büro, und Claudia lag direkt nebenan, ohne Zeugen.
 ### Joy
-- Dein Wachsgieß-Video läuft von 23:34 bis 23:41: Greta, Aaron und du. Kevin und Claudia sind nicht im Bild.
+- Dein Wachsgieß-Video läuft von 23:34 bis 23:41, als Selfie gefilmt: Greta, Aaron und du, Wachs und viel Gekicher.
 - Leander hat „Später senden“ nie benutzt. Beim Einrichten sagte er: „Ich schreibe live, alles andere ist was für Feiglinge.“
 ### Claudia
 - Die Tür und das Fauchen: Frau Krawuttke stromert nachts herum und drückt jede angelehnte Tür auf. Um 0:06 lag sie wieder unter dem Sofa, goldener Glitzer von Gretas Schleife im Fell.
-- Zwischen 23:19 und 0:06 hat dich niemand wach gesehen. Du hast geschlafen – aber Zeugen dafür hast du keine.
+- Dein Handy lag in deiner Tasche. Leon hat dir um 23:36 geschrieben: „Mama, schläfst du schon wieder? 😄“ Gelesen hast du es erst um 0:07, nachdem Aaron dich geweckt hatte.

@@ -3,11 +3,11 @@
 ## Runde 3 · Joy · Dessert
 Dein Status: Unschuldig.
 Du bist unschuldig. In dieser Runde sagst du alles ehrlich, auch dein Geheimnis.
-Letzte Runde. Mehr Reichweite als dein Countdown-Video hatte nicht mal dein Pitch-Deck. Wenn die Nachricht geplant war, ist deine Küchen-Pause egal – entscheidend ist, wer zur geplanten Zeit wo war und wer etwas davon hatte.
+Letzte Runde. Mehr Reichweite als deine Handy-Videos hatte nicht mal dein Pitch-Deck. Heute gestehst du beide Geheimnisse – und vielleicht sagst du eins der Brunch-Dates ab.
 
 ## Pflicht – das erzählst du von dir aus
 
-- Dein Wachsgieß-Video läuft von 23:34 bis 23:41: Greta, Aaron und du. Kevin und Claudia sind nicht im Bild.
+- Dein Wachsgieß-Video läuft von 23:34 bis 23:41, als Selfie gefilmt: Greta, Aaron und du, Wachs und viel Gekicher.
 - Leander hat „Später senden“ nie benutzt. Beim Einrichten sagte er: „Ich schreibe live, alles andere ist was für Feiglinge.“
 
 ## Nur wenn man dich fragt
@@ -23,6 +23,6 @@ Jetzt gestehst du beides: das KI-Doppel-Brunch-Date an Neujahr – und dass dein
 
 ## Deine Ziele
 
-- Frag Aaron, wer die Batterie mitgebracht hat.
-- Finde heraus, ob Kevins Geschichte von der Batterie stimmt.
+- Finde heraus, wer die Batterie mitgebracht hat.
+- Finde heraus, ob die Geschichte vom klemmenden Kofferraum stimmen kann.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

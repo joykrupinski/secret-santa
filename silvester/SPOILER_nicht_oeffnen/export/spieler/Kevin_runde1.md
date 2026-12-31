@@ -6,7 +6,7 @@ Du bist Kriminalpolizist in Zürich und seit einem halben Jahr fast jedes Wochen
 ## Pflicht – das erzählst du von dir aus
 
 - Um 23:31 bist du vom Dach runter. Gesagt hast du: „Ich hol die Batterie aus dem Auto.“ Um 23:42 warst du mit der Batterie wieder oben.
-- Von 23:42 bis 0:10 warst du durchgehend auf dem Dach: Wunderkerzen verteilt, um 0:00 die Batterie gezündet. Joys Countdown-Video zeigt dich.
+- Von 23:42 bis 0:09 warst du durchgehend auf dem Dach: Wunderkerzen verteilt, um 0:00 die Batterie gezündet. Joys Countdown-Video zeigt dich. Um 0:09 bist du auf Aarons Schrei runter.
 - Um 0:10 hast du Leander untersucht: kein Puls mehr. Um 0:11 hast du die 110 gewählt und alle aus dem Büro geschickt.
 
 ## Nur wenn man dich fragt
@@ -24,6 +24,6 @@ In drei Berliner Gyms hängt an der Rezeption ein Foto von dir mit dem Satz: „
 
 ## Deine Ziele
 
-- Frag Greta, was sie um 23:12 am Büro mitbekommen hat.
-- Frag Aaron, wo er zwischen dem Streit im Büro und dem Bad war.
+- Finde heraus, wer zwischen 23:08 und 23:28 im Büro war.
+- Finde heraus, wer zwischen 23:18 und 23:57 auf dem Dach stand.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

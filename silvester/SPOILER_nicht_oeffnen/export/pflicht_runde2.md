@@ -20,7 +20,7 @@ Hinweis Das iPhone lag in seiner Hosentasche. Weitere Auswertung des iPads läuf
 
 Notizen-App auf dem iPad · „Rede 0:00“ (Entwurf, zuletzt bearbeitet 22:55)
 
-CLAUDIA: Liebe Kassenwartin! 18.400 € hat mein Charity-Lauf für den Kinder-Tennis Bergstraße e. V. gesammelt. Live auf Instagram verrate ich um Mitternacht, warum davon nur 4.000 € im Verein angekommen sind. Die Quittung trägt ja deine Unterschrift. 😉
+CLAUDIA: Liebe Kassenwartin! 18.400 € hat mein Charity-Lauf für den Kinder-Tennis Bergstraße e. V. gesammelt. Live auf Instagram verrate ich um Mitternacht, warum davon nur 4.000 € im Verein angekommen sind. Die Quittung trägt ja deine Unterschrift. Am 2. Januar geht die Anzeige raus. 😉
 
 KEVIN: Prost, Herr Kommissar! Deine Sprachnachricht vom 14. September – du weißt schon, die Sache mit der Datenbank – geht um 0:01 als Neujahrsgruß an deine Dienststelle in Zürich. Außer, du hilfst mir 2027 noch ein bisschen. 🎆
 

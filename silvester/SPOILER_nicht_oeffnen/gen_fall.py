@@ -126,7 +126,7 @@ iPhone des Opfers: Hosentasche, gesperrt, Display gesprungen.</div></div>
 <tr><td>Hinweis</td><td>Das iPhone lag in seiner Hosentasche. Weitere Auswertung des iPads läuft.</td></tr>
 </table></div>
 <div class='doc'><div class='doc-head'>Notizen-App auf dem iPad · „Rede 0:00“ (Entwurf, zuletzt bearbeitet 22:55)</div>
-<div class='handschrift'><b>CLAUDIA:</b> Liebe Kassenwartin! 18.400 € hat mein Charity-Lauf für den Kinder-Tennis Bergstraße e. V. gesammelt. Live auf Instagram verrate ich um Mitternacht, warum davon nur 4.000 € im Verein angekommen sind. Die Quittung trägt ja deine Unterschrift. 😉</div>
+<div class='handschrift'><b>CLAUDIA:</b> Liebe Kassenwartin! 18.400 € hat mein Charity-Lauf für den Kinder-Tennis Bergstraße e. V. gesammelt. Live auf Instagram verrate ich um Mitternacht, warum davon nur 4.000 € im Verein angekommen sind. Die Quittung trägt ja deine Unterschrift. Am 2. Januar geht die Anzeige raus. 😉</div>
 <div class='handschrift'><b>KEVIN:</b> Prost, Herr Kommissar! Deine Sprachnachricht vom 14. September – du weißt schon, die Sache mit der Datenbank – geht um 0:01 als Neujahrsgruß an deine Dienststelle in Zürich. Außer, du hilfst mir 2027 noch ein bisschen. 🎆</div>
 <div class='handschrift'><b>Karten:</b> Aaron, Greta, Joy ✔ geschrieben · Claudia ✔ schon übergeben (22:40) · Kevin: keine Karte nötig – die Sprachnachricht spricht für sich.</div></div>"""],
 "3": ["""<h2>Beweise Runde 3 · Die Zeit kippt</h2>
@@ -139,6 +139,7 @@ iPhone des Opfers: Hosentasche, gesperrt, Display gesprungen.</div></div>
 <tr><td>Erstellt</td><td><b>23:38:05</b> am Büro-iPad</td></tr>
 <tr><td>Funktion</td><td><b>„Später senden“</b> – geplant für 23:52:00</td></tr>
 <tr><td>Zugestellt</td><td>23:52:00 automatisch, ohne weiteres Zutun</td></tr>
+<tr><td>Außerdem</td><td>Mail-Entwurf, geplant für 1.1. 0:01, Anhang „Sprachmemo_14-09.m4a“ – <b>gelöscht 23:38:31</b> am Büro-iPad</td></tr>
 </table></div>
 <div class='doc'><div class='doc-head'>Fotobox · Bildstreifen 22:50 Uhr (aus dem Ausgabefach)</div>
 <p>Vier Bilder: Greta und Claudia mit Partybrillen „2027“, beim dritten Bild hat Claudia die Augen schon halb zu. Im Hintergrund durch die offene Flurtür: die Garderobe. Neben den Jacken steht deutlich lesbar ein großer Karton – <b>Batterie „Kreuzberger Nächte“</b>.</p></div>"""],
@@ -169,7 +170,7 @@ personen["Greta"] = {
     P("G1c", "Um 23:54 bist du runter in deine Wohnung, um die Berliner zu holen. Erst um 0:04 warst du wieder auf dem Dach. Den Countdown hast du verpasst – das Blech sei dir heruntergefallen."),
    ],
    "frage": [
-    Fq("G1F1", "Die Bürotür stand halb offen, drinnen redeten Leander und Aaron sehr laut. Die Kettlebell stand noch mit Schleife auf dem Sideboard.", "Hast du um 23:12 auf dem Weg ins Bad am Büro etwas mitbekommen", "Kevin"),
+    Fq("G1F1", "Gegen 23:12, auf dem Weg ins Bad: Die Bürotür stand halb offen, drinnen redeten Leander und Aaron sehr laut. Die Kettlebell stand noch mit Schleife auf dem Sideboard.", "Hast du um 23:12 auf dem Weg ins Bad am Büro etwas mitbekommen", "Kevin"),
     Fq("G1F2", "Er lachte: „Eine Kettlebell? Willst du dich einschleimen, Nachbarin?“ Und dann leise: „Am 2. Januar bekommst du Post.“", "Wie hat Leander auf dein Geschenk reagiert", "Aaron"),
    ],
    "geheimnis": "Du hast dich für HYROX Doubles angemeldet und als Partner „Leander Voss“ eingetragen, ohne ihn zu fragen – als Überraschung. Um 21:00 hat er laut gelacht: „Ich laufe doch nicht mit meiner Mieterin.“",
@@ -183,8 +184,8 @@ personen["Greta"] = {
     P("G2b", "Leanders Schwester Jule erbt das Haus. Sie hat den Mietern im Sommer versprochen: „Mit mir gibt es keine Entmietung.“ Ja, Leanders Tod rettet deine Wohnung."),
    ],
    "frage": [
-    Fq("G2F1", "Angelehnt, nicht ganz zu. Das Schild „Bitte nicht stören“ hing an der Klinke, drinnen lief leise die Playlist. Du hast nicht geklopft.", "War die Bürotür zu, als du um 23:54 vorbeigingst", "Joy"),
-    Fq("G2F2", "Aaron brüllte: „Nur über meine Leiche wird das ein Actionfilm!“ Leander lachte: „Deine Leiche brauche ich nicht. Nur meine Unterschrift.“", "Was genau haben Aaron und Leander um 23:12 gerufen", "Claudia"),
+    Fq("G2F1", "Um 23:54, auf dem Weg nach unten: angelehnt, nicht ganz zu. Das Schild „Bitte nicht stören“ hing an der Klinke, drinnen lief leise die Playlist. Um 0:03 hattest du die Hände voller Berliner und hast nicht hingeschaut.", "Wie stand die Bürotür, als du runter- und wieder hochgingst", "Joy"),
+    Fq("G2F2", "Um 23:12: Aaron brüllte: „Nur über meine Leiche wird das ein Actionfilm!“ Leander lachte: „Deine Leiche brauche ich nicht. Nur meine Unterschrift.“", "Was genau haben Aaron und Leander um 23:12 gerufen", "Claudia"),
    ],
    "geheimnis": "Das Blech ist dir gar nicht heruntergefallen. Du hast in deiner Küche heimlich drei Berliner gegessen (Carbo-Loading!) und das Feuerwerk allein am Fenster angeschaut, weil es so schön war.",
    "ziele": [Z("Frag Aaron, ob Leander im Büro über die anderen Gäste gesprochen hat.", "Aaron:A2F1"),
@@ -192,7 +193,7 @@ personen["Greta"] = {
    "status": "unschuldig",
   },
   "3": {
-   "einstieg": "<p>Letzte Runde. Wenn die Todeszeit nicht stimmt, die alle für sicher hielten, dann zählen ganz andere Alibis. Geh noch mal durch, wer wann auf dem Dach stand – du warst ja die ganze Zeit dabei. Und wer hätte etwas davon gehabt, dass alle an 23:52 glauben?</p>",
+   "einstieg": "<p>Letzte Runde. Heute kommen die letzten Daten der Nacht auf den Tisch. Und du darfst endlich alles gestehen – auch die drei Berliner. Deine Mutter wird es dir ewig vorhalten.</p>",
    "pflicht": [
     P("G3a", "Der Fotobox-Streifen von 22:50 ist deiner: du und deine Mutter mit Partybrillen. Beim dritten Bild ist sie schon fast eingeschlafen. Auf die Garderobe im Hintergrund hast du nie geachtet."),
     P("G3b", "Zwischen 23:25 und 23:54 hast du das Dach nicht verlassen. Dein Wachs sah übrigens aus wie eine Kettlebell."),
@@ -219,7 +220,7 @@ personen["Aaron"] = {
     P("A1c", "Um 0:05 bist du im Loft los, um Leander zu holen. Im Kinoraum hast du Claudia geweckt, dann seid ihr zusammen zur Bürotür."),
    ],
    "frage": [
-    Fq("A1F1", "Ab 23:18 warst du auf dem Dach beim Wachsgießen, mit Greta und Joy, bis 23:57. Um 23:26 hast du Leander oben noch ein Wasser gereicht, um 23:28 ging er die Wendeltreppe runter.", "Wo warst du zwischen dem Streit im Büro und dem Bad", "Kevin"),
+    Fq("A1F1", "Ab 23:18 warst du auf dem Dach beim Wachsgießen. Greta kam um 23:25 dazu, Joy um 23:26 zusammen mit Leander. Du hast Leander ein Wasser gereicht, um 23:28 ging er die Wendeltreppe runter. Du bliebst oben bis 23:57.", "Wo warst du zwischen dem Streit im Büro und dem Bad", "Kevin"),
     Fq("A1F2", "Sie schlief tief, die Decke bis zur Nase, der Beamer zeigte „Dinner for One“ in Dauerschleife. Unter dem Sofa fauchte etwas. Du musstest sie richtig schütteln.", "Wie hast du Claudia im Kinoraum vorgefunden", "Joy"),
    ],
    "geheimnis": "Über deinem Bett hängt ein selbst gebasteltes Filmplakat: „SCHLITTENHERZ – mit Karoline Herfurth“. Kevin nennt es „das Fan-Poster“. Du nennst es „Vision Board“.",
@@ -242,12 +243,12 @@ personen["Aaron"] = {
    "status": "unschuldig",
   },
   "3": {
-   "einstieg": "<p>Letzte Runde. Als Drehbuchautor weißt du: Der Plot-Twist steckt nie im Finale, sondern im zweiten Akt. Wenn die Uhrzeit von 23:52 gelogen ist – wer hat sich genau dafür ein schönes Alibi gebaut?</p>",
+   "einstieg": "<p>Letzte Runde. Als Drehbuchautor weißt du: Jeder Krimi braucht einen Plot-Twist. Heute gestehst du deine peinlichste Szene – und hoffst, dass Kevin nicht lacht.</p>",
    "pflicht": [
     P("A3a", "Dein Sprachmemo aus dem Bad läuft von 23:57:30 bis 0:01:50: Feuerwerk, Spülung und du in sechs Rollen. Peinlich, aber jetzt raus damit."),
     P("A3b", "Die Bürotür war um 0:02 nur angelehnt, nicht eingerastet: Das Schild baumelte, die Tür bewegte sich im Luftzug."),
    ],
-   "frage": [Fq("A3F", "Kevin. Er hat sie um 19:40 allein hochgetragen: „Meine Überraschung für Mitternacht.“ Wo er sie abgestellt hat, hast du nicht gesehen.", "Wer hat die Batterie „Kreuzberger Nächte“ mitgebracht", "Joy")],
+   "frage": [Fq("A3F", "Kevin. Er hat den großen Batterie-Karton „Kreuzberger Nächte“ um 19:40 allein aus dem Auto hochgetragen: „Meine Überraschung für Mitternacht.“ Wo er ihn abgestellt hat, hast du nicht gesehen.", "Wer hat die Batterie „Kreuzberger Nächte“ mitgebracht", "Joy")],
    "geheimnis": "Jetzt gestehst du beides: das selbst gebastelte Herfurth-Filmplakat über deinem Bett – und das Falsett-Sprachmemo aus dem Bad.",
    "ziele": [Z("Frag Claudia, wie fest sie bei Filmen schläft.", "Claudia:C3F"),
              Z("Finde heraus, wem die Nachricht von 23:52 ein Alibi verschafft hat.", "Beweis:3", "Joy:J2F2", "Kevin:K1b")],
@@ -265,7 +266,7 @@ personen["Kevin"] = {
    "einstieg": "<p>Du bist Kriminalpolizist in Zürich und seit einem halben Jahr fast jedes Wochenende bei Aaron in Berlin. Dein Rekord: 37 Gratis-Probetrainings in 37 Berliner Gyms. Leander hat dir sogar eine Freikarte für alle VOSS-Studios geschenkt. Heute bist du privat hier, die Kommissarin hat klargemacht, dass du nicht ermittelst. Es juckt dich trotzdem in den Fingern.</p>",
    "pflicht": [
     P("K1a", "Um 23:31 bist du vom Dach runter. Gesagt hast du: „Ich hol die Batterie aus dem Auto.“ Um 23:42 warst du mit der Batterie wieder oben."),
-    P("K1b", "Von 23:42 bis 0:10 warst du durchgehend auf dem Dach: Wunderkerzen verteilt, um 0:00 die Batterie gezündet. Joys Countdown-Video zeigt dich."),
+    P("K1b", "Von 23:42 bis 0:09 warst du durchgehend auf dem Dach: Wunderkerzen verteilt, um 0:00 die Batterie gezündet. Joys Countdown-Video zeigt dich. Um 0:09 bist du auf Aarons Schrei runter."),
     P("K1c", "Um 0:10 hast du Leander untersucht: kein Puls mehr. Um 0:11 hast du die 110 gewählt und alle aus dem Büro geschickt."),
    ],
    "frage": [
@@ -277,14 +278,14 @@ personen["Kevin"] = {
              Z("Frag Aaron, wo er zwischen dem Streit im Büro und dem Bad war.", "Aaron:A1F1")],
   },
   "2": {
-   "einstieg": "<p><b>Die Wahrheit, nur für dich:</b> Um 23:28 raunte Leander dir zu: „Gleich ins Büro, Herr Kommissar.“ Du gingst nicht zum Auto, sondern zu ihm. Er wollte eine zweite Datenbankabfrage, sonst geht deine Sprachnachricht um 0:01 nach Zürich. Er lachte dich aus. Um 23:37 hast du mit der Kettlebell zugeschlagen. Um 23:38 hast du auf dem iPad „Komme gleich hoch“ getippt und mit „Später senden“ auf 23:52 gelegt. Griff mit dem Ärmel abgewischt, Fenster gekippt, Batterie aus der Garderobe, 23:42 oben. Um 23:52 hast du dafür gesorgt, dass alle die Nachricht hören.</p>",
+   "einstieg": "<p><b>Die Wahrheit, nur für dich:</b> Um 23:28 raunte Leander dir zu: „Gleich ins Büro, Herr Kommissar.“ Du gingst nicht zum Auto, sondern zu ihm. Seine Forderung: eine zweite Datenbankabfrage, sonst geht deine Sprachnachricht um 0:01 per Mail nach Zürich. Er lachte. Um 23:37 hast du mit der Kettlebell zugeschlagen. Um 23:38: Nachricht „Komme gleich hoch“ per „Später senden“ auf 23:52 gelegt, seine Mail gelöscht, Griff abgewischt, Fenster gekippt. Batterie aus der Garderobe, 23:42 oben. Um 23:52 hast du dafür gesorgt, dass alle die Nachricht hören.</p>",
    "pflicht": [
     P("K2a", "Von 23:31 bis 23:42 warst du unten im Hof am Auto. Der Kofferraum klemmte, deshalb hat es gedauert."),
     P("K2b", "Ja, die Notiz stimmt im Kern: Du hast Leander im September einen Gefallen getan, den du bereust. Aber um 23:52 lebte er ja noch – und da standest du vor Joys Kamera."),
    ],
    "frage": [
     Fq("K2F1", "Bei gekipptem Fenster und minus 4 Grad kühlt ein Körper schnell aus. Nach Gefühl lässt sich die Todeszeit nicht bestimmen. Zum Glück haben wir die Nachricht von 23:52.", "Was kann man als Polizist über die Todeszeit sagen", "Greta"),
-    Fq("K2F2", "Du hast für Leander nachgeschaut, ob gegen einen Geschäftspartner in Zürich ermittelt wird. Dumm, ja. Aber er hätte es nie verschickt – das hätte ihn selbst reingeritten.", "Was war das für ein Gefallen im September", "Aaron"),
+    Fq("K2F2", "Du hast für Leander nachgeschaut, ob gegen einen Geschäftspartner in Zürich ermittelt wird. Dumm, ja. Aber die Sache ist erledigt – die Nachricht ist nie in Zürich angekommen. Und sie hätte ihn ja selbst belastet.", "Was war das für ein Gefallen im September", "Aaron"),
    ],
    "geheimnis": "Dein Probetraining morgen im „Iron Kiez“ hast du unter dem Namen „Aaron Herfurth“ gebucht. Aaron weiß davon nichts.",
    "ziele": [Z("Frag Joy, ob sie bei ihrem Sekt-Holen um 23:46 etwas vom Büro mitbekommen hat.", "Joy:J2F1"),
@@ -292,9 +293,9 @@ personen["Kevin"] = {
    "status": "taeter",
   },
   "3": {
-   "einstieg": "<p><b>Nur für dich:</b> Smartwatch und iPad-Daten kippen die Zeit. Bleib ruhig, du kennst Verhöre, nur sonst von der anderen Seite. Gib zu, was die Beweise zeigen, und halte an deinem Hof fest – das kann niemand prüfen. Erinnere daran, dass Claudia ohne Zeugen nebenan lag und dass Joy und Aaron schon vorher im Büro waren.</p>",
+   "einstieg": "<p><b>Nur für dich:</b> Heute kommen Smartwatch- und iPad-Daten. Bleib ruhig, du kennst Verhöre, nur sonst von der anderen Seite. Bleib bei deiner Auto-Geschichte und widersprich keinem Beweis. Erinnere daran, dass Claudia allein nebenan lag und dass Joy und Aaron schon vorher im Büro waren.</p>",
    "pflicht": [
-    P("K3a", "Okay: Die Batterie stand schon oben in der Garderobe, das hattest du vergessen. Unten im Hof warst du trotzdem – frische Luft, ein Telefonat mit deiner Mutter in Zürich. Deshalb die peinliche Kofferraum-Ausrede."),
+    P("K3a", "Du bleibst dabei: Von 23:31 bis 23:42 warst du unten am Auto. Die Batterie lag im Kofferraum, und der klemmte. Mehr gibt es dazu nicht zu sagen."),
     P("K3b", "Planen konnte die Nachricht jeder, der das offene iPad kannte: Joy hat es eingerichtet, Aaron war vorher im Büro, und Claudia lag direkt nebenan, ohne Zeugen."),
    ],
    "frage": [Fq("K3F", "Nein. Als du um 23:31 durch den Flur gingst, war die Bürotür zu, und du bist direkt zur Wohnungstür.", "Hast du Leander nach 23:28 noch einmal gesehen", "Claudia")],
@@ -315,7 +316,7 @@ personen["Joy"] = {
   "1": {
    "einstieg": "<p>Du kommst aus dem Saarland, hast lange im Ausland gelebt und baust jetzt in Berlin Fernweh.ai auf: eine KI, die Reisen plant. Du bist so viel am Clauden, dass deine Freundinnen fragen, ob die KI auch deine Dates plant. (Antwort: ja. Ergebnis: siehe unten.) Leander ist dein Investor. Seit heute Abend weißt du, was er vorhat.</p>",
    "pflicht": [
-    P("J1a", "23:20 bis 23:26 warst du mit Leander im Büro und hast auf seinem iPad deine Playlist „Silvester-KI-DJ“ eingerichtet. Um 23:26 seid ihr zusammen aufs Dach."),
+    P("J1a", "23:20 bis 23:26 warst du mit Leander im Büro und hast auf seinem iPad deine Playlist „Silvester-KI-DJ“ eingerichtet. Das Fenster war zu – Leander hasst Zugluft. Um 23:26 seid ihr zusammen aufs Dach."),
     P("J1b", "Von 23:46 bis 23:50 warst du allein unten in der Küche, Sekt aus dem Kühlschrank holen. Sonst warst du ab 23:26 die ganze Zeit auf dem Dach."),
     P("J1c", "Um 0:00 sind auf deinem Countdown-Video nur du und Kevin. Greta, Aaron und Claudia fehlen."),
    ],
@@ -334,7 +335,7 @@ personen["Joy"] = {
     P("J2b", "Leanders Wandlungsrecht für Fernweh.ai steht in Klausel 9b: Es ist persönlich und erlischt mit seinem Tod. Du behältst deine Firma. Deine Anwältin hätte es aber wohl auch so gekippt."),
    ],
    "frage": [
-    Fq("J2F1", "Nein. Von der Küche sieht man den Flur nicht. Gehört hast du nur die Playlist aus dem Büro, genauso laut wie vorher.", "Hast du um 23:46 in der Küche etwas vom Büro mitbekommen", "Kevin"),
+    Fq("J2F1", "Von der Küche sieht man den Flur nicht. Aber um 23:48 hast du deutlich eine Tür klappen gehört – aus der Richtung von Kinoraum und Büro.", "Hast du um 23:46 in der Küche etwas vom Büro mitbekommen", "Kevin"),
     Fq("J2F2", "Kevin. Er rief: „Joy, lies mal vor, was Leander schreibt!“ Du hast es laut vorgelesen, alle haben gejubelt – direkt vor deiner Kamera.", "Wer hat um 23:52 die Nachricht als Erstes bemerkt", "Aaron"),
    ],
    "geheimnis": "Dein KI-Dating-Profil behauptet, du läufst Marathons. Du hast heute zur Sicherheit Laufschuhe gekauft. Getragen: noch nie.",
@@ -343,9 +344,9 @@ personen["Joy"] = {
    "status": "unschuldig",
   },
   "3": {
-   "einstieg": "<p>Letzte Runde. Mehr Reichweite als dein Countdown-Video hatte nicht mal dein Pitch-Deck. Wenn die Nachricht geplant war, ist deine Küchen-Pause egal – entscheidend ist, wer zur geplanten Zeit wo war und wer etwas davon hatte.</p>",
+   "einstieg": "<p>Letzte Runde. Mehr Reichweite als deine Handy-Videos hatte nicht mal dein Pitch-Deck. Heute gestehst du beide Geheimnisse – und vielleicht sagst du eins der Brunch-Dates ab.</p>",
    "pflicht": [
-    P("J3a", "Dein Wachsgieß-Video läuft von 23:34 bis 23:41: Greta, Aaron und du. Kevin und Claudia sind nicht im Bild."),
+    P("J3a", "Dein Wachsgieß-Video läuft von 23:34 bis 23:41, als Selfie gefilmt: Greta, Aaron und du, Wachs und viel Gekicher."),
     P("J3b", "Leander hat „Später senden“ nie benutzt. Beim Einrichten sagte er: „Ich schreibe live, alles andere ist was für Feiglinge.“"),
    ],
    "frage": [Fq("J3F", "Alle, die heute im Büro waren: Bildschirm an, Playlist offen. Und wer um 23:22 im Kinoraum lag, konnte Leanders „Codes nerven!“ durch die Wand hören.", "Wer konnte außer dir wissen, dass das iPad offen war", "Greta")],
@@ -372,7 +373,7 @@ personen["Claudia"] = {
     Fq("C1F1", "Du hast seine Hand genommen: eiskalt. Aber das Fenster war gekippt, draußen minus 4 Grad.", "Was ist dir an Leander aufgefallen, als du ihn gefunden hast", "Greta"),
     Fq("C1F2", "Aus Bensheim: Er hat 2026 einen Charity-Lauf für deinen Tennisverein organisiert. Beim Raclette sagte er zweimal: „Claudia und ich, wir haben noch was zu besprechen.“", "Woher kennst du Leander", "Aaron"),
    ],
-   "geheimnis": "Deine Katze Frau Krawuttke ist hier. Sie hat Angst vor Böllern, also hast du sie in deiner großen Tasche mitgebracht, obwohl Leander Haustiere verboten hat. Und: Um 22:40 hat dir Leander im Flur eine Rede-Karte gegeben, „Lies schon mal“. Was draufsteht, behältst du noch für dich.",
+   "geheimnis": "Deine Katze Frau Krawuttke ist hier. Sie hat Angst vor Böllern, also hast du sie in deiner großen Tasche mitgebracht, obwohl Leander Haustiere verboten hat. Wo sie gerade steckt, weißt du nicht genau. Und: Um 22:40 hat dir Leander im Flur eine Rede-Karte gegeben, „Lies schon mal“. Was draufsteht, behältst du noch für dich.",
    "ziele": [Z("Frag Kevin, was er um 23:31 unten im Loft gesehen hat.", "Kevin:K1F2"),
              Z("Frag Joy, wann sie aus dem Kinoraum gegangen ist und ob du da noch wach warst.", "Joy:J1F1")],
   },
@@ -383,7 +384,7 @@ personen["Claudia"] = {
     P("C2b", "Deine Karte steckt seit 22:40 in deiner Tasche – du zeigst sie. Wer die anderen Karten hat, weißt du nicht."),
    ],
    "frage": [
-    Fq("C2F1", "Der Lauf brachte 18.400 €, im Verein kamen 4.000 € an. Den Kontoauszug hast du, die gefälschte Quittung hatte er. Er sagte: „Mach mir 2027 die Buchhaltung, dann tauchen die 14.400 € wieder auf.“", "Was ist beim Charity-Lauf schiefgelaufen", "Kevin"),
+    Fq("C2F1", "Der Lauf brachte 18.400 €, im Verein kamen 4.000 € an. Beweisen kannst du nichts – die gefälschte Quittung hatte er. Er sagte: „Mach mir 2027 die Buchhaltung, dann tauchen die 14.400 € wieder auf.“", "Was ist beim Charity-Lauf schiefgelaufen", "Kevin"),
     Fq("C2F2", "Du bist mit klopfendem Herzen in den Kinoraum, hast dich unter die Decke verkrochen und wolltest nur noch, dass „Dinner for One“ dich ablenkt. Hat es. Bis 0:06.", "Was hast du gemacht, nachdem Leander dir die Karte gab", "Joy"),
    ],
    "geheimnis": "Du hast seit 14 Monaten eine Mitgliedschaft im VOSS-Studio in Köln. Du warst zweimal dort, beide Male nur in der Sauna.",
@@ -392,19 +393,87 @@ personen["Claudia"] = {
    "status": "unschuldig",
   },
   "3": {
-   "einstieg": "<p>Letzte Runde. Du warst zur wahren Tatzeit allein, direkt neben dem Büro, mit dem stärksten Grund zur Wut. Beweisen kannst du deinen Schlaf nicht. Aber vielleicht kannst du zeigen, dass jemand anderes etwas davon hatte, dass alle an 23:52 glauben – du nämlich nicht.</p>",
+   "einstieg": "<p>Letzte Runde. Ausgerechnet dein berühmtes Film-Schläfchen steht heute im Mittelpunkt. Greta wird dich nie wieder damit aufziehen. Na gut, sie wird. Heute gestehst du auch, wer die ganze Nacht mit im Loft war.</p>",
    "pflicht": [
     P("C3a", "Die Tür und das Fauchen: Frau Krawuttke stromert nachts herum und drückt jede angelehnte Tür auf. Um 0:06 lag sie wieder unter dem Sofa, goldener Glitzer von Gretas Schleife im Fell."),
-    P("C3b", "Zwischen 23:19 und 0:06 hat dich niemand wach gesehen. Du hast geschlafen – aber Zeugen dafür hast du keine."),
+    P("C3b", "Dein Handy lag in deiner Tasche. Leon hat dir um 23:36 geschrieben: „Mama, schläfst du schon wieder? 😄“ Gelesen hast du es erst um 0:07, nachdem Aaron dich geweckt hatte."),
    ],
    "frage": [Fq("C3F", "Wie ein Stein. Greta sagt, bei „Titanic“ hast du den Eisberg verschlafen. Um 0:06 musste Aaron dich zweimal schütteln, und du hast gefragt, ob der Butler schon betrunken ist.", "Wie fest schläfst du eigentlich bei Filmen", "Aaron")],
-   "geheimnis": "Jetzt gestehst du beides: Frau Krawuttke war die ganze Nacht in deiner Tasche bzw. unter dem Sofa – und dein Gym-Abo besteht aus zwei Saunabesuchen.",
+   "geheimnis": "Jetzt gestehst du beides: Frau Krawuttke ist heimlich in deiner Tasche mitgereist und irgendwann in der Nacht ausgebüxt – und dein Gym-Abo besteht aus zwei Saunabesuchen.",
    "ziele": [Z("Frag Kevin, ob er Leander nach 23:28 noch einmal gesehen hat.", "Kevin:K3F"),
              Z("Finde heraus, ob die Nachricht von 23:52 geplant war – und wann.", "Beweis:3", "Joy:J3b")],
    "status": "unschuldig",
   },
  },
 }
+
+# ---------------- Version 3: Motive, Lösung, Ziele
+personen["Claudia"]["motiv"].update({
+ "staerke": 5,
+ "oeffentlicher_text": "Leander wollte Claudia um Mitternacht live auf Instagram als Diebin von 14.400 € Vereinsgeld hinstellen – mit einer gefälschten Quittung – und am 2. Januar Anzeige erstatten. Beweisen konnte sie ihre Unschuld nicht. Ruf, Ehrenamt, vielleicht ein Strafverfahren.",
+})
+personen["Kevin"]["motiv"].update({
+ "oeffentlicher_text": "Leander hatte eine alte Sprachnachricht von Kevin über eine Datenbank-Abfrage. Laut Rede-Notiz sollte sie an Kevins Dienststelle gehen. Kevin sagt, sie sei dort nie angekommen, und Leander hätte sich damit ja selbst belastet.",
+ "oeffentlicher_text_r3": "Die Mail mit Kevins Sprachnachricht war tatsächlich für 0:01 geplant – an seine Dienststelle. Wäre sie rausgegangen: Job weg, Strafverfahren.",
+})
+personen["Joy"]["motiv"]["oeffentlicher_text_r3"] = "Leander wollte Fernweh.ai am 2. Januar mit 51 % übernehmen. Sein Wandlungsrecht erlischt mit seinem Tod. Laut Joy hätte ihre Anwältin die Übernahme ohnehin gekippt."
+
+loesung = ["""<div class='reveal'>Kevin</div>
+<h2>Was wirklich geschah</h2>
+<p><b>Die Zeit kippt:</b> Leander starb um <b>23:37</b> (letzter Puls), und sein Puls stieg ab 23:32 – eine Minute, nachdem Kevin das Dach verlassen hatte. Die Nachricht „Komme gleich hoch“ wurde um <b>23:38</b> auf dem Büro-iPad erstellt und per „Später senden“ auf 23:52 gelegt.</p>
+<p><b>Wer war um 23:38 nicht auf dem Dach?</b> Greta, Aaron und Joy gossen gemeinsam Wachs (Aussagen ab Runde 1, Joys Video). Übrig bleiben Kevin (23:31–23:42 weg) und Claudia (allein im Kinoraum).</p>
+<p><b>Das Täterwissen:</b> Um 23:38:31 wurde am iPad eine Mail gelöscht, geplant für 0:01, Anhang „Sprachmemo_14-09“ – Kevins Sprachnachricht vom 14. September. In Runde 2 sagte Kevin: „Die Nachricht ist nie in Zürich angekommen.“ Woher wusste er das? Nur wer sie um 23:38 gelöscht hat, konnte es wissen.</p>
+<p><b>Wem nützt die geplante Nachricht?</b> Nur jemandem, der um 23:52 sichtbar woanders ist. Kevin stand vor Joys Kamera und rief: „Joy, lies mal vor!“ Claudia lag allein im Kinoraum – ihr bringt die falsche Uhrzeit nichts. Dazu las sie Leons Nachricht von 23:36 erst um 0:07.</p>
+<p><b>Die Batterie-Lüge:</b> Laut Aaron trug Kevin den Batterie-Karton schon um 19:40 hoch, und die Fotobox zeigt ihn um 22:50 in der Garderobe. Kevin musste nie zum Auto.</p>
+<p><b>Die Tat:</b> Kevin folgte Leander ins Büro. Leander wollte die Mail um 0:01 abschicken (Rede-Notiz). Kevin riss die Schleife vom Griff, schlug zu, wischte den Griff ab und kippte das Fenster, das um 23:26 noch zu war (Joy) – so fühlte sich die Hand später „eiskalt“ an. Dann plante er die Nachricht, löschte die Mail und war mit der Batterie um 23:42 wieder oben.</p>
+<h2>Die falschen Fährten</h2>
+<p><b>Greta:</b> Die Kettlebell war ihr Geschenk, die Abdrücke stammen vom Einpacken. Die Bürotür, die nach ihr aufging, schob Frau Krawuttke auf; sie spielte mit der abgerissenen Schleife (Glitzer im Fell). <b>Aaron:</b> Streit und Schredder um 23:16 – Leander lebte danach noch. <b>Joy:</b> Die Küche um 23:46 ist egal, um 23:38 stand sie auf dem Dach. Das Tür-Klappen um 23:48 war die angelehnte Bürotür im Luftzug des gekippten Fensters. <b>Claudia:</b> Sie schlief wirklich, wie bei jedem Film.</p>"""]
+
+ZIELE = {
+ "Greta": {
+  "1": [("Finde heraus, wie Leanders Hand sich anfühlte, als man ihn fand, und woran das liegen könnte.", ["Claudia:C1F1"]),
+        ("Finde heraus, wer heute Abend schon Streit mit Leander hatte und worüber.", ["Joy:J1F2", "Aaron:A1a"])],
+  "2": [("Finde heraus, wen Leander in seiner Rede besonders treffen wollte.", ["Aaron:A2F1", "Beweis:2"]),
+        ("Finde heraus, ob die Nachricht von 23:52 beweist, dass Leander da noch lebte.", ["Kevin:K2F1", "Beweis:2", "Joy:J2a"])],
+  "3": [("Finde heraus, wer wissen konnte, dass das iPad offen war.", ["Joy:J3F"]),
+        ("Finde heraus, wer zur wahren Todeszeit kein Dach-Alibi hat.", ["Beweis:3", "Kevin:K1a", "Claudia:C1a", "Joy:J3a"])],
+ },
+ "Aaron": {
+  "1": [("Finde heraus, was Leander zu Gretas Geschenk gesagt hat.", ["Greta:G1F2"]),
+        ("Finde heraus, wer Leander schon von früher kannte und trotzdem keine Karte im Karteikasten hat.", ["Claudia:C1F2", "Beweis:1"])],
+  "2": [("Finde heraus, was im September zwischen Leander und Kevin passiert ist.", ["Kevin:K2F2", "Beweis:2"]),
+        ("Finde heraus, wer dafür gesorgt hat, dass alle die Nachricht von 23:52 mitbekommen.", ["Joy:J2F2"])],
+  "3": [("Finde heraus, wie fest Claudia bei Filmen schläft.", ["Claudia:C3F"]),
+        ("Finde heraus, wem die geplante Nachricht ein Alibi verschafft hat.", ["Beweis:3", "Joy:J2F2", "Kevin:K1b"])],
+ },
+ "Kevin": {
+  "1": [("Finde heraus, wer zwischen 23:08 und 23:28 im Büro war.", ["Greta:G1F1", "Joy:J1a", "Aaron:A1a"]),
+        ("Finde heraus, wer zwischen 23:18 und 23:57 auf dem Dach stand.", ["Aaron:A1F1", "Greta:G1b"])],
+  "2": [("Finde heraus, was zwischen 23:46 und 23:50 im Loft zu hören war.", ["Joy:J2F1"]),
+        ("Finde heraus, wie viel Geld beim Charity-Lauf fehlte und wer dafür geradestehen soll.", ["Claudia:C2F1", "Beweis:2"])],
+  "3": [("Finde heraus, wie es um 23:54 im Flur vor dem Büro war.", ["Greta:G3F"]),
+        ("Finde heraus, wer außer dir zur wahren Todeszeit allein war.", ["Claudia:C1a", "Beweis:3"])],
+ },
+ "Joy": {
+  "1": [("Finde heraus, in welchem Zustand Claudia um 0:06 war.", ["Aaron:A1F2"]),
+        ("Finde heraus, wer Leander außer dir etwas verdankt und keine Karte im Karteikasten hat.", ["Kevin:K1F1", "Beweis:1"])],
+  "2": [("Finde heraus, wie die Bürotür zwischen 23:54 und 0:06 stand und wer vorbeikam.", ["Greta:G2F1", "Aaron:A2b"]),
+        ("Finde heraus, wo Claudia war, nachdem sie ihre Karte bekommen hatte.", ["Claudia:C2F2"])],
+  "3": [("Finde heraus, wer die Batterie mitgebracht hat.", ["Aaron:A3F"]),
+        ("Finde heraus, ob die Geschichte vom klemmenden Kofferraum stimmen kann.", ["Beweis:3", "Aaron:A3F", "Kevin:K3a"])],
+ },
+ "Claudia": {
+  "1": [("Finde heraus, ab wann du nachweislich geschlafen hast.", ["Joy:J1F1", "Kevin:K1F2"]),
+        ("Finde heraus, wer zwischen 23:52 und 0:09 nicht auf dem Dach war.", ["Greta:G1c", "Aaron:A1b", "Joy:J1c"])],
+  "2": [("Finde heraus, was Aaron und Leander sich um 23:12 an den Kopf geworfen haben.", ["Greta:G2F2"]),
+        ("Finde heraus, wer die Kettlebell zuletzt mit bloßen Händen angefasst haben kann.", ["Aaron:A2F2", "Greta:G2a", "Beweis:2"])],
+  "3": [("Finde heraus, wer um 23:31 durch den Flur kam und was er dort gesehen haben will.", ["Kevin:K3F", "Kevin:K1F2"]),
+        ("Finde heraus, was mit der für 0:01 geplanten Sprachnachricht passiert ist.", ["Beweis:3", "Beweis:2"])],
+ },
+}
+for n, rr in ZIELE.items():
+    for r, zl in rr.items():
+        personen[n]["runden"][r]["ziele"] = [Z(t, *d) for t, d in zl]
 
 schluesse = {
  "K1": "Wer war zwischen 23:52 und 0:09 nicht auf dem Dach? (scheinbare Tatzeit)",
@@ -426,7 +495,8 @@ hinweise = [
  H("H9", 1, "Kevin:K1a", "K4", "Kevin"), H("H18", 3, "Beweis", "K4", None), H("H23", 3, "Claudia:C3b", "K4", "Claudia", 3),
  H("H4", 1, "Beweis", "K5", "Aaron", 3), H("H24", 1, "Joy:J1F2", "K5", "Aaron", 3), H("H12", 2, "Greta:G2F2", "K5", "Aaron", 3),
  H("H6", 1, "Claudia:C1F2", "K6", "Claudia", 3), H("H15", 2, "Claudia:C2b", "K6", "Claudia", 3), H("H25", 2, "Aaron:A2F1", "K6", "Claudia", 3),
- H("H17", 2, "Kevin:K2a", "K7", "Kevin"), H("H20", 3, "Beweis", "K7", "Kevin"), H("H21", 3, "Aaron:A3F", "K7", "Kevin"),
+ H("H17", 2, "Kevin:K2a", "K7", "Kevin"), H("H26", 2, "Joy:J2F1", "K1", "Claudia", 3),
+ H("H27", 3, "Beweis", "K6", "Kevin"), H("H28", 2, "Kevin:K2F2", "K6", "Kevin"), H("H20", 3, "Beweis", "K7", "Kevin"), H("H21", 3, "Aaron:A3F", "K7", "Kevin"),
 ]
 
 F = {"meta": meta, "spieler": spieler, "opfer_karte": opfer, "grundriss_svg": grundriss,

@@ -87,22 +87,22 @@ Aaron · 0:04 Leander?? Der Champagner wird warm
 - 19:45: Du hast Leander eine rosa Kettlebell geschenkt, 6 kg, die goldene Schleife fest um den oberen Griff geknotet. Er hat sie im Büro aufs Sideboard gestellt.
 - Von 23:25 bis 23:54 warst du auf dem Dach beim Wachsgießen, mit Aaron und Joy (Joy holte zwischendurch kurz Sekt). Kevin ging um 23:31 runter („Ich hol die Batterie aus dem Auto“) und kam um 23:42 mit der Batterie zurück.
 - Um 23:54 bist du runter in deine Wohnung, um die Berliner zu holen. Erst um 0:04 warst du wieder auf dem Dach. Den Countdown hast du verpasst – das Blech sei dir heruntergefallen.
-- (auf Nachfrage) Die Bürotür stand halb offen, drinnen redeten Leander und Aaron sehr laut. Die Kettlebell stand noch mit Schleife auf dem Sideboard.
+- (auf Nachfrage) Gegen 23:12, auf dem Weg ins Bad: Die Bürotür stand halb offen, drinnen redeten Leander und Aaron sehr laut. Die Kettlebell stand noch mit Schleife auf dem Sideboard.
 - (auf Nachfrage) Er lachte: „Eine Kettlebell? Willst du dich einschleimen, Nachbarin?“ Und dann leise: „Am 2. Januar bekommst du Post.“
 ### Aaron
 - 23:08 bis 23:18 warst du bei Leander im Büro. Er will aus „Schlittenherz“ einen englischen Actionfilm machen. Um 23:16 hast du deine Vertragskopie in seinen Aktenvernichter gesteckt, „symbolisch“. Er hat nur gelacht.
 - 23:57 bis 0:02 warst du im Bad, schräg gegenüber vom Büro. Den Countdown hast du verpasst. Gehört hast du nur Feuerwerk.
 - Um 0:05 bist du im Loft los, um Leander zu holen. Im Kinoraum hast du Claudia geweckt, dann seid ihr zusammen zur Bürotür.
-- (auf Nachfrage) Ab 23:18 warst du auf dem Dach beim Wachsgießen, mit Greta und Joy, bis 23:57. Um 23:26 hast du Leander oben noch ein Wasser gereicht, um 23:28 ging er die Wendeltreppe runter.
+- (auf Nachfrage) Ab 23:18 warst du auf dem Dach beim Wachsgießen. Greta kam um 23:25 dazu, Joy um 23:26 zusammen mit Leander. Du hast Leander ein Wasser gereicht, um 23:28 ging er die Wendeltreppe runter. Du bliebst oben bis 23:57.
 - (auf Nachfrage) Sie schlief tief, die Decke bis zur Nase, der Beamer zeigte „Dinner for One“ in Dauerschleife. Unter dem Sofa fauchte etwas. Du musstest sie richtig schütteln.
 ### Kevin
 - Um 23:31 bist du vom Dach runter. Gesagt hast du: „Ich hol die Batterie aus dem Auto.“ Um 23:42 warst du mit der Batterie wieder oben.
-- Von 23:42 bis 0:10 warst du durchgehend auf dem Dach: Wunderkerzen verteilt, um 0:00 die Batterie gezündet. Joys Countdown-Video zeigt dich.
+- Von 23:42 bis 0:09 warst du durchgehend auf dem Dach: Wunderkerzen verteilt, um 0:00 die Batterie gezündet. Joys Countdown-Video zeigt dich. Um 0:09 bist du auf Aarons Schrei runter.
 - Um 0:10 hast du Leander untersucht: kein Puls mehr. Um 0:11 hast du die 110 gewählt und alle aus dem Büro geschickt.
 - (auf Nachfrage) Im Sommer beim Probetraining. Er hat dir eine Freikarte für alle VOSS-Studios geschenkt, „weil du so ein netter Kommissar bist“. Ihr habt euch seitdem öfter gesehen.
 - (auf Nachfrage) Im Flur war es still, aus dem Büro kam Musik. Die Kinoraum-Tür stand offen, Claudia lag auf dem Sofa und schlief.
 ### Joy
-- 23:20 bis 23:26 warst du mit Leander im Büro und hast auf seinem iPad deine Playlist „Silvester-KI-DJ“ eingerichtet. Um 23:26 seid ihr zusammen aufs Dach.
+- 23:20 bis 23:26 warst du mit Leander im Büro und hast auf seinem iPad deine Playlist „Silvester-KI-DJ“ eingerichtet. Das Fenster war zu – Leander hasst Zugluft. Um 23:26 seid ihr zusammen aufs Dach.
 - Von 23:46 bis 23:50 warst du allein unten in der Küche, Sekt aus dem Kühlschrank holen. Sonst warst du ab 23:26 die ganze Zeit auf dem Dach.
 - Um 0:00 sind auf deinem Countdown-Video nur du und Kevin. Greta, Aaron und Claudia fehlen.
 - (auf Nachfrage) Bis 23:19. Da warst du schon eingenickt und hast bei „Same procedure“ leise geschnarcht. Du hast ihr die Decke umgelegt und bist rüber ins Büro.

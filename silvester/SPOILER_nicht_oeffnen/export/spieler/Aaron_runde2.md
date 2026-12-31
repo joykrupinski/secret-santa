@@ -25,6 +25,6 @@ Im Bad hast du um 23:57 nicht nur Pipi gemacht. Du hast eine Silvesterszene für
 
 ## Deine Ziele
 
-- Frag Kevin, was das für ein Gefallen im September war.
-- Frag Joy, wer um 23:52 die Nachricht als Erstes bemerkt hat.
+- Finde heraus, was im September zwischen Leander und Kevin passiert ist.
+- Finde heraus, wer dafür gesorgt hat, dass alle die Nachricht von 23:52 mitbekommen.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

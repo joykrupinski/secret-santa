@@ -3,7 +3,7 @@
 ## Runde 3 · Greta · Dessert
 Dein Status: Unschuldig.
 Du bist unschuldig. In dieser Runde sagst du alles ehrlich, auch dein Geheimnis.
-Letzte Runde. Wenn die Todeszeit nicht stimmt, die alle für sicher hielten, dann zählen ganz andere Alibis. Geh noch mal durch, wer wann auf dem Dach stand – du warst ja die ganze Zeit dabei. Und wer hätte etwas davon gehabt, dass alle an 23:52 glauben?
+Letzte Runde. Heute kommen die letzten Daten der Nacht auf den Tisch. Und du darfst endlich alles gestehen – auch die drei Berliner. Deine Mutter wird es dir ewig vorhalten.
 
 ## Pflicht – das erzählst du von dir aus
 
@@ -23,6 +23,6 @@ Jetzt gestehst du beides: Du hast Leander ungefragt als HYROX-Partner eingetrage
 
 ## Deine Ziele
 
-- Frag Joy, wer außer ihr wissen konnte, dass das iPad offen war.
-- Finde heraus, wer zur wahren Todeszeit nicht auf dem Dach war.
+- Finde heraus, wer wissen konnte, dass das iPad offen war.
+- Finde heraus, wer zur wahren Todeszeit kein Dach-Alibi hat.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

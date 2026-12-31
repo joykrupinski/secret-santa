@@ -3,11 +3,11 @@
 ## Runde 3 · Kevin · Dessert
 Dein Status: Du warst es.
 Du warst es. Du darfst weiter lügen – aber widersprich keinem Beweis, der auf dem Tisch liegt.
-Nur für dich: Smartwatch und iPad-Daten kippen die Zeit. Bleib ruhig, du kennst Verhöre, nur sonst von der anderen Seite. Gib zu, was die Beweise zeigen, und halte an deinem Hof fest – das kann niemand prüfen. Erinnere daran, dass Claudia ohne Zeugen nebenan lag und dass Joy und Aaron schon vorher im Büro waren.
+Nur für dich: Heute kommen Smartwatch- und iPad-Daten. Bleib ruhig, du kennst Verhöre, nur sonst von der anderen Seite. Bleib bei deiner Auto-Geschichte und widersprich keinem Beweis. Erinnere daran, dass Claudia allein nebenan lag und dass Joy und Aaron schon vorher im Büro waren.
 
 ## Pflicht – das erzählst du von dir aus
 
-- Okay: Die Batterie stand schon oben in der Garderobe, das hattest du vergessen. Unten im Hof warst du trotzdem – frische Luft, ein Telefonat mit deiner Mutter in Zürich. Deshalb die peinliche Kofferraum-Ausrede.
+- Du bleibst dabei: Von 23:31 bis 23:42 warst du unten am Auto. Die Batterie lag im Kofferraum, und der klemmte. Mehr gibt es dazu nicht zu sagen.
 - Planen konnte die Nachricht jeder, der das offene iPad kannte: Joy hat es eingerichtet, Aaron war vorher im Büro, und Claudia lag direkt nebenan, ohne Zeugen.
 
 ## Nur wenn man dich fragt
@@ -23,6 +23,6 @@ Du gestehst die harmlosen Dinge gern: Fahndungsfoto in drei Gyms und das Probetr
 
 ## Deine Ziele
 
-- Frag Greta, was sie um 23:54 im Flur gespürt hat.
-- Finde heraus, wer außer dir zur wahren Todeszeit kein Alibi hat.
+- Finde heraus, wie es um 23:54 im Flur vor dem Büro war.
+- Finde heraus, wer außer dir zur wahren Todeszeit allein war.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

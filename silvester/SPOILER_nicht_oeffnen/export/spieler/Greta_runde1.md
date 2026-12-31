@@ -11,7 +11,7 @@ Du wohnst seit drei Jahren im 4. Stock, direkt unter Leanders Loft, und backst f
 
 ## Nur wenn man dich fragt
 
-- Wenn dich jemand fragt: „Hast du um 23:12 auf dem Weg ins Bad am Büro etwas mitbekommen?“ → Die Bürotür stand halb offen, drinnen redeten Leander und Aaron sehr laut. Die Kettlebell stand noch mit Schleife auf dem Sideboard.
+- Wenn dich jemand fragt: „Hast du um 23:12 auf dem Weg ins Bad am Büro etwas mitbekommen?“ → Gegen 23:12, auf dem Weg ins Bad: Die Bürotür stand halb offen, drinnen redeten Leander und Aaron sehr laut. Die Kettlebell stand noch mit Schleife auf dem Sideboard.
 - Wenn dich jemand fragt: „Wie hat Leander auf dein Geschenk reagiert?“ → Er lachte: „Eine Kettlebell? Willst du dich einschleimen, Nachbarin?“ Und dann leise: „Am 2. Januar bekommst du Post.“
 
 ## Diese Fragen stellst du
@@ -24,6 +24,6 @@ Du hast dich für HYROX Doubles angemeldet und als Partner „Leander Voss“ ei
 
 ## Deine Ziele
 
-- Frag deine Mutter Claudia, was ihr an Leander aufgefallen ist, als sie ihn gefunden hat.
-- Frag Joy, wer heute Abend schon Streit mit Leander hatte.
+- Finde heraus, wie Leanders Hand sich anfühlte, als man ihn fand, und woran das liegen könnte.
+- Finde heraus, wer heute Abend schon Streit mit Leander hatte und worüber.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

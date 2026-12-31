@@ -93,10 +93,10 @@ Aaron · 0:04 Leander?? Der Champagner wird warm
 - Um 0:05 bist du im Loft los, um Leander zu holen. Im Kinoraum hast du Claudia geweckt, dann seid ihr zusammen zur Bürotür.
 ### Kevin
 - Um 23:31 bist du vom Dach runter. Gesagt hast du: „Ich hol die Batterie aus dem Auto.“ Um 23:42 warst du mit der Batterie wieder oben.
-- Von 23:42 bis 0:10 warst du durchgehend auf dem Dach: Wunderkerzen verteilt, um 0:00 die Batterie gezündet. Joys Countdown-Video zeigt dich.
+- Von 23:42 bis 0:09 warst du durchgehend auf dem Dach: Wunderkerzen verteilt, um 0:00 die Batterie gezündet. Joys Countdown-Video zeigt dich. Um 0:09 bist du auf Aarons Schrei runter.
 - Um 0:10 hast du Leander untersucht: kein Puls mehr. Um 0:11 hast du die 110 gewählt und alle aus dem Büro geschickt.
 ### Joy
-- 23:20 bis 23:26 warst du mit Leander im Büro und hast auf seinem iPad deine Playlist „Silvester-KI-DJ“ eingerichtet. Um 23:26 seid ihr zusammen aufs Dach.
+- 23:20 bis 23:26 warst du mit Leander im Büro und hast auf seinem iPad deine Playlist „Silvester-KI-DJ“ eingerichtet. Das Fenster war zu – Leander hasst Zugluft. Um 23:26 seid ihr zusammen aufs Dach.
 - Von 23:46 bis 23:50 warst du allein unten in der Küche, Sekt aus dem Kühlschrank holen. Sonst warst du ab 23:26 die ganze Zeit auf dem Dach.
 - Um 0:00 sind auf deinem Countdown-Video nur du und Kevin. Greta, Aaron und Claudia fehlen.
 ### Claudia

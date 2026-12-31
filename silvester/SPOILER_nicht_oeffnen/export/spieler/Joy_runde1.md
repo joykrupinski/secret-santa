@@ -5,7 +5,7 @@ Du kommst aus dem Saarland, hast lange im Ausland gelebt und baust jetzt in Berl
 
 ## Pflicht – das erzählst du von dir aus
 
-- 23:20 bis 23:26 warst du mit Leander im Büro und hast auf seinem iPad deine Playlist „Silvester-KI-DJ“ eingerichtet. Um 23:26 seid ihr zusammen aufs Dach.
+- 23:20 bis 23:26 warst du mit Leander im Büro und hast auf seinem iPad deine Playlist „Silvester-KI-DJ“ eingerichtet. Das Fenster war zu – Leander hasst Zugluft. Um 23:26 seid ihr zusammen aufs Dach.
 - Von 23:46 bis 23:50 warst du allein unten in der Küche, Sekt aus dem Kühlschrank holen. Sonst warst du ab 23:26 die ganze Zeit auf dem Dach.
 - Um 0:00 sind auf deinem Countdown-Video nur du und Kevin. Greta, Aaron und Claudia fehlen.
 
@@ -24,6 +24,6 @@ Deine KI schreibt alle deine Dating-Nachrichten. Heute Nachmittag hat sie dir f�
 
 ## Deine Ziele
 
-- Frag Aaron, wie er Claudia im Kinoraum vorgefunden hat.
-- Frag Kevin, woher er Leander so gut kennt.
+- Finde heraus, in welchem Zustand Claudia um 0:06 war.
+- Finde heraus, wer Leander außer dir etwas verdankt und keine Karte im Karteikasten hat.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

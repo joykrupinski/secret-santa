@@ -12,12 +12,12 @@ Die Nachricht von 23:52 kam vom Büro-iPad, an dem du vorhin gesessen hast. Und 
 
 ## Nur wenn man dich fragt
 
-- Wenn dich jemand fragt: „Hast du um 23:46 in der Küche etwas vom Büro mitbekommen?“ → Nein. Von der Küche sieht man den Flur nicht. Gehört hast du nur die Playlist aus dem Büro, genauso laut wie vorher.
+- Wenn dich jemand fragt: „Hast du um 23:46 in der Küche etwas vom Büro mitbekommen?“ → Von der Küche sieht man den Flur nicht. Aber um 23:48 hast du deutlich eine Tür klappen gehört – aus der Richtung von Kinoraum und Büro.
 - Wenn dich jemand fragt: „Wer hat um 23:52 die Nachricht als Erstes bemerkt?“ → Kevin. Er rief: „Joy, lies mal vor, was Leander schreibt!“ Du hast es laut vorgelesen, alle haben gejubelt – direkt vor deiner Kamera.
 
 ## Diese Fragen stellst du
 
-- Frag Greta : „War die Bürotür zu, als du um 23:54 vorbeigingst?“
+- Frag Greta : „Wie stand die Bürotür, als du runter- und wieder hochgingst?“
 - Frag Claudia : „Was hast du gemacht, nachdem Leander dir die Karte gab?“
 
 ## Dein Geheimnis
@@ -25,6 +25,6 @@ Dein KI-Dating-Profil behauptet, du läufst Marathons. Du hast heute zur Sicherh
 
 ## Deine Ziele
 
-- Frag Greta, ob die Bürotür um 23:54 zu war.
-- Frag Claudia, was sie gemacht hat, nachdem Leander ihr die Karte gab.
+- Finde heraus, wie die Bürotür zwischen 23:54 und 0:06 stand und wer vorbeikam.
+- Finde heraus, wo Claudia war, nachdem sie ihre Karte bekommen hatte.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

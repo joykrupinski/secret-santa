@@ -513,7 +513,7 @@ def export(F, out):
         M = [f"# Öffentlich bekannte Motive bis Runde {r}\n"]
         for n in N:
             m = F["personen"][n]["motiv"]
-            M.append(f"- **{n}:** " + (text(m.get("oeffentlicher_text", m["text"])) if m["oeffentlich_ab"] <= r else "(kein Motiv bekannt)"))
+            M.append(f"- **{n}:** " + (text(m.get(f"oeffentlicher_text_r{r}") or m.get("oeffentlicher_text", m["text"])) if m["oeffentlich_ab"] <= r else "(kein Motiv bekannt)"))
         open(os.path.join(out, f"motive_runde{r}.md"), "w", encoding="utf-8").write("\n".join(M))
         # Nur Pflicht-Aussagen + Beweise (Stand vor der freien Befragung) – für Rollen-Simulation
         B = [f"# Runde {r}: Beweise und Pflicht-Aussagen (vor der Befragung)\n"]

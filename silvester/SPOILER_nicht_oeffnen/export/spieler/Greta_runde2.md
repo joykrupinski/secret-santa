@@ -12,8 +12,8 @@ Deine Fingerabdrücke sind auf der Tatwaffe, und nach dir stand die Bürotür of
 
 ## Nur wenn man dich fragt
 
-- Wenn dich jemand fragt: „War die Bürotür zu, als du um 23:54 vorbeigingst?“ → Angelehnt, nicht ganz zu. Das Schild „Bitte nicht stören“ hing an der Klinke, drinnen lief leise die Playlist. Du hast nicht geklopft.
-- Wenn dich jemand fragt: „Was genau haben Aaron und Leander um 23:12 gerufen?“ → Aaron brüllte: „Nur über meine Leiche wird das ein Actionfilm!“ Leander lachte: „Deine Leiche brauche ich nicht. Nur meine Unterschrift.“
+- Wenn dich jemand fragt: „Wie stand die Bürotür, als du runter- und wieder hochgingst?“ → Um 23:54, auf dem Weg nach unten: angelehnt, nicht ganz zu. Das Schild „Bitte nicht stören“ hing an der Klinke, drinnen lief leise die Playlist. Um 0:03 hattest du die Hände voller Berliner und hast nicht hingeschaut.
+- Wenn dich jemand fragt: „Was genau haben Aaron und Leander um 23:12 gerufen?“ → Um 23:12: Aaron brüllte: „Nur über meine Leiche wird das ein Actionfilm!“ Leander lachte: „Deine Leiche brauche ich nicht. Nur meine Unterschrift.“
 
 ## Diese Fragen stellst du
 
@@ -25,6 +25,6 @@ Das Blech ist dir gar nicht heruntergefallen. Du hast in deiner Küche heimlich 
 
 ## Deine Ziele
 
-- Frag Aaron, ob Leander im Büro über die anderen Gäste gesprochen hat.
-- Frag Kevin, was man als Polizist über die Todeszeit sagen kann.
+- Finde heraus, wen Leander in seiner Rede besonders treffen wollte.
+- Finde heraus, ob die Nachricht von 23:52 beweist, dass Leander da noch lebte.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

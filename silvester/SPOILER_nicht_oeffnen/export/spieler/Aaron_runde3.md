@@ -3,7 +3,7 @@
 ## Runde 3 · Aaron · Dessert
 Dein Status: Unschuldig.
 Du bist unschuldig. In dieser Runde sagst du alles ehrlich, auch dein Geheimnis.
-Letzte Runde. Als Drehbuchautor weißt du: Der Plot-Twist steckt nie im Finale, sondern im zweiten Akt. Wenn die Uhrzeit von 23:52 gelogen ist – wer hat sich genau dafür ein schönes Alibi gebaut?
+Letzte Runde. Als Drehbuchautor weißt du: Jeder Krimi braucht einen Plot-Twist. Heute gestehst du deine peinlichste Szene – und hoffst, dass Kevin nicht lacht.
 
 ## Pflicht – das erzählst du von dir aus
 
@@ -12,7 +12,7 @@ Letzte Runde. Als Drehbuchautor weißt du: Der Plot-Twist steckt nie im Finale, 
 
 ## Nur wenn man dich fragt
 
-- Wenn dich jemand fragt: „Wer hat die Batterie „Kreuzberger Nächte“ mitgebracht?“ → Kevin. Er hat sie um 19:40 allein hochgetragen: „Meine Überraschung für Mitternacht.“ Wo er sie abgestellt hat, hast du nicht gesehen.
+- Wenn dich jemand fragt: „Wer hat die Batterie „Kreuzberger Nächte“ mitgebracht?“ → Kevin. Er hat den großen Batterie-Karton „Kreuzberger Nächte“ um 19:40 allein aus dem Auto hochgetragen: „Meine Überraschung für Mitternacht.“ Wo er ihn abgestellt hat, hast du nicht gesehen.
 
 ## Diese Fragen stellst du
 
@@ -23,6 +23,6 @@ Jetzt gestehst du beides: das selbst gebastelte Herfurth-Filmplakat über deinem
 
 ## Deine Ziele
 
-- Frag Claudia, wie fest sie bei Filmen schläft.
-- Finde heraus, wem die Nachricht von 23:52 ein Alibi verschafft hat.
+- Finde heraus, wie fest Claudia bei Filmen schläft.
+- Finde heraus, wem die geplante Nachricht ein Alibi verschafft hat.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.
