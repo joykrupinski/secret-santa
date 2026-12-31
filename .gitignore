@@ -1,3 +1,9 @@
 generator/links.txt
 __pycache__/
 .DS_Store
+
+# Silvester-Neufassung: Spoiler nicht ins öffentliche Repo
+silvester/SPOILER_nicht_oeffnen/
+silvester/v1_alt_SPOILER/
+silvester/DRUCKEN/2_Umschlaege_NICHT_ANSEHEN_blind_drucken.pdf
+silvester/web_links.txt
