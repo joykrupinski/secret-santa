@@ -132,16 +132,28 @@ def main():
         secrets.SystemRandom().shuffle(w)
         codes = w[:3]
     codes = ["".join(ch for ch in c.lower() if ch.isalnum()) for c in codes]
+    kf = os.path.join(os.path.dirname(aus.rstrip('/')) or ".", "web_keys.json")
+    alt = json.load(open(kf)) if os.path.exists(kf) else {}
+    if "codes" in alt and "--codes" not in sys.argv:
+        codes = alt["codes"]
+    neu = {"codes": codes}
+
+    def ids(name):
+        if name in alt:
+            neu[name] = alt[name]
+        else:
+            neu[name] = [secrets.token_urlsafe(16), secrets.token_hex(6)]
+        return neu[name]
     rc = {1: "", 2: codes[0], 3: codes[1]}
     links, m = [], F["meta"]
     for n in krimi.namen(F):
-        k, pid = secrets.token_urlsafe(16), secrets.token_hex(6)
+        k, pid = ids(n)
         ab = [{"t": f"Runde {r}", "code": bool(rc[r]), "blob": enc(karte(krimi.person_html(F, n, r)), k, rc[r])} for r in (1, 2, 3)]
         open(os.path.join(aus, pid + ".html"), "w", encoding="utf-8").write(
             seite(F, m["titel"], f"Dein Umschlag, {n}", ab, pid))
         links.append((n, f"{basis}/{pid}.html#{k}"))
     # Tisch-Seite: Einführung (offen), Beweise je Runde, Lösung
-    k, pid = secrets.token_urlsafe(16), secrets.token_hex(6)
+    k, pid = ids("__tisch__")
     vl = '<div class="vorlesen">📣 Zum Vorlesen für alle</div>'
     ab = [{"t": "Einführung", "code": False, "blob": enc(vl + "".join(karte(x) for x in F["einfuehrung"]), k, "")}]
     for r in (1, 2, 3):
@@ -152,6 +164,7 @@ def main():
     with open(os.path.join(os.path.dirname(aus.rstrip('/')) or ".", "web_links.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(f"{a}: {b}" for a, b in links) + "\n")
         f.write(f"\nCodewort Runde 2: {codes[0]}\nCodewort Runde 3: {codes[1]}\nCodewort Lösung:  {codes[2]}\n")
+    json.dump(neu, open(kf, "w"))
     print("Seiten:", len(links), "| Links + Codes in web_links.txt")
 
 
