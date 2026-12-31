@@ -23,6 +23,6 @@ Jetzt gestehst du beides: Frau Krawuttke ist heimlich in deiner Tasche mitgereis
 
 ## Deine Ziele
 
-- Finde heraus, wer um 23:31 durch den Flur kam und was er dort gesehen haben will.
-- Finde heraus, was mit der für 0:01 geplanten Sprachnachricht passiert ist.
+- Finde heraus, wann die Nachricht von 23:52 wirklich geschrieben wurde und wer in dieser Minute nicht auf dem Dach war.
+- Finde heraus, wessen Drohung um 0:01 wahr werden sollte – und wer wissen konnte, was daraus wurde.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

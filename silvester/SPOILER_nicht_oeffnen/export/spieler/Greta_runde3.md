@@ -12,6 +12,7 @@ Letzte Runde. Heute kommen die letzten Daten der Nacht auf den Tisch. Und du dar
 
 ## Nur wenn man dich fragt
 
+- Wenn dich jemand fragt: „Stand der Batterie-Karton noch an der Garderobe, als du aufs Dach gingst?“ → Ja. Um 23:24, bevor du aufs Dach bist, hast du deinen Schal an die Garderobe gehängt – direkt neben den großen Karton.
 - Wenn dich jemand fragt: „Was hast du um 23:54 im Flur gespürt oder gehört?“ → Es war eiskalt im Flur. Unter der angelehnten Bürotür zog es, als stünde drinnen schon lange ein Fenster offen.
 
 ## Diese Fragen stellst du

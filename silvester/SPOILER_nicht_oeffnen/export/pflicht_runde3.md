@@ -23,7 +23,7 @@ Funktion „Später senden“ – geplant für 23:52:00
 
 Zugestellt 23:52:00 automatisch, ohne weiteres Zutun
 
-Außerdem Mail-Entwurf, geplant für 1.1. 0:01, Anhang „Sprachmemo_14-09.m4a“ – gelöscht 23:38:31 am Büro-iPad
+Außerdem Ein Mail-Entwurf mit Audio-Anhang (0:47 min), geplant für 1.1. 0:01 – gelöscht 23:38:31 am Büro-iPad. Empfänger nicht mehr lesbar.
 
 Fotobox · Bildstreifen 22:50 Uhr (aus dem Ausgabefach)
 
@@ -36,7 +36,7 @@ Vier Bilder: Greta und Claudia mit Partybrillen „2027“, beim dritten Bild ha
 - Zwischen 23:25 und 23:54 hast du das Dach nicht verlassen. Dein Wachs sah übrigens aus wie eine Kettlebell.
 ### Aaron
 - Dein Sprachmemo aus dem Bad läuft von 23:57:30 bis 0:01:50: Feuerwerk, Spülung und du in sechs Rollen. Peinlich, aber jetzt raus damit.
-- Die Bürotür war um 0:02 nur angelehnt, nicht eingerastet: Das Schild baumelte, die Tür bewegte sich im Luftzug.
+- Die Bürotür war um 0:02 nur angelehnt, nicht eingerastet: Das Schild baumelte, die Tür bewegte sich im Luftzug. Im Flur war es so kalt, dass du gezittert hast – und das nicht nur wegen deines Falsetts.
 ### Kevin
 - Du bleibst dabei: Von 23:31 bis 23:42 warst du unten am Auto. Die Batterie lag im Kofferraum, und der klemmte. Mehr gibt es dazu nicht zu sagen.
 - Planen konnte die Nachricht jeder, der das offene iPad kannte: Joy hat es eingerichtet, Aaron war vorher im Büro, und Claudia lag direkt nebenan, ohne Zeugen.

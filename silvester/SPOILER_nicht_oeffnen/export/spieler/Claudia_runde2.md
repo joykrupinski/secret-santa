@@ -13,11 +13,11 @@ Die Rede-Notiz liegt auf dem Tisch, jetzt kennen alle deine Karte. Greta sagt ga
 ## Nur wenn man dich fragt
 
 - Wenn dich jemand fragt: „Was ist beim Charity-Lauf schiefgelaufen?“ → Der Lauf brachte 18.400 €, im Verein kamen 4.000 € an. Beweisen kannst du nichts – die gefälschte Quittung hatte er. Er sagte: „Mach mir 2027 die Buchhaltung, dann tauchen die 14.400 € wieder auf.“
-- Wenn dich jemand fragt: „Was hast du gemacht, nachdem Leander dir die Karte gab?“ → Du bist mit klopfendem Herzen in den Kinoraum, hast dich unter die Decke verkrochen und wolltest nur noch, dass „Dinner for One“ dich ablenkt. Hat es. Bis 0:06.
+- Wenn dich jemand fragt: „Was hast du gemacht, nachdem Leander dir die Karte gab?“ → Nach dem Fotobox-Foto mit Greta bist du mit klopfendem Herzen in den Kinoraum, hast dich unter die Decke verkrochen und wolltest nur noch, dass „Dinner for One“ dich ablenkt. Hat es. Bis 0:06.
 
 ## Diese Fragen stellst du
 
-- Frag Greta : „Was genau haben Aaron und Leander um 23:12 gerufen?“
+- Frag Greta : „Was genau hast du vom Streit im Büro gehört?“
 - Frag Aaron : „Wo stand die Kettlebell, als du im Büro warst?“
 
 ## Dein Geheimnis
@@ -26,5 +26,5 @@ Du hast seit 14 Monaten eine Mitgliedschaft im VOSS-Studio in Köln. Du warst zw
 ## Deine Ziele
 
 - Finde heraus, was Aaron und Leander sich um 23:12 an den Kopf geworfen haben.
-- Finde heraus, wer die Kettlebell zuletzt mit bloßen Händen angefasst haben kann.
+- Finde heraus, warum am Griffbügel keine Abdrücke sind und was das über die Person verrät, die zugeschlagen hat.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

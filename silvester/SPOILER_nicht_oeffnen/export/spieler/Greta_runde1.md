@@ -5,13 +5,13 @@ Du wohnst seit drei Jahren im 4. Stock, direkt unter Leanders Loft, und backst f
 
 ## Pflicht – das erzählst du von dir aus
 
-- 19:45: Du hast Leander eine rosa Kettlebell geschenkt, 6 kg, die goldene Schleife fest um den oberen Griff geknotet. Er hat sie im Büro aufs Sideboard gestellt.
-- Von 23:25 bis 23:54 warst du auf dem Dach beim Wachsgießen, mit Aaron und Joy (Joy holte zwischendurch kurz Sekt). Kevin ging um 23:31 runter („Ich hol die Batterie aus dem Auto“) und kam um 23:42 mit der Batterie zurück.
+- 19:45: Du hast Leander eine rosa Kettlebell geschenkt, 6 kg, die goldene Schleife fest um den Griffbügel geknotet. Er hat sie im Büro aufs Sideboard gestellt.
+- Von 23:25 bis 23:54 warst du auf dem Dach beim Wachsgießen, mit Aaron und Joy (Joy kam eine Minute später und holte zwischendurch kurz Sekt). Kevin ging um 23:31 runter („Ich hol die Batterie aus dem Auto“) und kam um 23:42 mit der Batterie zurück.
 - Um 23:54 bist du runter in deine Wohnung, um die Berliner zu holen. Erst um 0:04 warst du wieder auf dem Dach. Den Countdown hast du verpasst – das Blech sei dir heruntergefallen.
 
 ## Nur wenn man dich fragt
 
-- Wenn dich jemand fragt: „Hast du um 23:12 auf dem Weg ins Bad am Büro etwas mitbekommen?“ → Gegen 23:12, auf dem Weg ins Bad: Die Bürotür stand halb offen, drinnen redeten Leander und Aaron sehr laut. Die Kettlebell stand noch mit Schleife auf dem Sideboard.
+- Wenn dich jemand fragt: „Bist du vor 23:25 mal am Büro vorbeigekommen?“ → Gegen 23:12, auf dem Weg ins Bad: Die Bürotür stand halb offen, drinnen redeten Leander und Aaron sehr laut. Die Kettlebell stand noch mit Schleife auf dem Sideboard.
 - Wenn dich jemand fragt: „Wie hat Leander auf dein Geschenk reagiert?“ → Er lachte: „Eine Kettlebell? Willst du dich einschleimen, Nachbarin?“ Und dann leise: „Am 2. Januar bekommst du Post.“
 
 ## Diese Fragen stellst du

@@ -41,3 +41,10 @@ Greta 4 (R1), Aaron 4 (R1), Joy 3 (R1), Claudia 4 (R2), Kevin 4 (R2).
 - **Kevins R3-Lüge:** bleibt beim Kofferraum. Widerlegt durch die Kombination aus Fotobox und Aaron (Karton um 19:40 hochgetragen). Die prüfbare Telefonat-Ausrede ist gestrichen.
 - **Methode nicht mehr verraten:** Die R3-Einstiege sind neutral. Joys Video nennt die Abwesenden nicht mehr.
 - **Ziele:** reine Info-Ziele, mindestens eins pro Runde nur durch Kombinieren lösbar.
+
+## Version 4 – Feinschliff (SPOILER)
+- R2 leiser: Kevins eigene Alibi-Betonung ist raus, die Todeszeit-Antwort neutral („Handydaten“). Es bleiben Joys Beobachtung „lies mal vor“ und der subtile Mehrwissen-Satz „die Mail ist nie rausgegangen“ (die Notiz spricht nur von einer Sprachnachricht). Joy bekommt einen Alibi-Fokus um 23:50/23:52.
+- R3: Der Mail-Anhang ist neutral benannt (Audio, 0:47 min). Die Verbindung entsteht nur über 0:01 (Notiz R2) und Kevins R2-Satz. Handys eingesammelt um 0:20 (Einführung), deshalb ist es Täterwissen.
+- Batterie-Lücke geschlossen: Greta hat den Karton um 23:24 noch in der Garderobe gesehen.
+- Fenster in der Lösung begründet (Polizistenwissen: Todeszeit verwischen). Türklappen um 23:48 = Luftzug. Epilog ergänzt.
+- „Griffbügel/Griffhörner“ statt „oberer Griff“.

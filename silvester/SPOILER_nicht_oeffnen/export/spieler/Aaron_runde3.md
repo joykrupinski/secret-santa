@@ -8,7 +8,7 @@ Letzte Runde. Als Drehbuchautor weißt du: Jeder Krimi braucht einen Plot-Twist.
 ## Pflicht – das erzählst du von dir aus
 
 - Dein Sprachmemo aus dem Bad läuft von 23:57:30 bis 0:01:50: Feuerwerk, Spülung und du in sechs Rollen. Peinlich, aber jetzt raus damit.
-- Die Bürotür war um 0:02 nur angelehnt, nicht eingerastet: Das Schild baumelte, die Tür bewegte sich im Luftzug.
+- Die Bürotür war um 0:02 nur angelehnt, nicht eingerastet: Das Schild baumelte, die Tür bewegte sich im Luftzug. Im Flur war es so kalt, dass du gezittert hast – und das nicht nur wegen deines Falsetts.
 
 ## Nur wenn man dich fragt
 

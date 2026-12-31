@@ -16,7 +16,7 @@ Du bist Kriminalpolizist in Zürich und seit einem halben Jahr fast jedes Wochen
 
 ## Diese Fragen stellst du
 
-- Frag Greta : „Hast du um 23:12 auf dem Weg ins Bad am Büro etwas mitbekommen?“
+- Frag Greta : „Bist du vor 23:25 mal am Büro vorbeigekommen?“
 - Frag Aaron : „Wo warst du zwischen dem Streit im Büro und dem Bad?“
 
 ## Dein Geheimnis
@@ -24,6 +24,6 @@ In drei Berliner Gyms hängt an der Rezeption ein Foto von dir mit dem Satz: „
 
 ## Deine Ziele
 
-- Finde heraus, wer zwischen 23:08 und 23:28 im Büro war.
+- Finde heraus, ob die Kettlebell nach Aarons Streit noch unberührt war und wer danach noch mit Leander im Büro saß.
 - Finde heraus, wer zwischen 23:18 und 23:57 auf dem Dach stand.
 Letzte 5 Minuten der Runde: Aufdeck-Minute – wenn niemand nach deinen „Nur wenn man dich fragt“-Infos gefragt hat, liest du sie jetzt vor.

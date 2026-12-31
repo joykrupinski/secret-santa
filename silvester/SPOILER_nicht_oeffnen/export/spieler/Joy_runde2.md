@@ -8,6 +8,7 @@ Die Nachricht von 23:52 kam vom Büro-iPad, an dem du vorhin gesessen hast. Und 
 ## Pflicht – das erzählst du von dir aus
 
 - Das Büro-iPad hat keinen Code. Leander sagte um 23:22 laut: „Codes nerven!“ Wer davorsaß, konnte als Leander Nachrichten schreiben.
+- Um 23:50 warst du mit zwei Sektflaschen zurück auf dem Dach – zwei Minuten bevor Leanders Nachricht kam. Dein Video zeigt dich ab da wieder oben.
 - Leanders Wandlungsrecht für Fernweh.ai steht in Klausel 9b: Es ist persönlich und erlischt mit seinem Tod. Du behältst deine Firma. Deine Anwältin hätte es aber wohl auch so gekippt.
 
 ## Nur wenn man dich fragt

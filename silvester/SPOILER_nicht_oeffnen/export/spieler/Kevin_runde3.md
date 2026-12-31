@@ -2,8 +2,8 @@
 
 ## Runde 3 · Kevin · Dessert
 Dein Status: Du warst es.
-Du warst es. Du darfst weiter lügen – aber widersprich keinem Beweis, der auf dem Tisch liegt.
-Nur für dich: Heute kommen Smartwatch- und iPad-Daten. Bleib ruhig, du kennst Verhöre, nur sonst von der anderen Seite. Bleib bei deiner Auto-Geschichte und widersprich keinem Beweis. Erinnere daran, dass Claudia allein nebenan lag und dass Joy und Aaron schon vorher im Büro waren.
+Du warst es. Du darfst weiter lügen. Leugne kein Beweisstück, das auf dem Tisch liegt – erkläre es weg. Wirst du mit einem Widerspruch konfrontiert, improvisiere eine Ausrede, aber gestehe nicht. Wer es war, entscheidet der Haftbefehl.
+Nur für dich: Heute kommen Smartwatch- und iPad-Daten. Bleib ruhig, du kennst Verhöre, nur sonst von der anderen Seite. Bleib bei deiner Auto-Geschichte, solange es geht. Erinnere daran, dass Claudia allein nebenan lag und dass Joy und Aaron schon vorher im Büro waren.
 
 ## Pflicht – das erzählst du von dir aus
 

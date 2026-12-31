@@ -7,7 +7,7 @@
 
 Kriminaltechnik · Kurzbericht 2:05 Uhr
 
-Kettlebell Fingerabdrücke von Greta an Kugel und unterem Griff. Oberer Griff: mit Stoff abgewischt, keine Abdrücke.
+Kettlebell Fingerabdrücke von Greta an der Kugel und an den seitlichen Griffhörnern. Griffbügel oben: mit Stoff abgewischt, keine Abdrücke.
 
 Aktenvernichter Fingerabdrücke von Aaron am Einwurf.
 
@@ -36,9 +36,10 @@ Karten: Aaron, Greta, Joy ✔ geschrieben · Claudia ✔ schon übergeben (22:40
 - Um 0:02, als du aus dem Bad kamst, war die Bürotür angelehnt. Du hast an der Wendeltreppe gewartet. Um 0:03 kam Greta mit den Berlinern herein und ging durch den Flur am Büro vorbei nach oben. Um 0:06 stand die Bürotür einen Spalt offen.
 ### Kevin
 - Von 23:31 bis 23:42 warst du unten im Hof am Auto. Der Kofferraum klemmte, deshalb hat es gedauert.
-- Ja, die Notiz stimmt im Kern: Du hast Leander im September einen Gefallen getan, den du bereust. Aber um 23:52 lebte er ja noch – und da standest du vor Joys Kamera.
+- Ja, die Notiz stimmt im Kern: Du hast Leander im September einen Gefallen getan, den du bereust. Mehr möchtest du dazu nicht sagen.
 ### Joy
 - Das Büro-iPad hat keinen Code. Leander sagte um 23:22 laut: „Codes nerven!“ Wer davorsaß, konnte als Leander Nachrichten schreiben.
+- Um 23:50 warst du mit zwei Sektflaschen zurück auf dem Dach – zwei Minuten bevor Leanders Nachricht kam. Dein Video zeigt dich ab da wieder oben.
 - Leanders Wandlungsrecht für Fernweh.ai steht in Klausel 9b: Es ist persönlich und erlischt mit seinem Tod. Du behältst deine Firma. Deine Anwältin hätte es aber wohl auch so gekippt.
 ### Claudia
 - Die Notiz stimmt: Leander hat 14.400 € aus dem Charity-Lauf nie überwiesen und eine Quittung mit deiner Unterschrift gefälscht. Um Mitternacht wollte er dich live als Diebin hinstellen.
